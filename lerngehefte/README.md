@@ -3,6 +3,7 @@
 Digitale Teile der Lerngehefte: Lernspiele hinter den QR-Codes und Dateien für die Klasse.
 
 - `informatik/` Übungsseite Klasse 5 bis 10, Dateien unter `informatik/dateien/`
+- `wib/` Übungsseite Wirtschaft und Beruf
 - `excel-realschule/` Übungsdatei zum Excel-Lerngeheft
 - `mathe/` Pinos Eis-Expedition, Ganze Zahlen (Kopie aus dem Repo Mathe)
 
