@@ -115,3 +115,6 @@ p:[['CREATE TABLE','Tabelle anlegen'],['INSERT INTO','Datensatz einfügen'],['VA
 o:[['Lege eine Tabelle snack mit id und name an.',['CREATE TABLE','snack','(','id','INTEGER PRIMARY KEY',',','name','TEXT',')']],['Füge den Snack Apfel mit der id 1 ein.',['INSERT INTO','snack','VALUES','(','1',',',"'Apfel'",')']]],
 b:{t:'Bringe Ordnung hinein: Planung, Anlegen oder Füllen?',c:['Planen','Anlegen','Füllen'],i:[['ER-Diagramm zeichnen',0],['CREATE TABLE',1],['INSERT INTO',2],['Attribute sammeln',0],['Datentypen festlegen',0],['Beispieldaten eintragen',2]]},free:1}
 ]};
+
+// iPad: typografische Anfuehrungszeichen beim Tippen sofort in gerade umwandeln (SQL braucht ')
+document.addEventListener('input',e=>{const t=e.target;if(t.tagName!=='TEXTAREA'||!/[\u2018-\u201F]/.test(t.value))return;const a=t.selectionStart;t.value=t.value.replace(/[\u2018-\u201B]/g,"'").replace(/[\u201C-\u201F]/g,'"');t.setSelectionRange(a,a)},true);

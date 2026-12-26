@@ -1,0 +1,354 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="format-detection" content="telephone=no"><meta name="apple-mobile-web-app-capable" content="yes"><title>Netz-Labor</title>
+<style>
+:root{--c:#0B6E75;--d:#074A4F;--l:#E6F5F6;--y:#FFC93C;--r:#B3261E;--g:#1E7F4F;--li:#c3cfd2}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none}body{font:17px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#15262a;background:#EEF3F4;display:flex;flex-direction:column;height:100dvh;-webkit-text-size-adjust:100%}
+button{font:inherit;font-weight:650;min-height:46px;min-width:46px;border:2px solid var(--c);background:#fff;color:var(--c);border-radius:10px;padding:6px 13px;touch-action:manipulation;cursor:pointer;-webkit-user-select:none;user-select:none}
+button:focus-visible,[tabindex]:focus-visible{outline:3px solid #E4572E;outline-offset:1px}button.p{background:var(--c);color:#fff}button.an{background:var(--y);border-color:#8a6500;color:#1b1d2a}button.w{border-color:var(--r);color:var(--r)}button:disabled{opacity:.4}
+header{background:var(--c);color:#fff;display:flex;gap:7px;align-items:center;padding:7px max(10px,env(safe-area-inset-right)) 7px max(10px,env(safe-area-inset-left));flex:none}header button{border-color:#fff}header .sp{flex:1}
+.seg{display:flex;border:2px solid #fff;border-radius:12px;overflow:hidden}.seg button{border:0;border-radius:0;background:transparent;color:#fff;min-width:112px}.seg button.an{background:var(--y);color:#1b1d2a}
+#mitte{flex:1;display:flex;min-height:0}#pal{width:98px;flex:none;background:#fff;border-right:2px solid var(--li);display:flex;flex-direction:column;gap:3px;padding:5px;touch-action:none}
+#pal button{border:1.5px solid var(--li);color:#15262a;font-size:13.5px;line-height:1.1;font-weight:600;padding:2px;flex:1 1 0;min-height:50px;max-height:72px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;touch-action:none}#pal svg{width:46px;height:36px;pointer-events:none}#pal #vb{border:2.5px solid var(--c);color:var(--c)}#pal #vb.an{background:var(--y)}
+#fl{flex:1;position:relative;min-width:0;min-height:0;background:#fff;background-image:radial-gradient(#d3dfe1 1.3px,transparent 1.3px);background-size:26px 26px}#svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none;-webkit-user-select:none;user-select:none}
+#st{position:absolute;left:8px;right:8px;bottom:8px;pointer-events:none;text-align:center}#st span{display:inline-block;background:#15262aee;color:#fff;border-radius:10px;padding:7px 14px;font-weight:600;max-width:100%}#st .f span{background:var(--r)}#st .g span{background:var(--g)}
+#st.oben{top:8px;bottom:auto}#auf{position:absolute;left:8px;bottom:8px;max-width:min(470px,calc(100% - 16px));background:#FFF9E3;border:2px solid #d9a400;border-radius:12px;padding:7px 11px;font-size:15.5px}#auf p{margin:3px 0}#auf .ok{color:var(--g);font-weight:700}#auf button{margin-top:5px}
+#pn{width:392px;flex:none;background:#fff;border-left:2px solid var(--li);overflow:auto;-webkit-overflow-scrolling:touch;padding:10px 12px 20px}#pn[hidden]{display:none}
+.pk{display:flex;align-items:center;gap:8px;margin-bottom:6px}.pk h2{flex:1;margin:0;font-size:20px;color:var(--d);overflow:hidden;text-overflow:ellipsis}
+label{display:block;font-weight:650;font-size:15px;margin:7px 0 2px}input[type=text],textarea{width:100%;font:17px system-ui,-apple-system,Arial,sans-serif;padding:8px 10px;min-height:44px;border:2px solid #8aa0a5;border-radius:9px;background:#fff;color:#111}input:focus,textarea:focus{outline:0;border-color:var(--c);background:#FFFBE9;box-shadow:0 0 0 3px #0b6e7533}
+input.falsch{border-color:var(--r)}.fe{color:var(--r);font-weight:650;font-size:14.5px;margin:2px 0;min-height:0}.kl{font-size:14.5px;color:#41565b;margin:4px 0}
+.tast{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0}@media(orientation:landscape){.tast{position:sticky;bottom:-20px;background:#fff;padding:7px 0 10px;z-index:2;margin:4px 0}}.tast button{font-size:20px;min-height:48px;padding:0;background:var(--l)}.tast button.p{background:var(--c)}.tast .b2{grid-column:span 2;font-size:16px}
+.ch{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0}.ch button{min-height:44px;padding:4px 11px;font-size:16px}.reiter{display:flex;gap:5px;margin:4px 0 8px}.reiter button{flex:1;padding:4px 5px;font-size:15.5px}
+.term{background:#0d1517;color:#E8F3F0;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;border-radius:9px;padding:9px 11px;min-height:128px;max-height:212px;overflow:auto;white-space:pre-wrap;word-break:break-word}.term .r{color:#FF9D8A}.term .g{color:#8FE3A8}.term .y{color:#FFD977}
+.zeile{display:flex;gap:6px}.zeile input{flex:1;min-width:0}.hin{background:var(--l);border-left:5px solid var(--c);border-radius:6px;padding:7px 10px;margin:8px 0;font-size:16px}
+.web{border:2px solid #15262a;border-radius:10px;min-height:120px;padding:4px 14px;overflow:auto;background:#fff}.web h1{font-size:23px;color:var(--c);margin:8px 0}.web h2{font-size:19px;margin:8px 0}.web p{margin:7px 0}.web.x{background:#FBEDEA}
+ol.sch{list-style:none;margin:8px 0;padding:0}ol.sch li{display:flex;gap:8px;margin:4px 0;font-size:15.5px;line-height:1.35}ol.sch b{flex:none;min-width:28px;height:28px;border-radius:14px;background:var(--c);color:#fff;text-align:center;line-height:28px;padding:0 6px}ol.sch .x b{background:var(--r)}ol.sch .x{color:var(--r);font-weight:600}
+.led{display:inline-block;width:13px;height:13px;border-radius:7px;background:#9aa7aa;margin-right:6px}.led.an{background:#22B36B}table{border-collapse:collapse;width:100%}td{border:1px solid var(--li);padding:3px 8px;font-size:15.5px;word-break:break-all}
+.port{border:1.5px solid var(--li);border-radius:10px;padding:4px 10px 9px;margin:8px 0}.port b{display:block;margin-top:4px}.an2{display:flex;align-items:center;gap:10px;margin:9px 0;font-weight:600;min-height:44px}.an2 input{width:26px;height:26px;accent-color:var(--c)}
+#dl{position:fixed;inset:0;background:#0b1c1fb0;display:flex;align-items:center;justify-content:center;padding:14px;z-index:9}#dl[hidden]{display:none}#dl>div{background:#fff;border-radius:16px;max-width:680px;width:100%;max-height:100%;overflow:auto;padding:14px 20px 20px}#dl h2{margin:4px 0 8px;color:var(--d)}#dl h3{margin:14px 0 5px;color:var(--d);font-size:18px}.li{display:grid;grid-template-columns:1fr 1fr;gap:8px}.li button{text-align:left;font-weight:600}.li small{display:block;font-weight:400;color:#41565b}
+#geist{position:fixed;pointer-events:none;width:84px;height:66px;transform:translate(-50%,-60%);z-index:8}#geist[hidden]{display:none}footer{flex:none;text-align:center;font-size:11.5px;color:#41565b;padding:2px 0 max(2px,env(safe-area-inset-bottom))}
+@media(orientation:portrait){#mitte{flex-direction:column}#pal{width:auto;flex-direction:row;border-right:0;border-bottom:2px solid var(--li)}#pal button{font-size:12.5px;min-width:0;height:64px;flex:1 1 0}#pal svg{width:42px;height:34px}#pn{width:auto;height:50%;border-left:0;border-top:2px solid var(--li)}.zwei>div:last-child{position:sticky;top:0}.zwei{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:start}}
+@media(max-width:700px){.seg button{min-width:0;padding:6px 9px}header .lg{display:none}#pal svg{width:30px}#pal button{font-size:10px}.li{grid-template-columns:1fr}}
+</style></head><body>
+<header><button id="bn">📂<span class="lg"> Netze</span></button><button id="bs">💾<span class="lg"> Sichern</span></button><button id="bu" aria-label="Rückgängig">↶</button><button id="br" aria-label="Wiederholen">↷</button><span class="sp"></span><div class="seg"><button id="mb">🔨 Bauen</button><button id="mt">▶ Testen</button></div><span class="sp"></span><button id="bh" aria-label="Hilfe">❓</button></header>
+<div id="mitte"><nav id="pal" aria-label="Geräte"></nav><div id="fl"><svg id="svg"></svg><div id="auf" hidden></div><div id="st" aria-live="polite"></div></div><section id="pn" hidden></section></div>
+<footer>Netz-Labor · © 2026 Josef Eckl · Alle Rechte vorbehalten</footer><div id="dl" hidden></div><div id="geist" hidden></div><input type="file" id="fi" accept=".json,application/json" hidden>
+<script>
+'use strict';
+/* ---------- Netz-Logik (ohne Anzeige) ---------- */
+const TYP={notebook:{n:'Notebook',end:1,wl:1,kab:1},pc:{n:'PC',end:1,kab:1},tablet:{n:'Tablet',end:1,wl:1},handy:{n:'Handy',end:1,wl:1},drucker:{n:'Drucker',end:1,kab:1,wl:1},server:{n:'Server',end:1,kab:1},switch:{n:'Switch',l2:1,max:8},ap:{n:'Accesspoint',l2:1,max:12},router:{n:'Router'}};
+const M24='255.255.255.0';
+let N={titel:'',g:[],k:[]};
+const G=id=>N.g.find(x=>x.id===id);
+function ipz(s){if(!/^\d{1,3}(\.\d{1,3}){3}$/.test(s||''))return null;const a=s.split('.').map(Number);return a.some(x=>x>255)?null:((a[0]<<24|a[1]<<16|a[2]<<8|a[3])>>>0)}
+function maskz(s){const v=ipz(s);if(v===null||v===0)return null;const inv=(~v)>>>0;return ((inv&(inv+1))>>>0)===0?v:null}
+const gleichesNetz=(a,m,b)=>{a=ipz(a);b=ipz(b);m=maskz(m);return a!==null&&b!==null&&m!==null&&((a&m)>>>0)===((b&m)>>>0)};
+const norm=s=>{const v=ipz(s);return v===null?s:[v>>>24,v>>>16&255,v>>>8&255,v&255].join('.')};
+const linksVon=id=>N.k.filter(k=>k.a===id||k.b===id);
+const amPort=(id,p)=>N.k.find(k=>(k.a===id&&k.pa===p)||(k.b===id&&k.pb===p));
+const andere=(k,id)=>k.a===id?{id:k.b,p:k.pb}:{id:k.a,p:k.pa};
+/* alle Anschluesse, die man vom Anschluss p aus ueber Switch und Accesspoint erreicht */
+function nachbarn(d,p){
+  const out=[],k=amPort(d.id,p);if(!k||!d.an)return out;
+  const gesehen=new Set([d.id+'/'+p]),q=[{...andere(k,d.id),weg:[]}];
+  while(q.length){const {id,p:pp,weg}=q.shift(),x=G(id),s=TYP[x.t].l2?id:id+'/'+pp;if(gesehen.has(s))continue;gesehen.add(s);
+    const w=[...weg,id];if(!x.an)continue;
+    if(TYP[x.t].l2)for(const l of linksVon(id)){const o=andere(l,id);q.push({...o,weg:w})}
+    else out.push({d:x,p:pp,weg:w})}
+  return out}
+const mitIp=(d,p,ip)=>nachbarn(d,p).filter(n=>n.d.p[n.p]&&n.d.p[n.p].ip===ip);
+/* Welcher Anschluss, welche naechste Adresse? */
+function route(d,ziel){
+  if(d.t!=='router'){const q=d.p[0];if(gleichesNetz(q.ip,q.m,ziel))return{i:0,nh:ziel};if(ipz(d.gw)!==null&&gleichesNetz(q.ip,q.m,d.gw))return{i:0,nh:d.gw};return null}
+  let best=null;d.p.forEach((q,i)=>{if(amPort(d.id,i)&&gleichesNetz(q.ip,q.m,ziel)&&(!best||maskz(q.m)>maskz(d.p[best.i].m)))best={i,nh:ziel}});if(best)return best;
+  if(d.auto){const ges=new Set([d.id]),q=[{r:d,erst:null}];while(q.length){const{r,erst}=q.shift();for(let i=0;i<r.p.length;i++){if(!amPort(r.id,i))continue;for(const n of nachbarn(r,i)){if(n.d.t!=='router'||!n.d.auto||ges.has(n.d.id))continue;const ip=n.d.p[n.p].ip;if(!gleichesNetz(r.p[i].ip,r.p[i].m,ip))continue;ges.add(n.d.id);const e=erst||{i,nh:ip};if(n.d.p.some((z,j)=>amPort(n.d.id,j)&&gleichesNetz(z.ip,z.m,ziel)))return e;q.push({r:n.d,erst:e})}}}}
+  if(ipz(d.gw)!==null)for(let i=0;i<d.p.length;i++)if(amPort(d.id,i)&&gleichesNetz(d.p[i].ip,d.p[i].m,d.gw))return{i,nh:d.gw};
+  return null}
+/* Ein Paket von Geraet d zur Adresse ziel. weg = Stationen, err: aus|ip|kabel|keinweg|stumm|still|schleife */
+function sende(d,ziel){
+  const weg=[d.id];const f=(err,extra=[])=>({ok:false,err,weg:[...weg,...extra],bei:d.id});let hops=0,quelle=null,doppelt=false;
+  if(!d.an)return f('aus');
+  if(!d.p.some(q=>ipz(q.ip)!==null))return f('ip');
+  for(;;){
+    if(d.p.some(q=>q.ip===ziel))return{ok:true,weg,d,quelle:quelle||ziel,doppelt};
+    if(hops&&d.t!=='router')return f('still');
+    const r=route(d,ziel);
+    if(!r)return f(!hops&&!linksVon(d.id).length?'kabel':'keinweg');
+    if(!quelle)quelle=d.p[r.i].ip;
+    const k=amPort(d.id,r.i);if(!k)return f('kabel');
+    const z=mitIp(d,r.i,r.nh);
+    if(!z.length){const o=G(andere(k,d.id).id);return f('stumm',TYP[o.t].l2&&o.an?[o.id]:[])}
+    if(r.nh===ziel&&z.length>1)doppelt=true;
+    weg.push(...z[0].weg);d=z[0].d;if(++hops>15)return f('schleife')}}
+/* hin und zurueck */
+function hinUndZurueck(d,ziel){const h=sende(d,ziel);if(!h.ok)return{ok:false,h};const z=h.d.id===d.id?{ok:true,weg:[d.id]}:sende(h.d,h.quelle);const da=z.ok&&(h.d.id===d.id||z.weg[z.weg.length-1]===d.id);return{ok:da,h,z:da?z:{...z,ok:false,err:z.err||'stumm'}}}
+const putz=n=>n.trim().toLowerCase().replace(/\.$/,'');
+/* Name -> Adresse */
+function frageDns(d,name){
+  if(ipz(d.dns)===null)return{ok:false,err:'dnsleer'};
+  const r=hinUndZurueck(d,d.dns);if(!r.h.ok)return{ok:false,err:'dnsweg',r};
+  const s=r.h.d;if(!s.ds||!s.ds.an)return{ok:false,err:'dnsaus',r:{...r,ok:false}};
+  if(!r.ok)return{ok:false,err:'dnsweg',r};
+  const e=s.ds.l.find(x=>putz(x[0])===putz(name));if(!e)return{ok:false,err:'dnsname',r};
+  return{ok:true,ip:norm(e[1]),r}}
+function zerlege(u){
+  u=u.trim();let proto='http',m=u.match(/^([a-z]+):\/\/(.*)$/i);
+  if(m){proto=m[1].toLowerCase();u=m[2]}else if(/^[a-z]+:|\/\/|^\//i.test(u))return{err:'form'};
+  if(!/^https?$/.test(proto))return{err:'form'};
+  const i=u.indexOf('/'),host=(i<0?u:u.slice(0,i)).toLowerCase(),datei=i<0?'':u.slice(i+1);
+  if(!/^[a-z0-9äöüß]([a-z0-9äöüß.-]*[a-z0-9äöüß])?$/.test(host)||/\.\./.test(host))return{err:'form'};
+  if(/^[\d.]+$/.test(host)&&ipz(host)===null)return{err:'ipform',host};
+  return{proto,host,datei}}
+/* Webseite laden: liefert die Schritte wie im Hefteintrag 4 */
+function lade(d,url){
+  const S=[],u=zerlege(url),ende=(titel,txt)=>({ok:false,S,titel,txt});
+  if(u.err)return ende('Diese URL geht nicht.',u.err==='ipform'?'Eine IP-Adresse hat vier Zahlen von 0 bis 255.':'Eine URL sieht so aus: http://www.beispiel.test');
+  S.push({n:1,t:'Du gibst die URL ein: '+u.proto+'://'+u.host+'/'+u.datei});let ip=u.host;
+  if(ipz(u.host)===null){const q=frageDns(d,u.host);
+    if(q.err==='dnsleer'){S.push({n:2,t:'Der Browser will den DNS-Server fragen. Es ist kein DNS-Server eingetragen.',x:1});return ende('Server konnte nicht erreicht werden!','Der Name '+u.host+' lässt sich nicht übersetzen.')}
+    S.push({n:2,t:'Der Browser fragt den DNS-Server ('+d.dns+'): Wie lautet die Adresse von '+u.host+'?',leg:{...q.r.h,ok:q.r.h.ok&&q.err!=='dnsaus',txt:'DNS: '+u.host+'?',f:'#7A4FBF'},x:!q.r.h.ok||q.err==='dnsaus'});
+    if(q.err==='dnsweg'||q.err==='dnsaus'){if(q.r.h.ok&&q.err!=='dnsaus')S.push({n:3,t:'Die Antwort vom DNS-Server kommt nicht an.',leg:{...q.r.z,txt:'Antwort',f:'#7A4FBF'},x:1});return ende('Server konnte nicht erreicht werden!','Unter '+d.dns+' antwortet kein DNS-Server.')}
+    if(q.err==='dnsname'){S.push({n:3,t:'Der DNS-Server antwortet: Diesen Namen kenne ich nicht.',leg:{...q.r.z,txt:'Name unbekannt',f:'#7A4FBF'},x:1});return ende('Server konnte nicht erreicht werden!','Der DNS-Server kennt den Namen '+u.host+' nicht.')}
+    ip=q.ip;S.push({n:3,t:'Der DNS-Server schickt die IP-Adresse zurück: '+ip,leg:{...q.r.z,txt:ip,f:'#7A4FBF'}})}
+  else{ip=norm(u.host);S.push({n:'2–3',t:'Du hast schon eine IP-Adresse. Der Browser braucht keinen DNS-Server.'})}
+  const r=hinUndZurueck(d,ip);const anf='GET /'+u.datei;
+  const zu={n:4,t:'Der Browser schickt eine Anfrage (Request) an '+ip+': '+anf,leg:{...r.h,txt:anf,f:'#C2571A'},x:!r.h.ok};S.push(zu);
+  if(!r.h.ok)return ende('Server konnte nicht erreicht werden!','Von '+ip+' kommt keine Antwort.');
+  const s=r.h.d;if(!s.web||!s.web.an){zu.x=1;zu.leg.ok=false;return ende('Server konnte nicht erreicht werden!','Unter '+ip+' läuft kein Webserver.')}
+  if(u.proto==='https'){zu.x=1;zu.leg.ok=false;return ende('Keine sichere Verbindung','Dieser Übungs-Server hat kein Zertifikat. Tippe http:// statt https://')}
+  const datei=u.datei||'index.html',html=s.web.s[datei],code=html===undefined?'404 Not Found':'200 OK';
+  zu.log={id:s.id,z:[r.h.quelle,anf+' HTTP/1.1','Host: '+u.host,code]};
+  S.push({n:5,t:'Der Webserver schickt eine Antwort (Response): '+code,leg:{...r.z,txt:code,f:'#1E7F4F'},x:!r.ok});
+  if(!r.ok)return ende('Server konnte nicht erreicht werden!','Die Antwort vom Webserver kommt nicht an.');
+  if(html===undefined){S[S.length-1].x=1;return ende('404: Datei nicht gefunden','Der Webserver hat keine Datei „'+datei+'“.')}
+  S.push({n:6,t:'Der Browser zeigt die Seite an.'});return{ok:true,S,html}}
+/* ---------- Startnetze ---------- */
+const SEITE='<h1>Fahrradwerkstatt Speiche</h1>\n<p>Wir reparieren dein Rad.</p>\n<p>Offen: Montag bis Freitag</p>';
+const PREISE='<h1>Preise</h1>\n<ul>\n<li>Schlauch wechseln: 12 €</li>\n<li>Bremse einstellen: 15 €</li>\n</ul>';
+function neuesGeraet(t,id,n,x,y,o={}){const d={id,t,n,x,y,an:true};
+  if(TYP[t].l2)return Object.assign(d,o);
+  d.p=t==='router'?[{ip:'',m:M24},{ip:'',m:M24}]:[{ip:'',m:M24}];d.gw='';if(t==='router')d.auto=true;else d.dns='';
+  if(t==='server'){d.web={an:false,s:{'index.html':'<h1>Willkommen!</h1>\n<p>Das ist meine Webseite.</p>'}};d.ds={an:false,l:[]}}
+  const{ip,...r}=o;if(ip)d.p[0].ip=ip;return Object.assign(d,r)}
+const kab=(id,a,pa,b,pb,f)=>({id,a,pa,b,pb,f:!!f});
+function startnetz(nr){
+  const g=neuesGeraet,mit=nr>1?{gw:'192.168.0.1',dns:'192.168.1.20'}:{};
+  const A=[g('notebook','g1','Empfang',120,110,{ip:'192.168.0.10',...mit}),g('notebook','g2','Werkstatt',120,320,{ip:'192.168.0.11',...mit}),g('switch','g3','Switch',320,215),g('drucker','g4','Drucker',320,440,{ip:'192.168.0.12',...mit})];
+  const K=[kab('k1','g1',0,'g3',0),kab('k2','g2',0,'g3',1),kab('k3','g4',0,'g3',2)];
+  if(nr===1)return{titel:'Netz 1: Das Büro',g:A,k:K};
+  const web=g('server','g7','Webserver',880,110,{ip:'192.168.1.10',gw:'192.168.1.1',dns:'192.168.1.20'}),dn=g('server','g8','DNS-Server',880,350,{ip:'192.168.1.20',gw:'192.168.1.1'});
+  web.web.s={'index.html':SEITE};if(nr>2)web.web.s['preise.html']=PREISE;
+  A.push(g('router','g5','Router',520,215,{p:[{ip:'192.168.0.1',m:M24},{ip:'192.168.1.1',m:M24}]}),g('switch','g6','Switch 2',710,215),web,dn);
+  K.push(kab('k4','g3',3,'g5',0),kab('k5','g5',1,'g6',0),kab('k6','g6',1,'g7',0),kab('k7','g6',2,'g8',0));
+  if(nr>2){web.web.an=true;dn.ds={an:true,l:[['www.speiche.test','192.168.1.10']]}}
+  const net={titel:['','','Netz 2: Mit Router','Netz 3: Alles fertig','Netz 4: Drei Störungen','Netz 5: Überraschung'][nr],g:A,k:K};
+  if(nr===4){net.k=K.filter(k=>k.id!=='k3');A[1].gw='';A[0].dns='192.168.1.30';net.auf=[{t:'„Der Drucker geht nicht.“',a:'ping',v:'g1',z:'192.168.0.12'},{t:'„In der Werkstatt geht kein Internet.“',a:'ping',v:'g2',z:'192.168.1.10'},{t:'„Am Empfang geht die Nummer, aber der Name nicht.“',a:'web',v:'g1',z:'http://www.speiche.test'}]}
+  return net}
+const PRUEF=[{t:'„Vom Empfang aus geht der Drucker nicht.“',a:'ping',v:'g1',z:'192.168.0.12'},{t:'„Von der Werkstatt aus geht der Drucker nicht.“',a:'ping',v:'g2',z:'192.168.0.12'},{t:'„Am Empfang geht www.speiche.test nicht.“',a:'web',v:'g1',z:'http://www.speiche.test'},{t:'„In der Werkstatt geht www.speiche.test nicht.“',a:'web',v:'g2',z:'http://www.speiche.test'}];
+const erfuellt=a=>{const d=G(a.v);if(!d)return false;if(a.a==='web')return lade(d,a.z).ok;const r=hinUndZurueck(d,a.z);return r.ok&&!r.h.doppelt};
+const FEHLER=[n=>{n.k=n.k.filter(k=>k.id!=='k1')},n=>{n.k=n.k.filter(k=>k.id!=='k2')},n=>{n.k=n.k.filter(k=>k.id!=='k3')},n=>{n.k=n.k.filter(k=>k.id!=='k5')},n=>{n.k=n.k.filter(k=>k.id!=='k7')},n=>{n.g[0].gw=''},n=>{n.g[1].gw='192.168.0.11'},n=>{n.g[0].dns='192.168.1.2'},n=>{n.g[1].dns=''},n=>{n.g[3].p[0].ip='192.168.7.12'},n=>{n.g[3].p[0].ip='192.168.0.21'},n=>{n.g[6].web.an=false},n=>{n.g[7].ds.an=false},n=>{n.g[7].ds.l=[['www.speiche.test','192.168.1.100']]},n=>{n.g[7].ds.l=[['www.speichen.test','192.168.1.10']]},n=>{n.g[4].p[1].ip='192.168.2.1'},n=>{n.g[6].gw=''},n=>{n.g[1].an=false}];
+function ueberraschung(z){const n=startnetz(5),i=z===undefined?Math.floor(Math.random()*FEHLER.length):z;FEHLER[i](n);const alt=N;N=n;n.auf=PRUEF.filter(a=>!erfuellt(a)).map(a=>({...a}));N=alt;return n}
+/* ---------- Zeichnungen ---------- */
+const R=(x,y,w,h,f,r=3,s='#222',b=1.8)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="${b}"/>`;
+const BILD={
+ notebook:R(-26,-26,52,34,'#BFE3E6')+R(-21,-21,42,24,'#fff',2,'#222',1.2)+'<polygon points="-34,20 34,20 27,8 -27,8" fill="#D9DDE2" stroke="#222" stroke-width="1.8"/>',
+ pc:R(-32,-28,44,32,'#BFE3E6')+R(-28,-24,36,22,'#fff',2,'#222',1.2)+R(-15,4,10,9,'#D9DDE2',0)+R(-24,13,28,5,'#D9DDE2',2)+R(17,-28,17,46,'#D9DDE2')+'<circle cx="25" cy="-19" r="2.4" fill="#1E7F4F"/><path d="M21,-10 h9 M21,-5 h9" stroke="#222" stroke-width="1.5"/>',
+ tablet:R(-19,-28,38,52,'#2F3B45',6)+R(-15,-23,30,40,'#BFE3E6',2,'#222',1)+'<circle cx="0" cy="20.5" r="1.9" fill="#fff"/>',
+ handy:R(-13,-27,26,50,'#2F3B45',5)+R(-10,-21,20,36,'#BFE3E6',1,'#222',1)+'<circle cx="0" cy="19" r="2" fill="#fff"/>',
+ drucker:R(-18,-26,36,18,'#fff',1)+R(-30,-10,60,26,'#D9DDE2',4)+R(-18,8,36,16,'#fff',1)+'<path d="M-12,14 h24 M-12,19 h16" stroke="#777" stroke-width="1.4"/><circle cx="22" cy="-3" r="2.4" fill="#1E7F4F"/>',
+ server:R(-18,-30,36,54,'#D9DDE2')+[0,1,2].map(i=>R(-13,-24+i*13,26,8,'#fff',2,'#222',1.2)+`<circle cx="8" cy="${-20+i*13}" r="2" fill="#1E7F4F"/>`).join('')+'<path d="M-11,18 h22" stroke="#222" stroke-width="1.6"/>',
+ switch:R(-36,-14,72,28,'#3C4A57',4)+[0,1,2,3,4].map(i=>R(-29+i*12,-5,8,9,'#F2C14E',1,'#222',1)).join('')+'<circle cx="31" cy="-8" r="2" fill="#7CE3A1"/>',
+ ap:'<path d="M-28,10 v5 a28,9 0 0 0 56,0 v-5" fill="#D9DDE2" stroke="#222" stroke-width="1.8"/><ellipse cx="0" cy="10" rx="28" ry="9" fill="#fff" stroke="#222" stroke-width="1.8"/>'+[8,16,24].map(r=>`<path d="M${-r},${-4-r*.35} A${r*1.15},${r*1.15} 0 0 1 ${r},${-4-r*.35}" fill="none" stroke="#0B6E75" stroke-width="3" stroke-linecap="round"/>`).join(''),
+ router:'<path d="M-20,-6 V-30 M20,-6 V-30" stroke="#222" stroke-width="3.4" stroke-linecap="round"/>'+R(-34,-8,68,24,'#0B6E75',6)+'<circle cx="-20" cy="4" r="2.6" fill="#7CE3A1"/><circle cx="-10" cy="4" r="2.6" fill="#7CE3A1"/>'+[0,1,2].map(i=>R(4+i*9,-1,7,8,'#F2C14E',1,'#222',1)).join('')};
+const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const svg=$('#svg'),pn=$('#pn'),st=$('#st');
+let modus='b',wahl=null,tool=null,app={},LOG={},AUS={},WEB={},paket=null,spur=null,lauf=0,schritt=false,zurueck=[],vor=[],letzteEingabe=null,vb=[0,0,1000,700];
+/* ---------- Stand, Rueckgaengig ---------- */
+const LS={get(k){try{return JSON.parse(localStorage.getItem('netzlabor.'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('netzlabor.'+k,JSON.stringify(v))}catch(e){}}};
+const foto=()=>JSON.stringify(N);
+function merk(s){zurueck.push(s||foto());if(zurueck.length>80)zurueck.shift();vor=[]}
+function sicher(){LS.set('stand',N);knoepfe()}
+function setze(j,meld){N=typeof j==='string'?JSON.parse(j):j;if(wahl&&!(wahl.k?N.k.find(k=>k.id===wahl.k):G(wahl.g)))wahl=null;stopp();sicher();alles();if(meld)sag(meld)}
+function neuesNetz(n,meld){merk();LS.set('vorher',N);LOG={};AUS={};WEB={};app={};wahl=null;tool=null;setze(n,meld)}
+const neueId=v=>{let i=1;const da=new Set([...N.g,...N.k].map(x=>x.id));while(da.has(v+i))i++;return v+i};
+function gueltig(n){return n&&Array.isArray(n.g)&&Array.isArray(n.k)&&n.g.every(d=>TYP[d.t]&&typeof d.id==='string'&&isFinite(d.x)&&isFinite(d.y)&&(TYP[d.t].l2||Array.isArray(d.p)))&&n.k.every(k=>n.g.some(d=>d.id===k.a)&&n.g.some(d=>d.id===k.b))}
+let sagT;function sag(t,art=''){st.innerHTML=t?`<div class="${art}"><span>${E(t)}</span></div>`:'';clearTimeout(sagT);if(t&&!tool)sagT=setTimeout(hinweis,art==='f'?5200:3600)}
+function hinweis(){clearTimeout(sagT);let t='';if(tool)t=tool.a?`Tippe jetzt auf das zweite Gerät. (Erstes Gerät: ${G(tool.a).n})`:'Verbinden: Tippe auf das erste Gerät.';else if(!N.g.length)t=modus==='b'?'Ziehe Geräte auf die Fläche. Oder tippe auf ein Gerät.':'Hier ist noch kein Netz. Tippe auf „Bauen“.';else if(modus==='t'&&!wahl)t='Tippe auf ein Gerät. Dann kannst du es benutzen.';else if(modus==='b'&&!wahl&&!N.k.length)t='Tippe auf „Verbinden“. Tippe dann auf zwei Geräte.';st.innerHTML=t?`<div><span>${E(t)}</span></div>`:''}
+/* ---------- Flaeche ---------- */
+function sicht(){const b=svg.getBoundingClientRect();if(!b.width)return;let W=1000,H=Math.max(560,1000*b.height/b.width),x=0,y=0;
+  if(N.g.length&&(wahl||modus==='t')&&!tool){const X=N.g.map(d=>d.x),Y=N.g.map(d=>d.y),x0=Math.min(...X)-95,x1=Math.max(...X)+95,y0=Math.min(...Y)-62,y1=Math.max(...Y)+(N.auf?wahl?150:230:120);W=Math.max(x1-x0,b.width/1.25);H=Math.max(y1-y0,b.height/1.25);const s=Math.max(W/b.width,H/b.height);W=s*b.width;H=s*b.height;x=(x0+x1-W)/2;y=(y0+y1-H)/2}
+  else{const yy=Math.max(H,...N.g.map(d=>d.y+90));if(yy>H){const s=yy/b.height;W=s*b.width;x=-(W-1000)/2;H=yy}}
+  vb=[x,y,W,H];svg.setAttribute('viewBox',vb.map(v=>v.toFixed(1)).join(' '))}
+const txt=(x,y,t,gr=17,f='#15262a',fett=650)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${gr}" font-weight="${fett}" fill="${f}" stroke="#fff" stroke-width="5" stroke-linejoin="round" style="paint-order:stroke">${E(t)}</text>`;
+function zeichne(){let s='';
+  for(const k of N.k){const a=G(k.a),b=G(k.b),an=wahl&&wahl.k===k.id;s+=`<g data-k="${k.id}"><path d="M${a.x},${a.y} L${b.x},${b.y}" stroke="transparent" stroke-width="34"/><path d="M${a.x},${a.y} L${b.x},${b.y}" stroke="${an?'#E4572E':k.f?'#0B6E75':'#222'}" stroke-width="${an?6:3.4}" ${k.f?'stroke-dasharray="10 8"':''}/></g>`}
+  if(spur)for(let i=1;i<spur.length;i++){const a=G(spur[i-1]),b=G(spur[i]);if(a&&b)s+=`<path d="M${a.x},${a.y} L${b.x},${b.y}" stroke="#FFC93C" stroke-width="9" stroke-opacity=".6" pointer-events="none"/>`}
+  for(const d of N.g){const an=(wahl&&wahl.g===d.id)||(tool&&tool.a===d.id);s+=`<g data-g="${d.id}" transform="translate(${d.x},${d.y})" role="button" tabindex="0" aria-label="${E(TYP[d.t].n+' '+d.n)}" style="cursor:pointer"><rect x="-48" y="-44" width="96" height="104" rx="12" fill="${an?'#FFC93C':'#fff'}" fill-opacity="${an?.55:.01}" stroke="${an?'#8a6500':'none'}" stroke-width="2"/><g ${d.an?'':'opacity=".35"'} transform="scale(1.12)">${BILD[d.t]}</g>${txt(0,44,d.n)}${d.an?(d.t!=='router'&&d.p&&d.p[0].ip?txt(0,61,d.p[0].ip,14.5,'#0B5F66',600):''):txt(0,61,'aus',14.5,'#B3261E')}</g>`}
+  for(const d of N.g)if(d.t==='router')d.p.forEach((q,i)=>{const k=amPort(d.id,i);if(!k||!q.ip)return;const o=G(andere(k,d.id).id),L=Math.hypot(o.x-d.x,o.y-d.y)||1,f=Math.min(.5,88/L);s+=`<g pointer-events="none">${txt(d.x+(o.x-d.x)*f,d.y+(o.y-d.y)*f-(Math.abs(o.y-d.y)<60?9:-5),q.ip,13.5,'#0B5F66',600)}</g>`});
+  s+='<g id="pk" pointer-events="none"></g>';svg.innerHTML=s;malPaket()}
+function malPaket(){const e=$('#pk');if(!e)return;if(!paket){e.innerHTML='';return}const{x,y,txt:t,f,x:_,fehl}=paket,w=Math.max(54,t.length*9.2+18);
+  const ry=y<vb[1]+90?y+46:y-46,tx=Math.min(Math.max(x,vb[0]+w/2+4),vb[0]+vb[2]-w/2-4);
+  e.innerHTML=fehl?`<circle cx="${x}" cy="${y}" r="21" fill="#B3261E" stroke="#fff" stroke-width="3"/><path d="M${x-9},${y-9} l18,18 M${x+9},${y-9} l-18,18" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`:`<rect x="${x-19}" y="${y-13}" width="38" height="26" rx="4" fill="#fff" stroke="${f}" stroke-width="3.5"/><path d="M${x-18},${y-11} L${x},${y+3} L${x+18},${y-11}" fill="none" stroke="${f}" stroke-width="3"/><rect x="${tx-w/2}" y="${ry-15}" width="${w}" height="29" rx="9" fill="${f}"/><text x="${tx}" y="${ry+5.5}" text-anchor="middle" font-size="16.5" font-weight="700" fill="#fff">${E(t)}</text>`}
+const ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const warte=ms=>new Promise(r=>setTimeout(r,ms));
+function stopp(){lauf++;paket=null;spur=null}
+/* Paket laeuft den Weg entlang */
+async function fahre(leg,nr,tempo=520){const w=leg.weg;spur=w;zeichne();const gleis=w.map(G);let a=gleis[0];
+  if(w.length===1){paket={x:a.x,y:a.y,txt:leg.txt,f:leg.f};malPaket();await warte(ruhig?0:tempo*.6)}
+  for(let i=1;i<gleis.length;i++){const b=gleis[i],t0=performance.now(),D=ruhig?1:tempo;for(;;){if(nr!==lauf)return false;const t=Math.min(1,(performance.now()-t0)/D);paket={x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t,txt:leg.txt,f:leg.f};malPaket();if(t>=1)break;await new Promise(requestAnimationFrame)}a=b;if(i<gleis.length-1)await warte(ruhig?0:tempo*.18)}
+  if(nr!==lauf)return false;if(!leg.ok){paket={x:a.x,y:a.y,txt:'',f:'',fehl:1};malPaket();await warte(ruhig?0:350)}return nr===lauf}
+/* ---------- Bedienung der Flaeche ---------- */
+const punkt=e=>{const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(svg.getScreenCTM().inverse())};
+let zug=null;
+svg.addEventListener('pointerdown',e=>{if(zug)return;e.preventDefault();if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();const g=e.target.closest('[data-g]'),k=e.target.closest('[data-k]'),p=punkt(e);zug={id:e.pointerId,g:g&&g.dataset.g,k:k&&k.dataset.k,x:e.clientX,y:e.clientY,p,weit:false};if(zug.g){const d=G(zug.g);zug.dx=d.x-p.x;zug.dy=d.y-p.y}try{svg.setPointerCapture(e.pointerId)}catch(x){}});
+svg.addEventListener('pointermove',e=>{if(!zug||e.pointerId!==zug.id)return;if(!zug.weit&&Math.hypot(e.clientX-zug.x,e.clientY-zug.y)>9){if(zug.g&&modus==='b'){zug.weit=true;zug.foto=foto();stopp()}else if(!zug.g)zug.weit=true}if(zug.weit&&zug.g){const p=punkt(e),d=G(zug.g);[d.x,d.y]=klemm(p.x+zug.dx,p.y+zug.dy);zeichne()}});
+const klemm=(x,y)=>[Math.round(Math.min(Math.max(x,vb[0]+52),vb[0]+vb[2]-52)),Math.round(Math.min(Math.max(y,vb[1]+48),vb[1]+vb[3]-68))];
+const los=e=>{if(!zug||e.pointerId!==zug.id)return;const z=zug;zug=null;if(z.weit){if(z.g){merk(z.foto);sicher()}return}if(e.type==='pointercancel')return;setTimeout(()=>getippt(z),0)};
+const getippt=z=>{if(z.g){if(G(z.g))tippG(z.g)}else if(z.k){if(N.k.some(k=>k.id===z.k))tippK(z.k)}else{if(tool&&tool.a){tool.a=null;zeichne();hinweis()}else if(!tool&&wahl){wahl=null;alles()}}};
+svg.addEventListener('pointerup',los);svg.addEventListener('pointercancel',los);
+svg.addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('[data-g]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();tippG(g.dataset.g)}});
+function tippG(id){if(tool){if(!tool.a||tool.a===id){tool.a=tool.a?null:id;zeichne();hinweis();return}const f=verbinde(tool.a,id);if(!f){tool.a=null}else{tool.a=null}alles();if(f)sag(f,'f'),setTimeout(()=>tool&&hinweis(),4200);return}
+  stoppWennAnders(id);wahl={g:id};alles()}
+function stoppWennAnders(id){if(!wahl||wahl.g!==id){stopp()}}
+function tippK(id){if(modus!=='b'){return}if(tool){sag('Tippe auf ein Gerät, nicht auf das Kabel.');return}stopp();wahl={k:id};alles()}
+/* ---------- Kabel und Funk ---------- */
+const hat=id=>linksVon(id).length>0;
+function verbinde(a,b){const A=G(a),B=G(b),ta=TYP[A.t],tb=TYP[B.t];
+  if(N.k.some(k=>(k.a===a&&k.b===b)||(k.a===b&&k.b===a)))return 'Diese zwei Geräte sind schon verbunden.';
+  if(A.t==='ap'&&B.t==='ap')return 'Zwei Accesspoints verbindest du über einen Switch.';
+  const ap=A.t==='ap'?A:B.t==='ap'?B:null,x=ap===A?B:A;let funk=false;
+  if(ap){if(TYP[x.t].end){if(!TYP[x.t].wl)return `„${x.n}“ hat hier kein WLAN. Verbinde das Gerät mit dem Switch.`;funk=true}else if(linksVon(ap.id).some(k=>!k.f))return 'Am Accesspoint steckt schon ein Kabel.'}
+  for(const d of[A,B])if(TYP[d.t].end){if(!funk&&!TYP[d.t].kab)return `Ein ${TYP[d.t].n} hat keine Buchse für ein Kabel. Verbinde es mit einem Accesspoint.`;if(hat(d.id))return `„${d.n}“ ist schon verbunden. Tippe auf die alte Linie. Dann kannst du sie entfernen.`}
+  const frei=(d)=>{const t=TYP[d.t],mx=t.end?1:d.t==='router'?d.p.length:t.max;let i=d.t==='ap'?(funk?1:0):0;for(;i<mx;i++)if(!amPort(d.id,i))return i;return -1};
+  const pa=frei(A),pb=frei(B);if(pa<0||pb<0){const v=pa<0?A:B;return v.t==='router'?`Alle Anschlüsse am Gerät „${v.n}“ sind belegt.`:`An „${v.n}“ ist kein Anschluss mehr frei.`}
+  merk();N.k.push(kab(neueId('k'),a,pa,b,pb,funk));sicher();sag((funk?'Funk: ':'Kabel: ')+A.n+' und '+B.n+' sind verbunden.','g');setTimeout(()=>tool&&hinweis(),1500);return null}
+/* ---------- Geraeteleiste ---------- */
+const pal=$('#pal');pal.innerHTML=`<button id="vb"><svg viewBox="-40 -30 80 60"><circle cx="-26" cy="8" r="9" fill="#fff" stroke="#222" stroke-width="3"/><circle cx="26" cy="-8" r="9" fill="#fff" stroke="#222" stroke-width="3"/><path d="M-17,6 C-4,-22 6,22 17,-6" fill="none" stroke="#0B6E75" stroke-width="5"/></svg>Verbinden</button>`+Object.keys(TYP).map(t=>`<button data-t="${t}"><svg viewBox="-40 -34 80 62">${BILD[t]}</svg>${TYP[t].n}</button>`).join('');
+let neu=null;const geist=$('#geist');
+pal.addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(!b||neu)return;e.preventDefault();neu={t:b.dataset.t,id:e.pointerId,x:e.clientX,y:e.clientY,weit:false};try{pal.setPointerCapture(e.pointerId)}catch(x){}});
+pal.addEventListener('pointermove',e=>{if(!neu||e.pointerId!==neu.id)return;if(!neu.weit&&Math.hypot(e.clientX-neu.x,e.clientY-neu.y)>9){neu.weit=true;if(!neu.t)return;geist.hidden=false;geist.innerHTML=`<svg viewBox="-42 -34 84 66" width="84" height="66">${BILD[neu.t]}</svg>`}if(neu.weit){geist.style.left=e.clientX+'px';geist.style.top=e.clientY+'px'}});
+const palLos=e=>{if(!neu||e.pointerId!==neu.id)return;const n=neu;neu=null;geist.hidden=true;if(e.type==='pointercancel')return;if(!n.t)return werkzeug();const b=svg.getBoundingClientRect();if(n.weit){if(e.clientX>b.left&&e.clientX<b.right&&e.clientY>b.top&&e.clientY<b.bottom){const p=punkt(e);legAb(n.t,p.x,p.y)}else sag('Lass das Gerät auf der weißen Fläche los.')}else{let i=0,x,y;do{x=vb[0]+130+(i%5)*170;y=vb[1]+100+Math.floor(i/5)*140;i++}while(i<60&&N.g.some(d=>Math.abs(d.x-x)<100&&Math.abs(d.y-y)<110));legAb(n.t,x,y)}};
+pal.addEventListener('pointerup',e=>setTimeout(()=>palLos(e),0));pal.addEventListener('pointercancel',palLos);
+pal.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(e.detail===0){neu={t:b.dataset.t,id:0,weit:false};palLos({pointerId:0,type:'x'})}});
+function werkzeug(){tool=tool?null:{a:null};wahl=null;alles();hinweis()}
+function legAb(t,x,y){merk();const da=new Set(N.g.map(d=>d.n));let n=TYP[t].n,i=2;while(da.has(n))n=TYP[t].n+' '+i++;[x,y]=klemm(x,y);const d=neuesGeraet(t,neueId('g'),n,x,y);N.g.push(d);tool=null;sicher();if(wahl)wahl={g:d.id};alles()}
+/* ---------- Zifferntastatur ---------- */
+const tast=(ende,extra='')=>`<div class="tast">${['1','2','3','⌫','4','5','6','.','7','8','9','0'].map(z=>`<button data-z="${z}" ${z==='⌫'?'aria-label="Löschen"':''}>${z}</button>`).join('')}<button class="b2" data-z="192.168.">192.168.</button><button class="b2 p" data-act="${ende[0]}">${ende[1]}</button></div>${extra}`;
+let feld=null;pn.addEventListener('focusin',e=>{if(e.target.matches('[data-num]'))feld=e.target;if(e.target.matches('[data-f]'))letzteEingabe=foto()});
+let unten=false;pn.addEventListener('pointerdown',e=>{unten=true;if(e.target.closest('[data-z],.ch button'))e.preventDefault()});
+function tippe(z){let f=feld&&pn.contains(feld)?feld:pn.querySelector('[data-num]');if(!f)return;if(document.activeElement!==f)f.focus({preventScroll:true});let a=f.selectionStart,b=f.selectionEnd;if(a===null)a=b=f.value.length;if(z==='⌫'){if(a===b&&a>0)a--;f.setRangeText('',a,b,'end')}else f.setRangeText(z,a,b,'end');f.dispatchEvent(new Event('input',{bubbles:true}));f.scrollLeft=9999}
+/* ---------- Bedienfeld rechts ---------- */
+const kopf=(t,b='Fertig')=>`<div class="pk"><h2>${E(t)}</h2><button data-act="zu" class="p">${b}</button></div>`;
+const inp=(f,wert,o='')=>`<input type="text" data-f="${f}" value="${E(wert)}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" ${o}>`;
+const ipFeld=(f,l,wert,o='')=>`<label>${l}${inp(f,wert,'data-num inputmode="none" '+o)}</label><div class="fe" data-e="${f}"></div>`;
+const mitWem=(d,i)=>{const k=amPort(d.id,i);return k?(k.f?'WLAN mit ':'Kabel zu ')+G(andere(k,d.id).id).n:'nicht verbunden'};
+function panel(){feld=null;
+  if(!wahl||tool){pn.hidden=true;return}pn.hidden=false;
+  if(wahl.k){const k=N.k.find(k=>k.id===wahl.k);pn.innerHTML=kopf(k.f?'Funk-Verbindung':'Kabel')+`<p>${E(G(k.a).n)} ↔ ${E(G(k.b).n)}</p><button class="w" data-act="kweg">🗑️ ${k.f?'Verbindung':'Kabel'} entfernen</button>`;return}
+  const d=G(wahl.g);pn.innerHTML=modus==='b'?bauen(d):testen(d);if(modus==='b')pn.querySelectorAll('[data-f]').forEach(f=>pruefe(f,d,true));const t=pn.querySelector('.term');if(t)t.scrollTop=t.scrollHeight}
+function bauen(d){const T=TYP[d.t];let s=kopf(T.n),li=`<label>Name${inp('n',d.n,'maxlength="22"')}</label><div class="fe" data-e="n"></div>`,re='';
+  if(T.end){li+=ipFeld('ip0','IP-Adresse',d.p[0].ip,'placeholder="zum Beispiel 192.168.0.10"')+ipFeld('m0','Subnetzmaske',d.p[0].m)+ipFeld('gw','Gateway (Ausgang aus dem Netz)',d.gw)+ipFeld('dns','DNS-Server',d.dns);re=tast(['weiter','Weiter'])+`<p class="kl">Verbindung: ${E(mitWem(d,0))}</p>`}
+  else if(d.t==='router'){li+=d.p.map((q,i)=>`<div class="port"><b>Anschluss ${i+1}: ${E(mitWem(d,i))}</b>${ipFeld('ip'+i,'IP-Adresse',q.ip)}${ipFeld('m'+i,'Subnetzmaske',q.m)}</div>`).join('')+(d.p.length<4?'<button data-act="port">+ Anschluss</button>':'');re=tast(['weiter','Weiter'])+`<label class="an2"><input type="checkbox" data-c="auto" ${d.auto?'checked':''}>Wege zu anderen Routern selbst finden</label>${ipFeld('gw','Nächster Router (nur ohne Häkchen nötig)',d.gw)}`}
+  else re=`<p class="kl">${linksVon(d.id).length} Verbindungen. Dieses Gerät braucht hier keine IP-Adresse.</p>`;
+  return s+`<div class="zwei"><div>${li}</div><div>${re}<div class="ch"><button data-act="strom">${d.an?'⏻ Ausschalten':'⏻ Einschalten'}</button><button class="w" data-act="gweg">🗑️ Löschen</button></div></div></div>`}
+const APPS={notebook:['web','cmd'],pc:['web','cmd'],tablet:['web','cmd'],handy:['web','cmd'],server:['ws','ds','cmd']},AN={web:'🌐 Browser',cmd:'⌨️ Befehlszeile',ws:'🖥️ Webserver',ds:'📖 DNS-Server'};
+function testen(d){let s=kopf(d.n,'Schließen');if(!d.an)return s+'<p>Das Gerät ist aus.</p><button class="p" data-act="strom">⏻ Einschalten</button>';
+  const L=APPS[d.t];if(!L)return s+(d.t==='drucker'?`<p>Der Drucker ist an und bereit.</p><p>Meine IP-Adresse: <b>${E(d.p[0].ip||'fehlt noch')}</b></p>`:d.t==='router'?`<p>Der Router verbindet Netze. Er arbeitet von allein.</p><table>${d.p.map((q,i)=>`<tr><td>Anschluss ${i+1}</td><td>${E(q.ip||'–')}</td><td>${E(mitWem(d,i))}</td></tr>`).join('')}</table>`:`<p>${d.t==='switch'?'Der Switch verteilt die Daten an die Geräte mit Kabel.':'Der Accesspoint macht WLAN.'} Er arbeitet von allein.</p>`)+'<p class="kl">Einstellungen änderst du unter „Bauen“.</p>';
+  const a=app[d.id]||(d.t==='server'&&/dns/i.test(d.n)?'ds':L[0]);app[d.id]=a;s+=`<div class="reiter">${L.map(x=>`<button data-app="${x}" class="${x===a?'an':''}">${L.length>2?AN[x].slice(AN[x].indexOf(' ')+1):AN[x]}</button>`).join('')}</div>`;
+  if(a==='cmd')return s+`<div class="zwei"><div><div class="term" aria-live="polite">${AUS[d.id]||E(d.n)+'\nTippe einen Befehl ein.'}</div><div class="zeile" style="margin-top:8px">${inp('cmd',(AUS['v'+d.id]||''),'data-num inputmode="none" placeholder="ping …" aria-label="Befehl"')}</div></div><div><div class="ch"><button data-b="ping ">ping</button><button data-b="ipconfig">ipconfig</button><button data-act="letzter">↻ letzter</button><button data-act="abc">ABC</button></div>${tast(['los','Enter ⏎'])}</div></div>`;
+  if(a==='web'){const w=WEB[d.id]||{};return s+`<div class="zwei"><div><label>Adresse (URL)${inp('url',w.url||'','inputmode="url" enterkeyhint="go" placeholder="http://"')}</label><div class="ch"><button data-u="http://">http://</button><button data-u="www.">www.</button><button data-u=".test">.test</button><button data-act="leer" aria-label="Adresse löschen">⌫</button><button class="p" data-act="hol">Öffnen</button></div><div class="web ${w.fehl?'x':''}" id="seite">${w.html||'<p class="kl">Hier erscheint die Webseite.</p>'}</div></div><div><label class="an2"><input type="checkbox" data-c="schritt" ${schritt?'checked':''}>Schritt für Schritt zeigen</label><ol class="sch">${(w.S||[]).map(x=>`<li class="${x.x?'x':''}"><b>${x.n}</b><span>${E(x.t)}</span></li>`).join('')}</ol>${w.halt?'<button class="p" data-act="nx">Nächster Schritt ▶</button>':''}</div></div>`}
+  if(a==='ws'){const w=d.web,L2=LOG[d.id]||[],f=app['f'+d.id]&&w.s[app['f'+d.id]]!==undefined?app['f'+d.id]:'index.html';app['f'+d.id]=f;return s+`<div class="zwei"><div><p><span class="led ${w.an?'an':''}"></span>Der Webserver <b>${w.an?'läuft':'ist aus'}</b>. <button class="${w.an?'':'p'}" data-act="wsan">${w.an?'Stoppen':'Starten'}</button></p><label>Protokoll: Wer war da?</label><div class="term" style="min-height:60px">${L2.length?L2.map(z=>`<span class="y">Anfrage von ${E(z[0])}</span>\n&gt;&gt; ${E(z[1])}\n   ${E(z[2])}\n&lt;&lt; HTTP/1.1 ${E(z[3])}`).join('\n\n'):'noch keine Anfrage'}</div></div><div><label>Dateien</label><div class="ch">${Object.keys(w.s).map(x=>`<button data-d="${E(x)}" class="${x===f?'an':''}">${E(x)}</button>`).join('')}<button data-act="neud">+ neue Datei</button></div><label>Text von ${E(f)}<textarea rows="6" data-f="html" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">${E(w.s[f])}</textarea></label><p class="kl">&lt;h1&gt; heißt Überschrift. &lt;p&gt; heißt Absatz. Vorschau:</p><div class="web" id="vs">${rein(w.s[f])}</div></div></div>`}
+  const D=d.ds;return s+`<div class="zwei"><div><p><span class="led ${D.an?'an':''}"></span>Der DNS-Server <b>${D.an?'läuft':'ist aus'}</b>. <button class="${D.an?'':'p'}" data-act="dsan">${D.an?'Stoppen':'Starten'}</button></p><table>${D.l.length?D.l.map((x,i)=>`<tr><td>${E(x[0])}</td><td>${E(x[1])}</td><td style="width:54px;padding:2px"><button class="w" data-x="${i}" aria-label="${E(x[0])} löschen" style="min-width:44px;padding:0">✕</button></td></tr>`).join(''):'<tr><td>Die Liste ist noch leer.</td></tr>'}</table></div><div><label>Name${inp('dn',app.dn||'','inputmode="url" placeholder="www.…"')}</label><label>IP-Adresse${inp('di',app.di||'','data-num inputmode="none"')}</label><div class="fe" data-e="di"></div>${tast(['dplus','Hinzufügen'])}</div></div>`}
+/* nur harmlose Tags */
+function rein(h){const ok={H1:1,H2:1,H3:1,P:1,B:1,I:1,U:1,UL:1,OL:1,LI:1,BR:1,STRONG:1,EM:1,HR:1},geh=n=>[...n.childNodes].map(k=>k.nodeType===3?E(k.nodeValue):k.nodeType===1?(ok[k.tagName]?(/^(BR|HR)$/.test(k.tagName)?`<${k.tagName}>`:`<${k.tagName}>${geh(k)}</${k.tagName}>`):/^(SCRIPT|STYLE)$/.test(k.tagName)?'':geh(k)):'').join('');return geh(new DOMParser().parseFromString(h,'text/html').body)}
+/* Eingaben pruefen */
+function pruefe(f,d,still){const k=f.dataset.f,e=pn.querySelector(`[data-e="${k}"]`);if(!e)return true;const v=f.value.trim(),ip=/^(ip\d|gw|dns)$/.test(k);let m='';
+  if(k==='n'){if(!v)m='Gib dem Gerät einen Namen.'}
+  else if(ip&&v){const t=v.split('.');if(/[^\d.]/.test(v))m='Nur Zahlen und Punkte sind erlaubt.';else if(t.some(x=>+x>255))m='Jede Zahl darf höchstens 255 sein.';else if(t.length>4)m='Das sind zu viele Zahlen. Es müssen vier sein.';else if(ipz(v)===null)m=still||document.activeElement!==f?'Es müssen vier Zahlen mit Punkten sein.':'…';
+    else if(/^ip/.test(k)){const mk=maskz((d.p[+k[2]]||{}).m),z=ipz(v);if(mk&&mk<0xFFFFFFFE&&(((z&~mk)>>>0)===0||((z&~mk)>>>0)===(~mk>>>0)))m='Diese Adresse ist für das ganze Netz reserviert. Nimm eine andere.';else{const o=N.g.find(x=>x.p&&x.p.some((q,i)=>q.ip===norm(v)&&!(x.id===d.id&&i===+k[2])));if(o)m='Achtung: Diese Adresse hat schon „'+o.n+'“.'}}}
+  else if(/^m\d/.test(k)&&maskz(v)===null)m='So sieht eine Maske aus: 255.255.255.0';
+  f.classList.toggle('falsch',!!m&&m!=='…'&&!m.startsWith('Achtung'));e.textContent=m;return !m||m.startsWith('Achtung')}
+pn.addEventListener('input',e=>{const f=e.target.closest('[data-f]'),c=e.target.closest('[data-c]'),d=wahl&&wahl.g&&G(wahl.g);if(!d)return;
+  if(c){if(c.dataset.c==='schritt'){schritt=c.checked;return}merk();d.auto=c.checked;sicher();return}if(!f)return;const k=f.dataset.f;
+  if(k==='cmd'){AUS['v'+d.id]=f.value;return}if(k==='url'){(WEB[d.id]=WEB[d.id]||{}).url=f.value;return}if(k==='dn'||k==='di'){app[k]=f.value;return}
+  const ein=()=>{if(letzteEingabe){merk(letzteEingabe);letzteEingabe=null}};
+  if(k==='html'){ein();d.web.s[app['f'+d.id]]=f.value;$('#vs').innerHTML=rein(f.value);sicher();return}
+  if(!pruefe(f,d))return;ein();const v=f.value.trim(),w=v?norm(v):'';if(k==='n')d.n=v;else if(k==='gw'||k==='dns')d[k]=w;else if(k[0]==='i')d.p[+k[2]].ip=w;else d.p[+k[1]].m=w;
+  stopp();sicher();zeichne();stoer();if(/^m\d/.test(k)){const i=pn.querySelector('[data-f="ip'+k[1]+'"]');pruefe(i,d,true)}});
+pn.addEventListener('focusout',e=>{const f=e.target.closest('[data-f]'),d=wahl&&wahl.g&&G(wahl.g);if(f&&d&&modus==='b')pruefe(f,d,true)});
+pn.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName==='TEXTAREA')return;const k=e.target.dataset.f;if(!k)return;e.preventDefault();tat(k==='cmd'?'los':k==='url'?'hol':k==='dn'?'dnw':k==='di'?'dplus':'weiter')});
+pn.addEventListener('click',e=>{const b=e.target.closest('button'),echt=unten||e.detail===0;unten=false;if(!b||!echt)return;const D=b.dataset,d=wahl&&wahl.g&&G(wahl.g);
+  if(D.z)return tippe(D.z);if(D.b){const f=pn.querySelector('[data-f="cmd"]');f.value=D.b;AUS['v'+d.id]=D.b;f.focus({preventScroll:true});f.setSelectionRange(99,99);return}
+  if(D.u){const f=pn.querySelector('[data-f="url"]');f.value+=D.u;f.dispatchEvent(new Event('input',{bubbles:true}));f.focus({preventScroll:true});f.setSelectionRange(999,999);return}
+  if(D.app){app[d.id]=D.app;stopp();zeichne();return panel()}if(D.d){app['f'+d.id]=D.d;return panel()}
+  if(D.x!==undefined){merk();d.ds.l.splice(+D.x,1);sicher();return panel()}if(D.act)tat(D.act)});
+let nx=null;
+function tat(a){const d=wahl&&wahl.g&&G(wahl.g);
+  if(a==='zu'){wahl=null;stopp();if(document.activeElement)document.activeElement.blur();return alles()}
+  if(a==='kweg'){merk();N.k=N.k.filter(k=>k.id!==wahl.k);wahl=null;sicher();alles();return sag('Entfernt. Mit ↶ holst du es zurück.')}
+  if(a==='gweg'){merk();N.k=N.k.filter(k=>k.a!==d.id&&k.b!==d.id);N.g=N.g.filter(x=>x!==d);wahl=null;stopp();sicher();alles();return sag('Gelöscht. Mit ↶ holst du es zurück.')}
+  if(a==='strom'){merk();d.an=!d.an;stopp();sicher();return alles()}
+  if(a==='port'){merk();d.p.push({ip:'',m:M24});sicher();return panel()}
+  if(a==='weiter'){const L=[...pn.querySelectorAll('input[data-f]')],i=L.indexOf(document.activeElement);const n=L[i+1];if(n){n.focus({preventScroll:true});n.setSelectionRange(99,99);n.scrollIntoView({block:'nearest'})}else tat('zu');return}
+  if(a==='abc'){const f=pn.querySelector('[data-f="cmd"]');f.blur();f.inputMode=f.inputMode==='text'?'none':'text';setTimeout(()=>f.focus(),30);return}
+  if(a==='letzter'){const f=pn.querySelector('[data-f="cmd"]');f.value=AUS['l'+d.id]||'';AUS['v'+d.id]=f.value;f.focus({preventScroll:true});return}
+  if(a==='los')return befehl(d);if(a==='hol')return holen(d);if(a==='nx'){if(nx)nx();return}
+  if(a==='leer'){const f=pn.querySelector('[data-f="url"]');f.value='';(WEB[d.id]=WEB[d.id]||{}).url='';f.focus();return}
+  if(a==='wsan'){merk();d.web.an=!d.web.an;sicher();panel();return stoer()}if(a==='dsan'){merk();d.ds.an=!d.ds.an;sicher();panel();return stoer()}
+  if(a==='neud'){let i=1,n='seite.html';while(d.web.s[n]!==undefined)n='seite'+(++i)+'.html';dialog(`<h2>Neue Datei</h2><label>Name der Datei<input type="text" id="dn" value="${n}" autocapitalize="off" autocorrect="off" spellcheck="false"></label><div class="ch"><button class="p" id="ok">Anlegen</button><button data-zu>Abbrechen</button></div>`);$('#ok').onclick=()=>{let v=$('#dn').value.trim().toLowerCase().replace(/[^a-z0-9_.-]/g,'');if(!v)return;if(!/\.html?$/.test(v))v+='.html';merk();if(d.web.s[v]===undefined)d.web.s[v]='<h1>Neue Seite</h1>\n<p>Text</p>';app['f'+d.id]=v;$('#dl').hidden=true;sicher();panel()};return}
+  if(a==='dnw'){const f=pn.querySelector('[data-f="di"]');f.focus({preventScroll:true});return}
+  if(a==='dplus'){const n=putz((app.dn||'').replace(/^https?:\/\//i,'').replace(/\/.*$/,'')),i=(app.di||'').trim(),f=pn.querySelector('[data-e="di"]');if(!/^[a-z0-9äöüß-]+(\.[a-z0-9äöüß-]+)+$/.test(n)){f.textContent='Der Name fehlt oder ist falsch. So geht es: www.beispiel.test';return}if(ipz(i)===null){f.textContent='Die IP-Adresse fehlt oder ist falsch.';return}merk();d.ds.l=d.ds.l.filter(x=>putz(x[0])!==n);d.ds.l.push([n,norm(i)]);app.dn=app.di='';sicher();panel();stoer();sag('Eintrag gespeichert.','g')}}
+/* ---------- Befehlszeile ---------- */
+const namen=w=>w.map(id=>G(id).n).join(' → ');
+async function befehl(d){const f=pn.querySelector('[data-f="cmd"]'),c=(f.value||'').trim().replace(/\s+/g,' ');if(!c)return;AUS['l'+d.id]=c;AUS['v'+d.id]='';f.value='';stopp();const nr=lauf;zeichne();
+  let o=(AUS[d.id]?AUS[d.id].split('\u200b').pop()+'\n\n\u200b':'')+'<b>&gt; '+E(c)+'</b>';const zeig=x=>{if(x)o+='\n'+x;AUS[d.id]=o;const t=pn.querySelector('.term');if(t&&wahl&&wahl.g===d.id){t.innerHTML=o;t.scrollTop=t.scrollHeight}};zeig();
+  const w=c.toLowerCase().split(' ');
+  if(w[0]==='ipconfig'||w[0]==='ifconfig'){zeig(`Name:         ${E(d.n)}\nIP-Adresse:   ${E(d.p[0].ip||'–')}\nSubnetzmaske: ${E(d.p[0].m)}\nGateway:      ${E(d.gw||'–')}\nDNS-Server:   ${E(d.dns||'–')}`);return}
+  if(w[0]!=='ping'){zeig('<span class="r">Diesen Befehl gibt es hier nicht.</span>\nEs gibt: ping und ipconfig');return}
+  let z=w[1];if(!z){zeig('<span class="r">Die Adresse fehlt.</span> Beispiel: ping 192.168.0.11');return}
+  if(/^[\d.]+$/.test(z)&&ipz(z)===null){zeig('<span class="r">Das ist keine IP-Adresse.</span>\nEs müssen vier Zahlen von 0 bis 255 sein.');return}
+  if(ipz(z)===null){const q=frageDns(d,z);if(q.r){if(!await fahre({...q.r.h,txt:z+'?',f:'#7A4FBF'},nr))return;if(q.r.h.ok&&q.err!=='dnsaus'&&!await fahre({...q.r.z,txt:q.ok?q.ip:'unbekannt',f:'#7A4FBF'},nr))return}if(!q.ok){zeig('<span class="r">Der Name '+E(z)+' ist unbekannt.</span>\nPrüfe den Namen und den DNS-Server.');return}zeig(E(z)+' = '+q.ip);z=q.ip}
+  z=norm(z);const r=hinUndZurueck(d,z);let gut=0;
+  if(r.h.err==='ip'){zeig('<span class="r">Dieses Gerät hat noch keine IP-Adresse.</span>');return}
+  for(let i=1;i<=4;i++){const s=i===1?520:110;if(!await fahre({...r.h,txt:'ping?',f:'#C2571A'},nr,s))return;
+    if(r.h.ok&&!await fahre({...r.z,txt:'Antwort',f:'#1E7F4F'},nr,s))return;
+    if(r.ok){gut++;zeig(`<span class="g">Antwort von ${z}</span> (Paket ${i})`+(r.h.doppelt?'\n<span class="y">Noch eine Antwort von '+z+'!</span>':''))}else zeig(`<span class="r">${r.h.err==='keinweg'?'Zieladresse nicht erreichbar':'Timeout!'}</span> (Paket ${i})`)}
+  zeig(`4 gesendet, ${gut} empfangen, ${gut?0:100} % Paketverlust`);
+  zeig(r.h.doppelt?'<span class="y">Zwei Geräte haben diese Adresse!</span>':r.ok?'Die Verbindung klappt. Weg:\n'+E(namen(r.h.weg)):r.h.err==='keinweg'?'Das Ziel liegt in einem anderen Netz.\nPrüfe die Adresse und das Gateway.':'Es kommt keine Antwort.\nPrüfe Kabel, Gerät und Adressen.');
+  if(r.ok){paket=null;malPaket()}}
+/* ---------- Browser ---------- */
+async function holen(d){const f=pn.querySelector('[data-f="url"]'),u=f.value.trim();if(!u){sag('Tippe zuerst eine Adresse ein.','f');return}f.blur();stopp();const nr=lauf,r=lade(d,u),w=WEB[d.id]={url:u,S:[],html:'<p class="kl">Die Seite lädt …</p>'};
+  const zeig=()=>{if(wahl&&wahl.g===d.id&&app[d.id]==='web')panel()};
+  for(const s of r.S){w.S.push(s);w.halt=false;zeig();if(s.log){(LOG[s.log.id]=LOG[s.log.id]||[]).push(s.log.z);if(LOG[s.log.id].length>12)LOG[s.log.id].shift()}
+    if(s.leg){if(!await fahre(s.leg,nr))return}else await warte(ruhig?0:350);
+    if(nr!==lauf)return;if(schritt&&s!==r.S[r.S.length-1]){w.halt=true;zeig();await new Promise(k=>nx=k);nx=null;if(nr!==lauf)return}}
+  w.halt=false;w.fertig=1;if(r.ok){w.html=rein(r.html);paket=null}else{w.fehl=1;w.html=`<h2>⚠️ ${E(r.titel)}</h2><p>${E(r.txt)}</p>`}malPaket();zeig()}
+/* ---------- Stoerungen ---------- */
+let warOk='';
+function stoer(){const e=$('#auf');if(!N.auf){e.hidden=true;st.className='';return}const L=N.auf.map(erfuellt),n=L.filter(Boolean).length;e.hidden=false;st.className=N.auf?'oben':'';e.innerHTML=`<b>🧯 Störungen: ${n} von ${L.length} behoben</b>`+(wahl&&n<L.length?'':N.auf.map((a,i)=>`<p class="${L[i]?'ok':''}">${L[i]?'✅':'❌'} ${E(a.t)}</p>`).join(''))+(n===L.length&&!wahl?'<p class="ok">Super! Alles läuft wieder.</p><button data-next>Neue Störung</button>':'');
+  const z=L.join();if(z!==warOk&&warOk&&n>warOk.split(',').filter(x=>x==='true').length)sag('Störung behoben!','g');warOk=z;const b=e.querySelector('[data-next]');if(b)b.onclick=()=>neuesNetz(ueberraschung(),'Neue Störung! Finde den Fehler.')}
+/* ---------- Dialoge ---------- */
+const dl=$('#dl');function dialog(h){dl.innerHTML='<div role="dialog" aria-modal="true">'+h+'</div>';dl.hidden=false}
+dl.addEventListener('click',e=>{if(e.target===dl||e.target.closest('[data-zu]'))dl.hidden=true});
+const SN=[['Leeres Netz','Du baust alles selbst.'],['1 · Das Büro','2 Notebooks, Drucker, Switch'],['2 · Mit Router','Die Server sind noch aus.'],['3 · Alles fertig','Webseite und DNS laufen.'],['4 · Drei Störungen','Finde drei Fehler.'],['5 · Überraschung','Jedes Mal ein anderer Fehler.']];
+function start(n){dl.hidden=true;neuesNetz(n===0?{titel:'',g:[],k:[]}:n===5?ueberraschung():startnetz(n),n?'Startnetz '+n+' ist geöffnet.':'Leere Fläche.');schalte(n>=2?'t':'b')}
+$('#bn').onclick=()=>{const M=LS.get('meine')||{},v=LS.get('vorher');dialog(`<div class="pk"><h2>Netz öffnen</h2><button data-zu class="p">Schließen</button></div><h3>Startnetze</h3><div class="li">${SN.map((x,i)=>`<button data-s="${i}">${x[0]}<small>${x[1]}</small></button>`).join('')}</div><h3>Meine Netze auf diesem Gerät</h3>${Object.keys(M).length?'<table>'+Object.keys(M).map(n=>`<tr><td><button data-m="${E(n)}">📂 ${E(n)}</button></td><td style="width:62px"><button class="w" data-w="${E(n)}" aria-label="${E(n)} löschen">🗑️</button></td></tr>`).join('')+'</table>':'<p class="kl">Hier ist noch nichts. Tippe oben auf „Sichern“.</p>'}<div class="ch">${v&&v.g&&v.g.length?'<button id="vh">↶ Netz von vorher</button>':''}<button id="dt">📄 Datei öffnen</button></div>`);
+  dl.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>start(+b.dataset.s));dl.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{dl.hidden=true;neuesNetz(M[b.dataset.m],'„'+b.dataset.m+'“ ist geöffnet.')});dl.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{if(b.dataset.ja){delete M[b.dataset.w];LS.set('meine',M);$('#bn').onclick()}else{b.dataset.ja=1;b.textContent='Weg?'}});
+  if($('#vh'))$('#vh').onclick=()=>{dl.hidden=true;neuesNetz(v,'Das Netz von vorher ist wieder da.')};$('#dt').onclick=()=>$('#fi').click()};
+$('#fi').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const n=JSON.parse(await f.text());if(!gueltig(n))throw 0;dl.hidden=true;neuesNetz(n,'Die Datei ist geöffnet.')}catch(x){dl.hidden=true;sag('Das ist keine Datei vom Netz-Labor.','f')}};
+$('#bs').onclick=()=>{const M=LS.get('meine')||{};dialog(`<div class="pk"><h2>Netz sichern</h2><button data-zu class="p">Schließen</button></div><label>Name<input type="text" id="sn" value="${E(N.name||'')}" placeholder="zum Beispiel Netz-1" maxlength="30" autocomplete="off" autocorrect="off" spellcheck="false"></label><div class="fe" id="sf"></div><div class="ch"><button class="p" id="s1">💾 Auf diesem Gerät sichern</button><button id="s2">📄 Als Datei sichern</button></div><p class="kl">Auf diesem Gerät: Du findest das Netz unter „Netze“ wieder. Als Datei: Du kannst es weitergeben oder an einem anderen Gerät öffnen.</p>`);
+  const name=()=>{const v=$('#sn').value.trim();if(!v)$('#sf').textContent='Gib dem Netz einen Namen.';return v};
+  $('#s1').onclick=()=>{const v=name();if(!v)return;N.name=v;M[v]=JSON.parse(foto());LS.set('meine',M);sicher();dl.hidden=true;sag((LS.get('meine')||{})[v]?'„'+v+'“ ist gesichert.':'Sichern geht hier nicht. Nimm „Als Datei sichern“.',(LS.get('meine')||{})[v]?'g':'f')};
+  $('#s2').onclick=()=>{const v=name();if(!v)return;N.name=v;const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(N)],{type:'application/json'}));a.href=u;a.download=v.replace(/[^\wäöüÄÖÜß -]/g,'_')+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);dl.hidden=true;sag('Die Datei liegt bei den Downloads.','g')}};
+$('#bh').onclick=()=>dialog(`<div class="pk"><h2>So geht das Netz-Labor</h2><button data-zu class="p">Schließen</button></div><h3>🔨 Bauen</h3><ul><li>Ziehe Geräte mit dem Finger auf die Fläche.</li><li>Tippe auf <b>Verbinden</b>. Tippe dann auf zwei Geräte. Tippe zum Schluss noch einmal auf <b>Verbinden</b>.</li><li>Tippe auf ein Gerät. Gib Name und Adressen ein.</li><li>Tippe auf ein Kabel. Dann kannst du es entfernen.</li></ul><h3>▶ Testen</h3><ul><li>Tippe auf ein Notebook, einen PC, ein Tablet oder ein Handy: Dort gibt es Browser und Befehlszeile.</li><li>Tippe auf einen Server: Dort startest du Webserver und DNS-Server.</li><li><b>ping</b> testet eine Verbindung. Du siehst den Weg vom Paket.</li></ul><h3>Linien</h3><p>Durchgezogen heißt Kabel. Gestrichelt heißt WLAN (Funk).</p><p class="kl">Alles ist nur eine Übung auf deinem Gerät. Es geht nichts ins echte Internet.</p>`);
+$('#bu').onclick=()=>{if(!zurueck.length)return;vor.push(foto());setze(zurueck.pop());sag('Rückgängig')};$('#br').onclick=()=>{if(!vor.length)return;zurueck.push(foto());setze(vor.pop())};
+function knoepfe(){$('#bu').disabled=!zurueck.length;$('#br').disabled=!vor.length}
+function schalte(m){modus=m;tool=null;stopp();if(document.activeElement)document.activeElement.blur();alles()}
+$('#mb').onclick=()=>schalte('b');$('#mt').onclick=()=>schalte('t');
+function alles(){$('#mb').className=modus==='b'?'an':'';$('#mt').className=modus==='t'?'an':'';pal.style.display=modus==='b'?'':'none';$('#vb').className=tool?'an':'';panel();sicht();zeichne();stoer();knoepfe();hinweis()}
+/* kein Geister-Klick auf das Feld, das gerade aufgeht */
+for(const e of[svg,pal])e.addEventListener('touchend',x=>{if(x.cancelable)x.preventDefault()},{passive:false});
+addEventListener('resize',()=>{sicht();zeichne()});
+/* ---------- Start ---------- */
+function ausAdresse(){const m=location.hash.match(/^#start\/(\d)$/);if(!m||+m[1]>5)return false;history.replaceState(null,'',location.pathname+location.search);start(+m[1]);return true}
+{const s=LS.get('stand');if(gueltig(s))N=s;if(!ausAdresse()){alles()}}
+addEventListener('hashchange',ausAdresse);document.addEventListener('gesturestart',e=>e.preventDefault());
+</script></body></html>

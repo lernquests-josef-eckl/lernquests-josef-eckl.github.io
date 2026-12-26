@@ -168,5 +168,5 @@ b:{t:'Schulprojekt oder Unternehmen?',c:['Schulprojekt','Unternehmen'],i:[['mit 
 ['Wer legt den Termin der Projektprüfung fest?','die Schule','die Eltern','der Ausbildungsbetrieb']],
 p:[['Initiative','Auftrag verstehen, Ziel festlegen'],['Planung','Wer macht was bis wann?'],['Durchführung','herstellen und prüfen'],['Präsentation','Ergebnis und Weg zeigen'],['Reflexion','die eigene Arbeit bewerten']],
 l:{s:'Der {0} beschreibt die Aufgaben. In der {1} entsteht der Zeitplan. In der {2} stellen wir das Produkt her. In der {3} zeigen wir das Ergebnis. Alles sammeln wir in der {4}.',w:['Leittext','Planung','Durchführung','Präsentation','Projektmappe'],x:['Pause']},
-b:{t:'In welche Phase gehört das?',c:['Planung','Durchführung','Reflexion'],i:[['Aufgaben verteilen',0],['Brett zusägen',1],['„Wir hatten zu wenig Zeit.“',2],['Material auflisten',0],['Snack zubereiten',1],['Teamarbeit bewerten',2],['Kosten berechnen',0],['Infoblatt am Computer schreiben',1],['Tipps für das nächste Projekt',2]]}}
+b:{t:'In welche Phase gehört das?',c:['Planung','Durchführung','Reflexion'],i:[['Aufgaben verteilen',0],['Brett zusägen',1],['„Wir hatten zu wenig Zeit.“',2],['Material auflisten',0],['Snack zubereiten',1],['Teamarbeit bewerten',2],['Kosten berechnen',0],['Infoblatt am Tablet schreiben',1],['Tipps für das nächste Projekt',2]]}}
 ]};
