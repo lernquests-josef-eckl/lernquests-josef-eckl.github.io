@@ -1,0 +1,11 @@
+# Lerngehefte
+
+Digitale Teile der Lerngehefte: Lernspiele hinter den QR-Codes und Dateien für die Klasse.
+
+- `informatik/` Übungsseite Klasse 5 bis 10, Dateien unter `informatik/dateien/`
+- `excel-realschule/` Übungsdatei zum Excel-Lerngeheft
+- `mathe/` Pinos Eis-Expedition, Ganze Zahlen (Kopie aus dem Repo Mathe)
+
+Lösungen, Proben und die gedruckten Hefte gehören nicht in dieses öffentliche Repo.
+
+© 2026 Josef Eckl · Alle Rechte vorbehalten. Enthaltene fremde Software: sql.js, siehe `informatik/sql.js-LICENSE.txt`.
