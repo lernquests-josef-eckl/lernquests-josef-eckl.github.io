@@ -1385,6 +1385,33 @@ window.POD={
 ],
 "min": "0:48 min"
 },
+"f9": {
+"film": 1,
+"titel": "Der Kreislauf der Stoffe im Wald",
+"he": [
+9
+],
+"auftrag": "Verfolge ein Blatt: Was wird aus ihm, wenn es am Boden liegt?",
+"fragen": [
+[
+"Was machen die Zersetzer?",
+[
+"Mineralstoffe aus toten Resten",
+"Traubenzucker aus Licht",
+"Sauerstoff aus Laub"
+]
+],
+[
+"Wer ist ein Erzeuger?",
+[
+"die Eiche",
+"das Reh",
+"der Pilz"
+]
+]
+],
+"min": "0:51 min"
+},
 "f16": {
 "film": 1,
 "titel": "Mit dem Hebel wird Schweres leicht",
@@ -1894,6 +1921,114 @@ window.POD={
 ]
 ],
 "min": "1:22 min"
+},
+"f2": {
+"film": 1,
+"titel": "Wer hält die Karte am Glas fest?",
+"he": [
+2
+],
+"auftrag": "Achte auf die Pfeile: Von wo drückt die Luft auf die Karte?",
+"fragen": [
+[
+"Warum hält die Karte unter dem vollen Glas?",
+[
+"Die Luft drückt sie von unten an.",
+"Das Wasser klebt sie fest.",
+"Die Karte ist zu leicht zum Fallen."
+]
+],
+[
+"Wie ändert sich der Luftdruck auf einem hohen Berg?",
+[
+"Er wird kleiner.",
+"Er wird größer.",
+"Er bleibt gleich."
+]
+]
+],
+"min": "0:54 min"
+},
+"f7": {
+"film": 1,
+"titel": "Was macht ein Atom zu Kohlenstoff?",
+"he": [
+7
+],
+"auftrag": "Zähle mit: Welche Bausteine ändern sich, und wann entsteht ein neues Element?",
+"fragen": [
+[
+"Was bestimmt, welches Element ein Atom ist?",
+[
+"die Zahl der Protonen",
+"die Zahl der Neutronen",
+"die Massenzahl"
+]
+],
+[
+"Ein Kohlenstoff-Atom hat 6 Protonen und 7 Neutronen. Wie groß ist die Massenzahl?",
+[
+"13",
+"6",
+"7"
+]
+]
+],
+"min": "0:58 min"
+},
+"f14": {
+"film": 1,
+"titel": "Eine Runde mit dem Blut",
+"he": [
+14
+],
+"auftrag": "Verfolge das markierte Blutkörperchen: Wo wird es rot, wo wieder blau?",
+"fragen": [
+[
+"Wohin pumpt die rechte Herzkammer das Blut?",
+[
+"zur Lunge",
+"in den ganzen Körper",
+"in die linke Kammer"
+]
+],
+[
+"Welche Gefäße führen zum Herzen hin?",
+[
+"die Venen",
+"die Arterien",
+"die Kapillaren"
+]
+]
+],
+"min": "0:51 min"
+},
+"f16": {
+"film": 1,
+"titel": "Werden Elektronen in der Lampe verbraucht?",
+"he": [
+16
+],
+"auftrag": "Zähle die Elektronen vor und nach der Lampe. Was stellst du fest?",
+"fragen": [
+[
+"Was passiert mit den Elektronen in der Lampe?",
+[
+"Sie geben Energie ab.",
+"Sie werden verbraucht.",
+"Sie bleiben in der Lampe."
+]
+],
+[
+"Wann fließt Strom?",
+[
+"nur im geschlossenen Stromkreis",
+"auch bei offenem Schalter",
+"nur in der Batterie"
+]
+]
+],
+"min": "0:52 min"
 }
 },
 "9": {
@@ -2281,6 +2416,62 @@ window.POD={
 ]
 ],
 "min": "1:30 min"
+}
+},
+"8": {
+"f3": {
+"film": 1,
+"titel": "Warum dreht sich ein Elektromotor immer weiter?",
+"he": [
+3
+],
+"auftrag": "Achte auf die Farben am Rotor: Wann tauschen Nordpol und Südpol?",
+"fragen": [
+[
+"Was macht der Stromwender?",
+[
+"Er polt nach jeder halben Drehung um.",
+"Er macht den Strom stärker.",
+"Er hält den Rotor an."
+]
+],
+[
+"Was passiert ohne Stromwender?",
+[
+"Der Rotor bleibt stehen.",
+"Der Rotor dreht sich schneller.",
+"Der Dauermagnet wird schwächer."
+]
+]
+],
+"min": "0:57 min"
+},
+"f8": {
+"film": 1,
+"titel": "Vier Takte: So läuft ein Benzinmotor",
+"he": [
+8
+],
+"auftrag": "Beobachte Ventile und Kolben: Was tun sie in jedem Takt?",
+"fragen": [
+[
+"In welchem Takt treibt das heiße Gas den Kolben an?",
+[
+"im 3. Takt",
+"im 1. Takt",
+"im 4. Takt"
+]
+],
+[
+"Was gilt beim Verdichten?",
+[
+"Beide Ventile sind zu.",
+"Der Auslass ist offen.",
+"Der Kolben geht nach unten."
+]
+]
+],
+"min": "0:59 min"
 }
 }
 };
