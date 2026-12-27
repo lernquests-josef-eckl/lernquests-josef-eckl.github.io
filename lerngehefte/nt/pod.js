@@ -480,6 +480,114 @@ window.POD={
 ]
 ],
 "min": "1:26 min"
+},
+"f8": {
+"film": 1,
+"titel": "Wie bleibt der Blutzucker im Lot?",
+"he": [
+8
+],
+"auftrag": "Verfolge den Zucker: Wohin geht er bei Insulin, woher kommt er bei Glukagon?",
+"fragen": [
+[
+"Was bewirkt Insulin?",
+[
+"Der Blutzucker sinkt.",
+"Der Blutzucker steigt.",
+"Die Leber gibt Zucker ab."
+]
+],
+[
+"Wo wird bei Glukagon Zucker freigesetzt?",
+[
+"in der Leber",
+"in der Fettzelle",
+"in der Bauchspeicheldrüse"
+]
+]
+],
+"min": "1:01 min"
+},
+"f13": {
+"film": 1,
+"titel": "Meiose: Warum Geschwister verschieden sind",
+"he": [
+13
+],
+"auftrag": "Achte auf die Farben: Was trennt sich in der 1. Teilung, was in der 2. Teilung?",
+"fragen": [
+[
+"Was geschieht in der ersten Teilung?",
+[
+"Die Chromosomenpaare werden getrennt.",
+"Die Hälften jedes Chromosoms trennen sich.",
+"Zwei Zellen verschmelzen."
+]
+],
+[
+"Wie viele Chromosomen hat eine menschliche Geschlechtszelle?",
+[
+"23",
+"46",
+"92"
+]
+]
+],
+"min": "0:56 min"
+},
+"f20": {
+"film": 1,
+"titel": "Wie löst Waschmittel einen Fettfleck?",
+"he": [
+20
+],
+"auftrag": "Achte auf Kopf und Schwanz: Welcher Teil geht ins Fett, welcher bleibt im Wasser?",
+"fragen": [
+[
+"Welcher Teil des Tensids dringt in das Fett ein?",
+[
+"der fettliebende Schwanz",
+"der wasserliebende Kopf",
+"gar kein Teil"
+]
+],
+[
+"Warum bleiben die Fetttröpfchen getrennt?",
+[
+"Wasserliebende Köpfe umhüllen sie.",
+"Das Fett ist verschwunden.",
+"Das Wasser ist zu kalt."
+]
+]
+],
+"min": "0:59 min"
+},
+"f22": {
+"film": 1,
+"titel": "Wie weit fährt ein Auto noch beim Bremsen?",
+"he": [
+22
+],
+"auftrag": "Achte auf die beiden Wege: Wann fährt das Auto ungebremst, wann bremst es?",
+"fragen": [
+[
+"Woraus besteht der Anhalteweg?",
+[
+"aus Reaktionsweg und Bremsweg",
+"nur aus dem Bremsweg",
+"nur aus dem Reaktionsweg"
+]
+],
+[
+"Das Auto fährt doppelt so schnell. Wie ändert sich der Bremsweg?",
+[
+"Er wird viermal so lang.",
+"Er wird doppelt so lang.",
+"Er bleibt gleich."
+]
+]
+],
+"min": "0:59 min"
 }
 },
 "5": {
@@ -2031,6 +2139,725 @@ window.POD={
 "min": "0:52 min"
 }
 },
+"8": {
+"1": {
+"titel": "Magnet in der Spule: Gibt es Strom?",
+"he": [
+4
+],
+"auftrag": "Achte darauf, wann der Zeiger am Messgerät ausschlägt.",
+"dialog": [
+[
+"T",
+"Rocco, mein Magnet ist kaputt. Er steckt in der Spule und nichts passiert."
+],
+[
+"R",
+"Zeigt dein Messgerät wirklich gar keine Spannung an?"
+],
+[
+"T",
+"Null! Dabei ist es der stärkste Magnet, den ich gefunden habe."
+],
+[
+"R",
+"Der ist gesund. Viele denken: Magnet in der Spule, schon gibt es Spannung."
+],
+[
+"T",
+"Stimmt das denn nicht? Er ist doch drin."
+],
+[
+"R",
+"Drin sein reicht nicht. Denk an eine Rassel. Liegt sie still, hörst du nichts."
+],
+[
+"T",
+"Erst beim Schütteln geht es los. Mein Magnet macht also gerade Pause."
+],
+[
+"R",
+"Genau. Solange er ruht, ändert sich das Magnetfeld in der Spule nicht."
+],
+[
+"T",
+"Frage an euch: Ich ziehe ihn jetzt schnell heraus. Was macht der Zeiger? Was meinst du?"
+],
+[
+"R",
+"Er schlägt aus! Das Magnetfeld ändert sich, also entsteht eine Spannung."
+],
+[
+"T",
+"Sogar beim Herausziehen? Das hätte ich nicht gedacht."
+],
+[
+"R",
+"Ja, der Zeiger geht dann nur zur anderen Seite. Das alles heißt Induktion."
+],
+[
+"T",
+"Und wie bekomme ich mehr Spannung?"
+],
+[
+"R",
+"Mit einer schnelleren Bewegung, mehr Windungen oder einem stärkeren Magneten."
+],
+[
+"T",
+"Ich merke mir: Nur wenn sich das Magnetfeld ändert, entsteht Spannung."
+]
+],
+"fragen": [
+[
+"Der Magnet liegt still in der Spule. Was zeigt das Messgerät?",
+[
+"keine Spannung",
+"eine kleine Spannung",
+"eine große Spannung"
+]
+],
+[
+"Was passiert, wenn man den Magneten herauszieht?",
+[
+"Der Zeiger schlägt zur anderen Seite aus.",
+"Der Zeiger bleibt auf null.",
+"Der Magnet verliert seine Kraft."
+]
+],
+[
+"Wie wird die Spannung größer?",
+[
+"Man bewegt den Magneten schneller.",
+"Man lässt den Magneten länger liegen.",
+"Man nimmt weniger Windungen."
+]
+]
+],
+"min": "1:21 min"
+},
+"2": {
+"titel": "Wohin verschwindet die Energie?",
+"he": [
+7
+],
+"auftrag": "Finde heraus, was am Ende aus der Energie des Balls wird.",
+"dialog": [
+[
+"T",
+"Rocco, mein Ball springt jedes Mal ein bisschen niedriger. Er wird wohl müde."
+],
+[
+"R",
+"Müde wird nur, wer ihn aufheben muss. Was glaubst du, woran liegt es?"
+],
+[
+"T",
+"Ganz klar: Seine Energie ist verbraucht. Sie ist einfach weg."
+],
+[
+"R",
+"So sagen es viele. Aber Energie geht nie verloren."
+],
+[
+"T",
+"Wo steckt sie dann? Der Ball liegt doch ruhig da."
+],
+[
+"R",
+"Sie wurde umgewandelt. Erst Lageenergie, dann Bewegung, dann Spannenergie."
+],
+[
+"T",
+"Aber irgendwann springt er gar nicht mehr. Dann ist doch Schluss!"
+],
+[
+"R",
+"Nein, die Energie ist noch da. Sie hat sich nur gut verkleidet."
+],
+[
+"T",
+"Überlegt mal mit: Was ist mit Ball, Boden und Luft passiert? Was meinst du?"
+],
+[
+"R",
+"Sie sind ein klein wenig wärmer geworden. Die Energie ist jetzt Wärme."
+],
+[
+"T",
+"Dann hole ich mir die Wärme zurück und der Ball springt wieder!"
+],
+[
+"R",
+"Schön wäre es. Denk an einen Löffel Zucker im Schwimmbecken."
+],
+[
+"T",
+"Der ist noch da, aber überall verteilt. Den bekomme ich nie wieder."
+],
+[
+"R",
+"So ist es mit der Wärme. Sie verteilt sich und ist kaum noch nutzbar."
+],
+[
+"T",
+"Ich merke mir: Energie geht nicht verloren. Sie wird nur umgewandelt."
+]
+],
+"fragen": [
+[
+"Warum springt der Ball immer niedriger?",
+[
+"Ein Teil der Energie wird zu Wärme.",
+"Die Energie verschwindet ganz.",
+"Der Ball wird schwerer."
+]
+],
+[
+"Wofür steht der Zucker im Schwimmbecken?",
+[
+"für Wärme, die sich verteilt",
+"für Energie, die verschwindet",
+"für Lageenergie im Ball"
+]
+],
+[
+"Welcher Satz stimmt?",
+[
+"Energie wird nur umgewandelt.",
+"Energie wird beim Springen neu gemacht.",
+"Energie ist nach dem Springen weg."
+]
+]
+],
+"min": "1:20 min"
+},
+"3": {
+"titel": "Hilft ein Antibiotikum gegen Grippe?",
+"he": [
+14,
+15
+],
+"auftrag": "Achte darauf, gegen welche Erreger ein Antibiotikum hilft.",
+"dialog": [
+[
+"T",
+"Rocco, meine Tante hat Grippe. Ich habe noch ein altes Antibiotikum gefunden."
+],
+[
+"R",
+"Lass es bitte in der Schachtel. Es würde ihr nicht helfen."
+],
+[
+"T",
+"Wirklich? Ich dachte, das wirkt gegen alles, was krank macht."
+],
+[
+"R",
+"Das glauben viele. Aber es gibt verschiedene Erreger."
+],
+[
+"T",
+"Zum Beispiel Bakterien und Viren, oder?"
+],
+[
+"R",
+"Richtig. Stell dir ein Schloss vor. Ein Antibiotikum passt nur bei Bakterien."
+],
+[
+"T",
+"Also wie mein Hausschlüssel. Beim Nachbarn sperrt er auch nicht."
+],
+[
+"R",
+"Zum Glück für den Nachbarn!"
+],
+[
+"T",
+"Dann seid ihr dran: Grippe kommt von Viren. Hilft da ein Antibiotikum? Was meinst du?"
+],
+[
+"R",
+"Nein. Gegen Viren wirkt es nicht. Es ist der falsche Schlüssel."
+],
+[
+"T",
+"Und was schützt meine Tante beim nächsten Mal?"
+],
+[
+"R",
+"Eine Impfung. Dabei lernt der Körper den Erreger gefahrlos kennen."
+],
+[
+"T",
+"Lernen? Sitzt er dann etwa auf der Schulbank?"
+],
+[
+"R",
+"Fast. Er bildet Antikörper. Die passen genau zu diesem einen Erreger."
+],
+[
+"T",
+"Er übt also vorher, wie wir vor einer Probe."
+],
+[
+"R",
+"Schöner Vergleich. Und die Gedächtniszellen merken sich den Erreger."
+],
+[
+"T",
+"Ich merke mir: Antibiotika helfen gegen Bakterien, aber nicht gegen Viren."
+]
+],
+"fragen": [
+[
+"Warum hilft ein Antibiotikum nicht gegen Grippe?",
+[
+"Grippe kommt von Viren.",
+"Grippe kommt von Bakterien.",
+"Grippe ist zu harmlos."
+]
+],
+[
+"Was passiert bei einer Impfung?",
+[
+"Der Körper lernt den Erreger gefahrlos kennen.",
+"Der Körper bekommt ein Antibiotikum.",
+"Der Körper vergisst den Erreger."
+]
+],
+[
+"Was merkt sich einen Erreger?",
+[
+"die Gedächtniszellen",
+"die Bakterien",
+"das Antibiotikum"
+]
+]
+],
+"min": "1:24 min"
+},
+"4": {
+"titel": "Was kommt beim Kind im Bauch an?",
+"he": [
+19
+],
+"auftrag": "Achte darauf, was über die Nabelschnur zum Kind kommt.",
+"dialog": [
+[
+"T",
+"Rocco, meine Cousine ist schwanger. Wir haben uns alle so gefreut!"
+],
+[
+"R",
+"Wie schön! Dann wird bestimmt bald gefeiert."
+],
+[
+"T",
+"Ja. Ein Gast sagte: Ein Schluck Sekt schadet dem Kind doch nicht."
+],
+[
+"R",
+"Das hört man oft. Viele denken, das Kind ist im Bauch ganz abgeschirmt."
+],
+[
+"T",
+"Ist es das nicht? Es liegt doch gut eingepackt in der Fruchtblase."
+],
+[
+"R",
+"Das stimmt. Aber es will ja auch wachsen. Dafür braucht es Nährstoffe."
+],
+[
+"T",
+"Stimmt. Eine Küche hat es dort nicht."
+],
+[
+"R",
+"Es wird über Plazenta und Nabelschnur versorgt. Das ist wie ein Lieferweg."
+],
+[
+"T",
+"Nährstoffe und Sauerstoff kommen so an. Und Alkohol? Was meinst du?"
+],
+[
+"R",
+"Auch Alkohol kommt beim Kind an. Der Lieferweg hält ihn nicht auf."
+],
+[
+"T",
+"Dann zählt wirklich jeder Schluck. Was ist mit Nikotin?"
+],
+[
+"R",
+"Das gilt auch für Nikotin, Drogen und manche Medikamente."
+],
+[
+"T",
+"Meine Cousine nimmt manchmal eine Tablette. Was soll sie tun?"
+],
+[
+"R",
+"Vorher ärztlich fragen. Und alle können helfen: Stoßt gemeinsam mit Saft an."
+],
+[
+"T",
+"Das machen wir! Dann fühlt sie sich auch nicht allein."
+],
+[
+"R",
+"Genau. So passt die ganze Familie zusammen auf das Kind auf."
+],
+[
+"T",
+"Ich merke mir: Auch Alkohol kommt beim Kind an. Darum verzichtet man ganz darauf."
+]
+],
+"fragen": [
+[
+"Wie bekommt das Kind im Bauch seine Nährstoffe?",
+[
+"über Plazenta und Nabelschnur",
+"über das Fruchtwasser",
+"über die eigene Lunge"
+]
+],
+[
+"Warum schadet auch ein Schluck Sekt?",
+[
+"Der Alkohol kommt beim Kind an.",
+"Der Sekt ist zu kalt für das Kind.",
+"Das Kind bekommt dann keinen Sauerstoff."
+]
+],
+[
+"Was gilt für Medikamente in der Schwangerschaft?",
+[
+"Man fragt vorher ärztlich nach.",
+"Alle sind erlaubt.",
+"Sie kommen nie beim Kind an."
+]
+]
+],
+"min": "1:27 min"
+},
+"5": {
+"titel": "Fliegt beim Rufen Luft zu dir?",
+"he": [
+21
+],
+"auftrag": "Achte darauf, was beim Schall wirklich durch den Raum reist.",
+"dialog": [
+[
+"T",
+"Rocco, wenn ich rufe, fliegt dann meine Luft bis zu dir?"
+],
+[
+"R",
+"Hoffentlich nicht. Du hattest gerade Zwiebeln auf dem Brot!"
+],
+[
+"T",
+"Sehr witzig. Aber etwas muss doch zu deinem Ohr kommen."
+],
+[
+"R",
+"Ja, aber es ist nicht die Luft aus deinem Mund. Das verwechseln viele."
+],
+[
+"T",
+"Was kommt dann bei dir an?"
+],
+[
+"R",
+"Denk an die Welle im Stadion. Die Leute stehen auf und setzen sich wieder."
+],
+[
+"T",
+"Und die Welle läuft durch das ganze Stadion."
+],
+[
+"R",
+"Jetzt kommt die Frage: Laufen die Leute dabei mit?"
+],
+[
+"T",
+"Überlegt kurz alle mit: Wer reist da, die Leute oder die Welle? Was meinst du?"
+],
+[
+"R",
+"Nur die Welle! Alle Leute bleiben an ihrem Platz."
+],
+[
+"T",
+"Und bei der Luft ist es genauso?"
+],
+[
+"R",
+"Ja. Die Teilchen schwingen nur hin und her. Sie geben den Stups weiter."
+],
+[
+"T",
+"Wie bei einer Schlange, in der alle sanft weiterschubsen?"
+],
+[
+"R",
+"Ja, nur viel schneller. Am Ende kommt der Stups bei meinem Ohr an."
+],
+[
+"T",
+"Dann braucht Schall immer Teilchen, die ihn weitergeben. Und im All?"
+],
+[
+"R",
+"Dort ist fast nichts, was schwingen kann. Darum hört man dort keinen Schall."
+],
+[
+"T",
+"Ich merke mir: Nur der Stups reist. Die Teilchen schwingen hin und her."
+]
+],
+"fragen": [
+[
+"Was reist beim Schall durch den Raum?",
+[
+"der Stups von Teilchen zu Teilchen",
+"die Luft aus dem Mund",
+"ein einzelnes Teilchen"
+]
+],
+[
+"Was machen die Leute bei der Welle im Stadion?",
+[
+"Sie bleiben an ihrem Platz.",
+"Sie laufen mit der Welle mit.",
+"Sie tauschen ihre Plätze."
+]
+],
+[
+"Warum hört man im All keinen Schall?",
+[
+"Dort fehlen Teilchen, die ihn weitergeben.",
+"Dort ist es zu dunkel.",
+"Dort sind alle Töne zu tief."
+]
+]
+],
+"min": "1:23 min"
+},
+"6": {
+"titel": "Verschwindet Holz im Lagerfeuer?",
+"he": [
+23
+],
+"auftrag": "Finde heraus, was beim Verbrennen mit den Atomen passiert.",
+"dialog": [
+[
+"T",
+"Rocco, wir hatten gestern ein Lagerfeuer. Heute ist das ganze Holz weg."
+],
+[
+"R",
+"Und was lag noch da, außer verbrannten Würstchen?"
+],
+[
+"T",
+"Nur ein bisschen Asche. Das Feuer hat das Holz also vernichtet."
+],
+[
+"R",
+"Das denken viele, weil sie nur die Asche sehen."
+],
+[
+"T",
+"Aber das war ein richtig großer Stapel! Wo soll der denn jetzt sein?"
+],
+[
+"R",
+"Denk an ein Haus aus Bausteinen. Du zerlegst es und baust daraus ein Auto."
+],
+[
+"T",
+"Das Haus ist dann weg. Aber die Steine habe ich noch."
+],
+[
+"R",
+"Merk dir das gut. Die Steine in meinem Bild sind wie Atome."
+],
+[
+"T",
+"Jetzt ihr: Verschwinden beim Verbrennen Atome? Was meinst du?"
+],
+[
+"R",
+"Kein einziges! Sie ordnen sich nur um. So entstehen neue Stoffe."
+],
+[
+"T",
+"Warum ist die Asche dann so leicht?"
+],
+[
+"R",
+"Viele Atome stecken jetzt in Gasen. Die ziehen mit dem Rauch davon."
+],
+[
+"T",
+"Wie beim Auto aus Bausteinen: dieselben Steine, nur anders zusammengesteckt."
+],
+[
+"R",
+"So ist es. Und ein paar Steine sind eben davongeflogen."
+],
+[
+"T",
+"Jetzt ist es klar. Und warum war es am Feuer so schön warm?"
+],
+[
+"R",
+"Die Reaktion gibt Energie ab. Das nennt man exotherm."
+],
+[
+"T",
+"Ich merke mir: Atome verschwinden nicht. Sie ordnen sich nur um."
+]
+],
+"fragen": [
+[
+"Was passiert beim Verbrennen mit den Atomen?",
+[
+"Sie ordnen sich um.",
+"Sie verschwinden.",
+"Sie werden zu Wärme."
+]
+],
+[
+"Warum ist die Asche leichter als das Holz?",
+[
+"Viele Atome stecken jetzt in Gasen.",
+"Das Feuer hat Atome vernichtet.",
+"Asche besteht nicht aus Atomen."
+]
+],
+[
+"Was bedeutet exotherm?",
+[
+"Die Reaktion gibt Energie ab.",
+"Die Reaktion nimmt Energie auf.",
+"Die Reaktion macht neue Atome."
+]
+]
+],
+"min": "1:25 min"
+},
+"f3": {
+"film": 1,
+"titel": "Warum dreht sich ein Elektromotor immer weiter?",
+"he": [
+3
+],
+"auftrag": "Achte auf die Farben am Rotor: Wann tauschen Nordpol und Südpol?",
+"fragen": [
+[
+"Was macht der Stromwender?",
+[
+"Er polt nach jeder halben Drehung um.",
+"Er macht den Strom stärker.",
+"Er hält den Rotor an."
+]
+],
+[
+"Was passiert ohne Stromwender?",
+[
+"Der Rotor bleibt stehen.",
+"Der Rotor dreht sich schneller.",
+"Der Dauermagnet wird schwächer."
+]
+]
+],
+"min": "0:57 min"
+},
+"f8": {
+"film": 1,
+"titel": "Vier Takte: So läuft ein Benzinmotor",
+"he": [
+8
+],
+"auftrag": "Beobachte Ventile und Kolben: Was tun sie in jedem Takt?",
+"fragen": [
+[
+"In welchem Takt treibt das heiße Gas den Kolben an?",
+[
+"im 3. Takt",
+"im 1. Takt",
+"im 4. Takt"
+]
+],
+[
+"Was gilt beim Verdichten?",
+[
+"Beide Ventile sind zu.",
+"Der Auslass ist offen.",
+"Der Kolben geht nach unten."
+]
+]
+],
+"min": "0:59 min"
+},
+"f15": {
+"film": 1,
+"titel": "So wehrt sich dein Körper",
+"he": [
+15
+],
+"auftrag": "Achte auf die Formen: Wann passt ein Antikörper zum Erreger?",
+"fragen": [
+[
+"Was merken sich Gedächtniszellen?",
+[
+"den Erreger",
+"die Impfung",
+"die Haut"
+]
+],
+[
+"Warum wirst du nach einer Impfung oft nicht krank?",
+[
+"Passende Antikörper entstehen viel schneller.",
+"Der Erreger kommt nicht mehr in den Körper.",
+"Fresszellen werden größer."
+]
+]
+],
+"min": "0:56 min"
+},
+"f22": {
+"film": 1,
+"titel": "Der Weg des Schalls durch dein Ohr",
+"he": [
+22
+],
+"auftrag": "Verfolge die Schwingung: Welche Teile des Ohrs geben sie weiter?",
+"fragen": [
+[
+"In welcher Reihenfolge läuft der Schall?",
+[
+"Trommelfell, Gehörknöchelchen, Schnecke",
+"Schnecke, Trommelfell, Gehörgang",
+"Hörnerv, Schnecke, Trommelfell"
+]
+],
+[
+"Was zerstört zu viel Lärm für immer?",
+[
+"die Sinneszellen in der Schnecke",
+"die Ohrmuschel",
+"den Gehörgang"
+]
+]
+],
+"min": "0:48 min"
+}
+},
 "9": {
 "1": {
 "titel": "Ist CO₂ aus Holz weniger schlimm?",
@@ -2416,62 +3243,114 @@ window.POD={
 ]
 ],
 "min": "1:30 min"
-}
 },
-"8": {
 "f3": {
 "film": 1,
-"titel": "Warum dreht sich ein Elektromotor immer weiter?",
+"titel": "Wie wird Erdöl getrennt?",
 "he": [
 3
 ],
-"auftrag": "Achte auf die Farben am Rotor: Wann tauschen Nordpol und Südpol?",
+"auftrag": "Beobachte die Fraktionen: Wo wird welche flüssig?",
 "fragen": [
 [
-"Was macht der Stromwender?",
+"Wonach wird Erdöl im Turm getrennt?",
 [
-"Er polt nach jeder halben Drehung um.",
-"Er macht den Strom stärker.",
-"Er hält den Rotor an."
+"nach der Siedetemperatur",
+"nach der Farbe",
+"nach dem Alter"
 ]
 ],
 [
-"Was passiert ohne Stromwender?",
+"Was gilt für die Moleküle bei der Destillation?",
 [
-"Der Rotor bleibt stehen.",
-"Der Rotor dreht sich schneller.",
-"Der Dauermagnet wird schwächer."
+"Sie bleiben gleich.",
+"Sie zerfallen in neue Stoffe.",
+"Sie verbrennen im Turm."
 ]
 ]
 ],
-"min": "0:57 min"
+"min": "1:03 min"
 },
 "f8": {
 "film": 1,
-"titel": "Vier Takte: So läuft ein Benzinmotor",
+"titel": "Mädchen oder Junge: Was entscheidet?",
 "he": [
 8
 ],
-"auftrag": "Beobachte Ventile und Kolben: Was tun sie in jedem Takt?",
+"auftrag": "Achte auf die Zahl der Chromosomen: Wann sind es 23, wann 46?",
 "fragen": [
 [
-"In welchem Takt treibt das heiße Gas den Kolben an?",
+"Welche Zelle entscheidet über das Geschlecht des Kindes?",
 [
-"im 3. Takt",
-"im 1. Takt",
-"im 4. Takt"
+"die Samenzelle",
+"die Eizelle",
+"beide zusammen"
 ]
 ],
 [
-"Was gilt beim Verdichten?",
+"Wie viele Chromosomen hat eine Samenzelle?",
 [
-"Beide Ventile sind zu.",
-"Der Auslass ist offen.",
-"Der Kolben geht nach unten."
+"23",
+"46",
+"2"
 ]
 ]
 ],
-"min": "0:59 min"
+"min": "1:04 min"
+},
+"f13": {
+"film": 1,
+"titel": "Wie läuft eine Kettenreaktion ab?",
+"he": [
+13
+],
+"auftrag": "Vergleiche die Zahl der Spaltungen ohne und mit Steuerstäben.",
+"fragen": [
+[
+"Was entsteht bei der Spaltung eines Urankerns?",
+[
+"zwei Bruchstücke, Energie und 2 bis 3 Neutronen",
+"ein größerer Kern",
+"nur Dampf"
+]
+],
+[
+"Welche Aufgabe haben die Steuerstäbe?",
+[
+"Sie fangen Neutronen ein.",
+"Sie spalten Urankerne.",
+"Sie erzeugen Neutronen."
+]
+]
+],
+"min": "1:00 min"
+},
+"f15": {
+"film": 1,
+"titel": "Wie kommt ein Signal zum Muskel?",
+"he": [
+15
+],
+"auftrag": "Achte auf die Synapse: Was überquert dort den Spalt?",
+"fragen": [
+[
+"Wie gelangt das Signal über die Synapse?",
+[
+"durch Botenstoffe",
+"durch Blut",
+"durch Schallwellen"
+]
+],
+[
+"Welcher Weg vom Reiz zur Reaktion ist richtig?",
+[
+"Auge, Nerv, Gehirn, Nerv, Muskel",
+"Muskel, Gehirn, Auge, Nerv, Hand",
+"Auge, Muskel, Nerv, Gehirn, Nerv"
+]
+]
+],
+"min": "1:01 min"
 }
 }
 };

@@ -480,6 +480,33 @@ window.POD={
 ]
 ],
 "min": "1:22 min"
+},
+"f6": {
+"film": 1,
+"titel": "Wie entsteht der Kurs einer Aktie?",
+"he": [
+6
+],
+"auftrag": "Achte darauf, wie viele kaufen und wie viele verkaufen wollen.",
+"fragen": [
+[
+"Viele wollen eine Aktie kaufen, wenige verkaufen. Was passiert mit dem Kurs?",
+[
+"Er steigt.",
+"Er fällt.",
+"Er bleibt immer gleich."
+]
+],
+[
+"Was besitzt man mit einer Aktie?",
+[
+"einen Anteil an einer Aktiengesellschaft",
+"einen Kredit bei der Bank",
+"ein Sparbuch"
+]
+]
+],
+"min": "0:59 min"
 }
 },
 "5": {
@@ -866,6 +893,33 @@ window.POD={
 ]
 ],
 "min": "1:21 min"
+},
+"f3": {
+"film": 1,
+"titel": "Wie wird aus einem schlechten Arbeitsplatz ein gesunder?",
+"he": [
+3
+],
+"auftrag": "Achte auf Ben: Was ändert er an seinem Arbeitsplatz?",
+"fragen": [
+[
+"Wo sollen deine Füße beim Arbeiten sein?",
+[
+"auf dem Boden",
+"in der Luft",
+"auf dem Stuhl"
+]
+],
+[
+"Was brauchst du nach einer Weile?",
+[
+"eine kurze Pause",
+"helleres Licht",
+"einen höheren Stuhl"
+]
+]
+],
+"min": "0:49 min"
 }
 },
 "6": {
@@ -1348,6 +1402,33 @@ window.POD={
 ]
 ],
 "min": "1:20 min"
+},
+"f10": {
+"film": 1,
+"titel": "Wann entsteht ein Kaufvertrag?",
+"he": [
+10
+],
+"auftrag": "Achte auf den Moment, in dem der Vertrag entsteht.",
+"fragen": [
+[
+"Wann entsteht ein Kaufvertrag?",
+[
+"wenn sich beide einig sind",
+"erst beim Bezahlen",
+"nur mit einer Unterschrift"
+]
+],
+[
+"Was muss die Verkäuferin tun?",
+[
+"die Ware übergeben",
+"den Preis bezahlen",
+"den Vertrag aufschreiben"
+]
+]
+],
+"min": "0:54 min"
 }
 },
 "7": {
@@ -1446,6 +1527,966 @@ window.POD={
 ]
 ],
 "min": "1:19 min"
+},
+"2": {
+"titel": "Muss ich für den Beruf schon alles können?",
+"he": [
+4
+],
+"auftrag": "Höre zu und achte auf den Unterschied: Interesse und Fähigkeit.",
+"dialog": [
+[
+"T",
+"Rocco, ich kann nicht Zimmerer werden. Ich messe immer daneben."
+],
+[
+"R",
+"Baust du denn gern mit Holz?"
+],
+[
+"T",
+"Total gern! Ich habe sogar ein Vogelhaus gebaut. Leider ist es schief. Aber der Beruf verlangt genaues Messen. Also passt er nicht."
+],
+[
+"R",
+"Nicht so schnell. Schau zuerst auf dein Interesse und deine Fähigkeit."
+],
+[
+"T",
+"Ist das nicht dasselbe?"
+],
+[
+"R",
+"Nein. Interesse heißt: Das mache ich gern. Fähigkeit heißt: Das kann ich gut."
+],
+[
+"T",
+"Und wenn mir eine Fähigkeit noch fehlt? Ist der Beruf dann verloren? Was meinst du?"
+],
+[
+"R",
+"Nein. Denk an das Radfahren. Konntest du das am ersten Tag?"
+],
+[
+"T",
+"Am ersten Tag konnte ich vor allem eines: umfallen."
+],
+[
+"R",
+"Siehst du. Du hast geübt, bis es ging. Auch genaues Messen kannst du lernen."
+],
+[
+"T",
+"Sind mir die Anforderungen dann egal?"
+],
+[
+"R",
+"Nein. Vergleiche dich ehrlich mit ihnen. So merkst du, was dir noch fehlt."
+],
+[
+"T",
+"Und was mache ich, wenn ich mich selbst falsch einschätze?"
+],
+[
+"R",
+"Dann frag andere. So sehen sie dich: Das ist dein Fremdbild."
+],
+[
+"T",
+"Ich merke mir: Ein Beruf kann passen, auch wenn ich noch etwas lernen muss."
+]
+],
+"fragen": [
+[
+"Was bedeutet Interesse?",
+[
+"Das mache ich gern.",
+"Das kann ich gut.",
+"Das verlangt der Beruf."
+]
+],
+[
+"Toni misst noch ungenau. Was rät Rocco?",
+[
+"Messen kann man lernen.",
+"Toni soll einen anderen Beruf suchen.",
+"Messen ist im Beruf egal."
+]
+],
+[
+"Was ist ein Fremdbild?",
+[
+"So sehen mich andere.",
+"So sehe ich mich selbst.",
+"So sieht der Beruf aus."
+]
+]
+],
+"min": "1:21 min"
+},
+"3": {
+"titel": "Warum kosten Schirme bei Regen mehr?",
+"he": [
+8
+],
+"auftrag": "Höre zu und finde heraus, was sich über Nacht geändert hat.",
+"dialog": [
+[
+"T",
+"Rocco, der Laden ist gemein! Der Schirm kostet heute zwei Euro mehr."
+],
+[
+"R",
+"Lass mich raten: Draußen regnet es gerade ziemlich stark?"
+],
+[
+"T",
+"In Strömen! Dabei ist es doch genau der gleiche Schirm wie gestern."
+],
+[
+"R",
+"Der Schirm ist gleich. Aber der Markt hat sich geändert."
+],
+[
+"T",
+"Welcher Markt? Ich war in einem Laden."
+],
+[
+"R",
+"Auch ein Laden ist ein Markt, genau wie das Internet. Dort treffen sich Verkäufer und Käufer."
+],
+[
+"T",
+"Aha. Und was ist heute anders als gestern? Was meinst du?"
+],
+[
+"R",
+"Heute wollen viele Leute sofort einen Schirm. Die Nachfrage ist groß."
+],
+[
+"T",
+"Und im Laden hingen nur noch drei Stück."
+],
+[
+"R",
+"Dann ist auch noch das Angebot klein. Das ist wie beim letzten Stück Pizza."
+],
+[
+"T",
+"Oh ja! Dafür gebe ich mein halbes Taschengeld."
+],
+[
+"R",
+"Siehst du. Wenig Angebot und viel Nachfrage: Der Preis steigt oft."
+],
+[
+"T",
+"Und was passiert, wenn die Sonne scheint und der Laden voller Schirme ist?"
+],
+[
+"R",
+"Dann sinkt der Preis oft. Viel Angebot, aber wenig Nachfrage."
+],
+[
+"T",
+"Ich merke mir: Nicht nur der Verkäufer zählt. Angebot und Nachfrage verändern den Preis."
+]
+],
+"fragen": [
+[
+"Warum war der Schirm bei Regen teurer?",
+[
+"Viele wollten einen, es gab nur wenige.",
+"Der Schirm war besser als gestern.",
+"Bei Regen kommen weniger Käufer."
+]
+],
+[
+"Was ist die Nachfrage?",
+[
+"was die Käufer kaufen wollen",
+"was die Verkäufer verkaufen wollen",
+"was die Ware gestern gekostet hat"
+]
+],
+[
+"Die Sonne scheint, der Laden ist voller Schirme. Was passiert oft?",
+[
+"Der Preis sinkt.",
+"Der Preis steigt.",
+"Die Nachfrage wird größer."
+]
+]
+],
+"min": "1:19 min"
+},
+"4": {
+"titel": "Ist das billigste Gerät wirklich billig?",
+"he": [
+11
+],
+"auftrag": "Höre zu und finde heraus, was nach dem Kauf noch Geld kostet.",
+"dialog": [
+[
+"T",
+"Rocco, ich habe den billigsten Kühlschrank gefunden. Nur vierhundert Euro!"
+],
+[
+"R",
+"Das klingt gut. Und wie viel Strom braucht er im Jahr?"
+],
+[
+"T",
+"Keine Ahnung. Auf dem Preisschild steht vierhundert Euro. Das reicht doch."
+],
+[
+"R",
+"Das denken viele. Der Kaufpreis ist aber nur ein Teil."
+],
+[
+"T",
+"Was kommt denn nach dem Kauf noch dazu?"
+],
+[
+"R",
+"Der Strom. Das ist wie bei einem Hund. Nach dem Kauf will er fressen."
+],
+[
+"T",
+"Mein Kühlschrank frisst Strom? Und ich dachte, er bewacht nur die Wurst!"
+],
+[
+"R",
+"Nehmen wir ein zweites Gerät. Es kostet hundert Euro mehr. Dafür spart es fünfundzwanzig Euro Strom im Jahr."
+],
+[
+"T",
+"Und welches ist nach zehn Jahren günstiger? Was meinst du?"
+],
+[
+"R",
+"Das zweite. In zehn Jahren spart es zweihundertfünfzig Euro Strom."
+],
+[
+"T",
+"Dann sind die hundert Euro mehr locker wieder drin."
+],
+[
+"R",
+"Genau. Und noch etwas ist gut: Weniger Strom schont auch die Umwelt."
+],
+[
+"T",
+"Soll ich also immer das teure Gerät kaufen?"
+],
+[
+"R",
+"Nein. Frag dich immer: Ist der Nutzen größer als der Aufwand?"
+],
+[
+"T",
+"Ich merke mir: Nicht nur der Kaufpreis zählt. Auch der Strom kostet Geld."
+]
+],
+"fragen": [
+[
+"Was vergisst Toni am Anfang?",
+[
+"die Stromkosten",
+"den Kaufpreis",
+"die Größe der Wurst"
+]
+],
+[
+"Warum ist das zweite Gerät nach zehn Jahren günstiger?",
+[
+"Die gesparten Stromkosten sind höher als der Aufpreis.",
+"Es war beim Kauf billiger.",
+"Es braucht gar keinen Strom."
+]
+],
+[
+"Welche Frage soll man sich vor dem Kauf stellen?",
+[
+"Ist der Nutzen größer als der Aufwand?",
+"Ist es das teuerste Gerät?",
+"Haben meine Freunde es auch?"
+]
+]
+],
+"min": "1:17 min"
+},
+"5": {
+"titel": "Eltern sagen Ja: Darf ich dann jobben?",
+"he": [
+13
+],
+"auftrag": "Höre zu und finde heraus, welche zwei Schlüssel Toni braucht.",
+"dialog": [
+[
+"T",
+"Rocco, ich bin dreizehn und habe einen Job! Regale einräumen im Supermarkt."
+],
+[
+"R",
+"Oh, das klingt spannend. Aber das darfst du leider nicht."
+],
+[
+"T",
+"Doch! Meine Eltern haben Ja gesagt. Damit ist alles klar."
+],
+[
+"R",
+"Das denken viele. Aber das Ja der Eltern allein reicht nicht."
+],
+[
+"T",
+"Wieso denn das? Zu Hause bestimmen doch meine Eltern."
+],
+[
+"R",
+"Stell dir eine Tür mit zwei Schlössern vor. Die Eltern haben einen Schlüssel."
+],
+[
+"T",
+"Und wer hat den zweiten? Was meinst du?"
+],
+[
+"R",
+"Den hat das Gesetz. Nur mit beiden Schlüsseln zusammen geht die Tür auf."
+],
+[
+"T",
+"Und was erlaubt mir das Gesetz mit dreizehn Jahren?"
+],
+[
+"R",
+"Leichte Arbeit, zum Beispiel Nachhilfe für ein Nachbarskind. Höchstens zwei Stunden am Tag."
+],
+[
+"T",
+"Auch um Mitternacht? Da bin ich am fittesten!"
+],
+[
+"R",
+"Netter Versuch. Um achtzehn Uhr ist Schluss. Arbeit in Fabrik und Laden ist verboten."
+],
+[
+"T",
+"Das ist aber streng. Warum macht das Gesetz so etwas?"
+],
+[
+"R",
+"Es schützt deine Gesundheit. Und du hast Zeit für Schule und Erholung."
+],
+[
+"T",
+"Ich merke mir: Mit dreizehn brauche ich das Ja der Eltern und das Gesetz."
+]
+],
+"fragen": [
+[
+"Warum darf Toni nicht im Supermarkt arbeiten?",
+[
+"Das Gesetz verbietet es mit dreizehn.",
+"Die Eltern haben Nein gesagt.",
+"Der Supermarkt zahlt zu wenig."
+]
+],
+[
+"Welche Arbeit ist mit dreizehn erlaubt?",
+[
+"Nachhilfe geben",
+"in der Fabrik packen",
+"nachts Regale einräumen"
+]
+],
+[
+"Wie lange darf Toni am Tag höchstens arbeiten?",
+[
+"zwei Stunden",
+"vier Stunden",
+"acht Stunden"
+]
+]
+],
+"min": "1:18 min"
+},
+"f8": {
+"film": 1,
+"titel": "Warum steigt oder sinkt ein Preis?",
+"he": [
+8
+],
+"auftrag": "Vergleiche die beiden Markttage: Wie viele Muffins gibt es, wie viele Käufer kommen?",
+"fragen": [
+[
+"Es gibt wenig Angebot und viel Nachfrage. Was passiert oft?",
+[
+"Der Preis steigt.",
+"Der Preis sinkt.",
+"Der Preis verschwindet."
+]
+],
+[
+"Was bedeutet Nachfrage?",
+[
+"wie viel Käufer kaufen wollen",
+"wie viel Ware am Stand liegt",
+"wie viele Stände es gibt"
+]
+]
+],
+"min": "0:56 min"
+}
+},
+"8": {
+"1": {
+"titel": "Kennst du dich selbst am besten?",
+"he": [
+1
+],
+"auftrag": "Achte darauf, warum du auch andere nach deinen Stärken fragst.",
+"dialog": [
+[
+"T",
+"Rocco, ich schreibe mein Kompetenzprofil ganz allein. Ich kenne mich ja am besten."
+],
+[
+"R",
+"Das denken viele. Darf ich dir eine Frage stellen?"
+],
+[
+"T",
+"Klar. Ich weiß alles über mich!"
+],
+[
+"R",
+"Wie sieht dein Hinterkopf gerade aus?"
+],
+[
+"T",
+"Äh, keine Ahnung. Den sehe ich doch nie."
+],
+[
+"R",
+"Dort klebt ein Zettel. Darauf steht: Bin gleich zurück."
+],
+[
+"T",
+"Wer war das? Na gut, manches sehen nur die anderen."
+],
+[
+"R",
+"So ist es auch mit deinen Stärken. Du siehst nur einen Teil."
+],
+[
+"T",
+"Zählt dann nur noch, was die anderen sagen? Was meinst du?"
+],
+[
+"R",
+"Nein, du brauchst beides. Wie du dich selbst siehst, ist dein Selbstbild."
+],
+[
+"T",
+"Selbstbild klingt nach einem Foto von mir."
+],
+[
+"R",
+"Ein bisschen ist es so. Nur machen die anderen auch eins von dir."
+],
+[
+"T",
+"Und wie mich andere sehen, ist das Fremdbild."
+],
+[
+"R",
+"Genau. Meine Lehrerin sagte einmal: Du hörst gut zu. Mir war das nie aufgefallen."
+],
+[
+"T",
+"Das stimmt aber! Und Zuhören ist sogar eine Sozialkompetenz."
+],
+[
+"R",
+"Siehst du? Solche Hinweise zeigen dir, welche Berufe zu dir passen."
+],
+[
+"T",
+"Ich merke mir: Selbstbild und Fremdbild zusammen ergeben ein ehrliches Profil."
+]
+],
+"fragen": [
+[
+"Was ist das Fremdbild?",
+[
+"wie andere mich sehen",
+"wie ich mich selbst sehe",
+"wie ich später sein will"
+]
+],
+[
+"Wofür steht der Hinterkopf im Gespräch?",
+[
+"für das, was nur andere an mir sehen",
+"für das, was ich gut gelernt habe",
+"für das, was niemand wissen darf"
+]
+],
+[
+"Was braucht man für ein ehrliches Profil?",
+[
+"Selbstbild und Fremdbild",
+"nur das Selbstbild",
+"nur das Fremdbild"
+]
+]
+],
+"min": "1:21 min"
+},
+"2": {
+"titel": "Fünfzehn: Welche Regeln gelten?",
+"he": [
+7
+],
+"auftrag": "Achte darauf, was außer dem Alter noch zählt.",
+"dialog": [
+[
+"T",
+"Rocco, ich werde fünfzehn! Dann bin ich im Praktikum kein Kind mehr."
+],
+[
+"R",
+"Alles Gute! Aber ganz so einfach ist es nicht."
+],
+[
+"T",
+"Wieso? Kind ist doch nur, wer noch nicht fünfzehn ist."
+],
+[
+"R",
+"Das stimmt. Viele hören da auf zu lesen. Es zählt aber noch etwas."
+],
+[
+"T",
+"Etwa die Zahl der Kerzen auf dem Kuchen?"
+],
+[
+"R",
+"Nein, die Schule. Denk an eine Achterbahn. Dort zählt oft nicht nur das Alter."
+],
+[
+"T",
+"Stimmt, man muss auch groß genug sein."
+],
+[
+"R",
+"Hier ist es die Vollzeitschulpflicht. Sie dauert in Bayern neun Jahre."
+],
+[
+"T",
+"Mia ist fünfzehn und in der achten Klasse. Welche Regeln gelten? Was meinst du?"
+],
+[
+"R",
+"Meist die Regeln für Kinder. Ihre neun Schuljahre sind noch nicht vorbei."
+],
+[
+"T",
+"Was heißt das für ihr Praktikum?"
+],
+[
+"R",
+"Sie darf nur leichte Arbeiten machen. Gefährliche Maschinen sind verboten."
+],
+[
+"T",
+"Also zum Beispiel Regale einräumen, aber keine schweren Lasten heben?"
+],
+[
+"R",
+"Richtig. Auch großer Lärm und Gefahrstoffe sind für sie tabu."
+],
+[
+"T",
+"Das klingt streng. Mia ist doch geschickt."
+],
+[
+"R",
+"Bestimmt. Aber ihr Körper wächst noch, und ihr fehlt Erfahrung. Die Regeln schützen sie."
+],
+[
+"T",
+"Ich merke mir: Neun Schuljahre lang gelten meist die Regeln für Kinder."
+]
+],
+"fragen": [
+[
+"Was zählt neben dem Alter noch?",
+[
+"die Vollzeitschulpflicht",
+"die Körpergröße",
+"die Note im Zeugnis"
+]
+],
+[
+"Mia ist fünfzehn und in der achten Klasse. Was gilt?",
+[
+"meist die Regeln für Kinder",
+"die Regeln für Erwachsene",
+"gar keine Regeln"
+]
+],
+[
+"Warum gibt es diese Regeln?",
+[
+"Der Körper wächst noch und Erfahrung fehlt.",
+"Der Betrieb will Geld sparen.",
+"Jugendliche sollen weniger lernen."
+]
+]
+],
+"min": "1:24 min"
+},
+"3": {
+"titel": "Helm auf und alles ist sicher?",
+"he": [
+10
+],
+"auftrag": "Achte darauf, welcher Schutz an erster Stelle steht.",
+"dialog": [
+[
+"T",
+"Rocco, ich weiß, wie Arbeitsschutz geht: Helm auf, Brille auf, fertig!"
+],
+[
+"R",
+"Du siehst aus wie ein Astronaut. Aber der Helm kommt erst zum Schluss."
+],
+[
+"T",
+"Zum Schluss? Er schützt mich doch am besten."
+],
+[
+"R",
+"Das meinen viele. Stell dir ein tiefes Loch auf dem Schulweg vor."
+],
+[
+"T",
+"Gefährlich! Da fällt bestimmt jemand hinein."
+],
+[
+"R",
+"Geben wir jetzt allen Knieschoner, oder decken wir das Loch zu?"
+],
+[
+"T",
+"Zudecken natürlich! Dann ist die Gefahr weg."
+],
+[
+"R",
+"Genau so denkt man im Betrieb. Zuerst nimmt man die Gefahr selbst weg."
+],
+[
+"T",
+"Dann eine Aufgabe: Eine Maschine ist sehr laut. Was hilft zuerst? Was meinst du?"
+],
+[
+"R",
+"Am besten eine leise Maschine. Das ist technischer Schutz."
+],
+[
+"T",
+"Und wenn es keine leise Maschine gibt?"
+],
+[
+"R",
+"Dann regelt man die Arbeit anders, zum Beispiel mit Pausen oder Wechsel."
+],
+[
+"T",
+"Und erst danach kommt mein Gehörschutz?"
+],
+[
+"R",
+"Ja. Er ist wichtig, aber der Lärm bleibt ja da."
+],
+[
+"T",
+"Wie bei den Knieschonern: Das Loch ist immer noch offen."
+],
+[
+"R",
+"Besser hätte ich es nicht sagen können."
+],
+[
+"T",
+"Ich merke mir: Erst die Gefahr beseitigen, dann anders arbeiten, dann den Körper schützen."
+]
+],
+"fragen": [
+[
+"Was macht man beim Arbeitsschutz zuerst?",
+[
+"die Gefahr beseitigen",
+"einen Helm aufsetzen",
+"längere Pausen machen"
+]
+],
+[
+"Eine Maschine ist sehr laut. Was ist die beste Lösung?",
+[
+"eine leise Maschine",
+"ein Gehörschutz",
+"ein Schild an der Tür"
+]
+],
+[
+"Wofür stehen die Knieschoner im Gespräch?",
+[
+"für persönlichen Schutz",
+"für technischen Schutz",
+"für andere Arbeitszeiten"
+]
+]
+],
+"min": "1:20 min"
+},
+"4": {
+"titel": "Wo ist der Rest vom Lohn geblieben?",
+"he": [
+16
+],
+"auftrag": "Achte darauf, wohin die Abzüge vom Lohn gehen.",
+"dialog": [
+[
+"T",
+"Rocco, mein Bruder hat seinen ersten Lohn bekommen. Er ist ganz sauer!"
+],
+[
+"R",
+"Beim ersten Lohn? Hat er schon alles für Pizza ausgegeben?"
+],
+[
+"T",
+"Nein. Im Vertrag stand mehr, als auf dem Konto ankam."
+],
+[
+"R",
+"Dann hat er zwei Wörter verwechselt: brutto und netto."
+],
+[
+"T",
+"Er sagt, sein Betrieb behält den Rest."
+],
+[
+"R",
+"Das glauben viele. Der Betrieb gibt das Geld aber weiter."
+],
+[
+"T",
+"Weiter? An wen denn?"
+],
+[
+"R",
+"An den Staat und die Sozialversicherung. Denk an einen großen Topf für alle."
+],
+[
+"T",
+"Alle zahlen ein. Und wer bekommt etwas heraus? Was meinst du?"
+],
+[
+"R",
+"Alle, die es brauchen. Wer krank ist, bekommt Arzt und Medikamente bezahlt."
+],
+[
+"T",
+"Mein Bruder hatte im Winter ein gebrochenes Bein. Das war sicher teuer."
+],
+[
+"R",
+"Siehst du. Dafür ist die Krankenversicherung da."
+],
+[
+"T",
+"Aber ich bin fast nie krank. Zahle ich dann umsonst ein?"
+],
+[
+"R",
+"Nein. Du weißt nie, wann du selbst Hilfe aus dem Topf brauchst."
+],
+[
+"T",
+"Und die Steuern? Die sind dann für den Staat."
+],
+[
+"R",
+"Richtig. Damit bezahlt er zum Beispiel Schulen und Straßen."
+],
+[
+"T",
+"Ich merke mir: Brutto minus Abzüge ist netto. Und die Abzüge helfen uns allen."
+]
+],
+"fragen": [
+[
+"Was kommt auf dem Konto an?",
+[
+"der Nettolohn",
+"der Bruttolohn",
+"nur die Steuern"
+]
+],
+[
+"Was macht der Betrieb mit den Abzügen?",
+[
+"Er gibt sie weiter.",
+"Er behält sie.",
+"Er spart sie für später."
+]
+],
+[
+"Wofür ist die Krankenversicherung da?",
+[
+"für Arzt und Medikamente",
+"für Schulen und Straßen",
+"für Pizza und Freizeit"
+]
+]
+],
+"min": "1:21 min"
+},
+"5": {
+"titel": "Volle Kasse, großer Gewinn?",
+"he": [
+18
+],
+"auftrag": "Rechne mit: Wie viel Gewinn bleibt der Crew am Ende?",
+"dialog": [
+[
+"T",
+"Rocco, wir sind reich! In der Kasse liegen fünfundsiebzig Euro Einnahmen."
+],
+[
+"R",
+"Stark! Wie habt ihr das geschafft?"
+],
+[
+"T",
+"Fünfzig Riegel verkauft, jeder für einen Euro fünfzig. Alles Gewinn!"
+],
+[
+"R",
+"Langsam. Einnahmen und Gewinn werden oft verwechselt."
+],
+[
+"T",
+"Aber das Geld liegt doch da. Ich kann es zählen."
+],
+[
+"R",
+"Denk an eine Badewanne. Oben läuft Wasser hinein, unten läuft etwas heraus."
+],
+[
+"T",
+"Die Einnahmen laufen hinein. Und was läuft heraus?"
+],
+[
+"R",
+"Die Ausgaben: Zutaten, Tüten und die Gebühr für den Stand."
+],
+[
+"T",
+"Das waren fünfundvierzig Euro. Wie groß ist der Gewinn? Was meinst du?"
+],
+[
+"R",
+"Fünfundsiebzig minus fünfundvierzig. Es bleiben dreißig Euro Gewinn."
+],
+[
+"T",
+"Oh. Dann wird die Feier wohl etwas kleiner."
+],
+[
+"R",
+"Dreißig Euro sind trotzdem super. Bei Regen hättet ihr weniger verkauft."
+],
+[
+"T",
+"Und den Stand müssen wir trotzdem bezahlen. Das Wasser läuft also weiter ab."
+],
+[
+"R",
+"Gut erkannt. Dann kann die Badewanne sogar ganz leer werden."
+],
+[
+"T",
+"Und wenn die Ausgaben höher sind als die Einnahmen?"
+],
+[
+"R",
+"Dann macht man Verlust. Das passiert auch echten Firmen."
+],
+[
+"T",
+"Ich merke mir: Gewinn ist, was nach allen Ausgaben übrig bleibt."
+]
+],
+"fragen": [
+[
+"Wie hoch ist der Gewinn der Crew?",
+[
+"dreißig Euro",
+"fünfundsiebzig Euro",
+"fünfundvierzig Euro"
+]
+],
+[
+"Was läuft bei der Badewanne unten heraus?",
+[
+"die Ausgaben",
+"die Einnahmen",
+"der Gewinn"
+]
+],
+[
+"Wann entsteht ein Verlust?",
+[
+"Die Ausgaben sind höher als die Einnahmen.",
+"Die Einnahmen sind höher als die Ausgaben.",
+"Beide sind gleich hoch."
+]
+]
+],
+"min": "1:24 min"
+},
+"f14": {
+"film": 1,
+"titel": "Wie fließen Geld und Waren im Wirtschaftskreislauf?",
+"he": [
+14
+],
+"auftrag": "Verfolge das Geld: Welchen Weg nimmt es?",
+"fragen": [
+[
+"Was bekommen die Haushalte für ihre Arbeitskraft?",
+[
+"Lohn",
+"Waren",
+"Rechnungen"
+]
+],
+[
+"Viele Leute sparen plötzlich. Was passiert?",
+[
+"Es fließt weniger Geld zu den Unternehmen.",
+"Die Unternehmen verdienen mehr.",
+"Es ändert sich nichts."
+]
+]
+],
+"min": "0:54 min"
 }
 },
 "9": {
@@ -2024,6 +3065,60 @@ window.POD={
 ]
 ],
 "min": "1:27 min"
+},
+"f8": {
+"film": 1,
+"titel": "Überweisung oder Lastschrift: Was kann ich zurückholen?",
+"he": [
+8
+],
+"auftrag": "Achte darauf, wer die Zahlung auslöst: du oder der Empfänger?",
+"fragen": [
+[
+"Welche Zahlung kannst du acht Wochen lang zurückholen?",
+[
+"die Lastschrift",
+"die Überweisung",
+"keine von beiden"
+]
+],
+[
+"Was prüfst du vor einer Überweisung?",
+[
+"den Empfänger",
+"das Wetter",
+"die Uhrzeit"
+]
+]
+],
+"min": "0:55 min"
+},
+"f11": {
+"film": 1,
+"titel": "Was kostet ein Kredit wirklich?",
+"he": [
+11
+],
+"auftrag": "Vergleiche die beiden Angebote: Rate, Laufzeit und Zinsen.",
+"fragen": [
+[
+"Warum ist Angebot B teurer?",
+[
+"Die Laufzeit ist länger, es fallen mehr Zinsen an.",
+"Die Rate ist höher.",
+"Der Laptop kostet im Laden mehr."
+]
+],
+[
+"Womit kannst du Kredite gut vergleichen?",
+[
+"mit dem effektiven Jahreszins",
+"nur mit der Rate",
+"mit der Farbe der Werbung"
+]
+]
+],
+"min": "1:02 min"
 }
 }
 };

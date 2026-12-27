@@ -192,6 +192,60 @@ window.POD={
 ]
 ],
 "min": "1:24 min"
+},
+"f5": {
+"film": 1,
+"titel": "Wie verbindet ein Fremdschlüssel zwei Tabellen?",
+"he": [
+5
+],
+"auftrag": "Verfolge die Nummern: Zu welcher Tabelle führt jeder Fremdschlüssel?",
+"fragen": [
+[
+"Worauf zeigt ein Fremdschlüssel?",
+[
+"auf den Primärschlüssel einer anderen Tabelle",
+"auf die erste Zeile der eigenen Tabelle",
+"auf den Namen der Datenbank"
+]
+],
+[
+"Wofür braucht man eine Zwischentabelle?",
+[
+"für eine Beziehung n : m",
+"für eine Beziehung 1 : 1",
+"für jede Sortierung"
+]
+]
+],
+"min": "0:59 min"
+},
+"f9": {
+"film": 1,
+"titel": "Wie verknüpft JOIN zwei Tabellen?",
+"he": [
+9
+],
+"auftrag": "Achte darauf, welche Nummern zusammenpassen und wann eine Ergebniszeile entsteht.",
+"fragen": [
+[
+"Was steht hinter ON?",
+[
+"Fremdschlüssel = Primärschlüssel",
+"nur der Vorname",
+"die Zahl der Zeilen"
+]
+],
+[
+"Warum steht Lena zweimal im Ergebnis?",
+[
+"Sie hat zwei Kurse gebucht.",
+"Die Datenbank hat einen Fehler.",
+"Es gibt zwei Mitglieder mit der Nummer 1."
+]
+]
+],
+"min": "0:59 min"
 }
 },
 "5": {
@@ -482,6 +536,33 @@ window.POD={
 ]
 ],
 "min": "1:22 min"
+},
+"f10": {
+"film": 1,
+"titel": "Wie macht eine Wiederholung ein Skript kurz?",
+"he": [
+10
+],
+"auftrag": "Zähle mit: Wie oft laufen die Blöcke im Bauch?",
+"fragen": [
+[
+"Was sagt die Zahl im Block Wiederholung?",
+[
+"wie oft die Blöcke im Bauch laufen",
+"wie weit Tiko geht",
+"wie viele Blöcke im Bauch sind"
+]
+],
+[
+"Welche Zahl brauchst du für ein Dreieck?",
+[
+"3",
+"4",
+"8"
+]
+]
+],
+"min": "0:47 min"
 }
 },
 "6": {
@@ -772,6 +853,729 @@ window.POD={
 ]
 ],
 "min": "1:22 min"
+},
+"f5": {
+"film": 1,
+"titel": "Wie verschlüsselt die Cäsar-Scheibe ein Wort?",
+"he": [
+5
+],
+"auftrag": "Achte auf die Ringe: Wo suchst du den Buchstaben, wo liest du ihn ab?",
+"fragen": [
+[
+"Wie verschlüsselst du mit der Cäsar-Scheibe?",
+[
+"außen suchen, innen ablesen",
+"innen suchen, außen ablesen",
+"nur außen ablesen"
+]
+],
+[
+"Der Schlüssel ist 3. Was wird aus A?",
+[
+"D",
+"C",
+"X"
+]
+]
+],
+"min": "0:53 min"
+},
+"f10": {
+"film": 1,
+"titel": "Wie kann sich ein Programm entscheiden?",
+"he": [
+10
+],
+"auftrag": "Verfolge die Wege: Was passiert bei ja, was bei nein?",
+"fragen": [
+[
+"Was ist eine Bedingung?",
+[
+"eine Frage mit der Antwort ja oder nein",
+"ein Befehl an den Computer",
+"das Ende vom Programm"
+]
+],
+[
+"Was passiert bei einer zweiseitigen Alternative, wenn die Antwort nein heißt?",
+[
+"Es passiert etwas anderes.",
+"Es passiert nichts.",
+"Das Programm stürzt ab."
+]
+]
+],
+"min": "0:54 min"
+}
+},
+"7": {
+"1": {
+"titel": "Zeigt mir meine App alles Wichtige?",
+"he": [
+4
+],
+"auftrag": "Höre zu und finde heraus, was der Kellner mit der App zu tun hat.",
+"dialog": [
+[
+"T",
+"Rocco, alle reden von einer Sturmwarnung. In meiner App stand nichts davon!"
+],
+[
+"R",
+"Das ist seltsam. Was zeigt dir deine App denn so den ganzen Tag?"
+],
+[
+"T",
+"Fußball. Danach Fußball. Und dann noch das Wichtigste: Fußball!"
+],
+[
+"R",
+"Aha. Zeigt sie dir wirklich alles Wichtige? Oder nur, was du magst?"
+],
+[
+"T",
+"Ist das denn nicht dasselbe?"
+],
+[
+"R",
+"Nein. Stell dir einen Kellner im Gasthaus vor. Du bestellst bei ihm dreimal Pommes."
+],
+[
+"T",
+"Lecker! Das würde ich sofort machen. Wo ist das Problem?"
+],
+[
+"R",
+"Beim vierten Mal bringt er nur noch Pommes. Die Speisekarte zeigt er kaum noch."
+],
+[
+"T",
+"Was hat das mit meiner App zu tun? Was meinst du?"
+],
+[
+"R",
+"Die App macht es wie der Kellner. Sie merkt sich, was du magst. Davon zeigt sie dir immer mehr."
+],
+[
+"T",
+"Und der Rest der Speisekarte verschwindet einfach!"
+],
+[
+"R",
+"Du siehst ihn kaum noch. Das nennt man Filterblase."
+],
+[
+"T",
+"Oh nein! Und wie komme ich aus der Blase wieder heraus?"
+],
+[
+"R",
+"Such selbst nach neuen Themen. Und vergleiche immer mehrere Quellen miteinander."
+],
+[
+"T",
+"Ich merke mir: Meine App zeigt mir, was ich mag. Das ist nicht alles."
+]
+],
+"fragen": [
+[
+"Warum sah Toni die Sturmwarnung nicht?",
+[
+"Die App zeigt vor allem, was Toni mag.",
+"Die Warnung war geheim.",
+"Toni hatte kein Internet."
+]
+],
+[
+"Wie heißt das Fachwort dafür?",
+[
+"Filterblase",
+"Speisekarte",
+"Sturmwarnung"
+]
+],
+[
+"Was hilft dagegen?",
+[
+"selbst nach neuen Themen suchen",
+"noch mehr Fußball anschauen",
+"nur eine einzige Quelle nutzen"
+]
+]
+],
+"min": "1:18 min"
+},
+"2": {
+"titel": "Warum wird das Logo auf dem Bus unscharf?",
+"he": [
+6
+],
+"auftrag": "Höre zu und finde heraus, was mit den Fliesen beim Vergrößern passiert.",
+"dialog": [
+[
+"T",
+"Rocco, unser Vereinslogo klebt jetzt auf einem Bus! Aber es sieht schlimm aus."
+],
+[
+"R",
+"Lass mich raten: Am Rand sind lauter kleine Stufen zu sehen?"
+],
+[
+"T",
+"Genau! Am Handy war es scharf. Bestimmt ist der Drucker kaputt."
+],
+[
+"R",
+"Der Drucker kann nichts dafür. Euer Logo besteht aus Pixeln."
+],
+[
+"T",
+"Also aus vielen winzigen Bildpunkten, Reihe für Reihe?"
+],
+[
+"R",
+"Ja. Das ist wie ein Bild aus bunten Fliesen an der Wand."
+],
+[
+"T",
+"Und beim Vergrößern? Kommen da neue Fliesen dazu? Was meinst du?"
+],
+[
+"R",
+"Nein. Es bleiben gleich viele. Aber jede einzelne Fliese wird größer."
+],
+[
+"T",
+"Darum sehe ich plötzlich die Kästchen. Unser Adler sieht aus wie ein Toaster!"
+],
+[
+"R",
+"Für den Bus braucht ihr eine Vektorgrafik. Sie besteht aus Formen und Zahlen."
+],
+[
+"T",
+"Und die wird beim Vergrößern nicht unscharf?"
+],
+[
+"R",
+"Nein. Sie bleibt immer scharf, egal wie groß ihr sie macht."
+],
+[
+"T",
+"Super! Dann nehme ich das auch für meine Urlaubsfotos."
+],
+[
+"R",
+"Lieber nicht. Für Fotos passt die Rastergrafik mit ihren Pixeln."
+],
+[
+"T",
+"Ich merke mir: Eine Rastergrafik wird groß unscharf. Eine Vektorgrafik bleibt scharf."
+]
+],
+"fragen": [
+[
+"Was passiert mit den Pixeln beim Vergrößern?",
+[
+"Es bleiben gleich viele, aber sie werden größer.",
+"Es kommen viele neue Pixel dazu.",
+"Die Pixel verwandeln sich in Formen."
+]
+],
+[
+"Was passt für ein Logo auf einem Bus?",
+[
+"eine Vektorgrafik",
+"eine Rastergrafik",
+"ein Foto vom Logo"
+]
+],
+[
+"Wofür ist eine Rastergrafik gut?",
+[
+"für Urlaubsfotos",
+"für riesige Logos",
+"für Bilder ohne Pixel"
+]
+]
+],
+"min": "1:22 min"
+},
+"3": {
+"titel": "Warum bleibt mein Spiel bei einem Punkt?",
+"he": [
+12
+],
+"auftrag": "Höre zu und achte auf den Unterschied: setze und ändere.",
+"dialog": [
+[
+"T",
+"Rocco, mein Spiel ist kaputt! Ich fange zehn Sterne und habe einen Punkt."
+],
+[
+"R",
+"Nur einen? Das ist wenig. Welchen Block benutzt du beim Fangen?"
+],
+[
+"T",
+"Setze Punkte auf eins. Ich bekomme ja auch einen Punkt."
+],
+[
+"R",
+"Da steckt der Fehler. Denk an einen Becher mit einem Zettel darin."
+],
+[
+"T",
+"Und auf dem Zettel im Becher steht mein Punktestand?"
+],
+[
+"R",
+"Genau. Der Becher ist die Variable. Er heißt Punkte. Darin liegt immer nur ein Zettel."
+],
+[
+"T",
+"Was macht der Block setze mit dem alten Zettel? Was meinst du?"
+],
+[
+"R",
+"Er wirft ihn weg. Dann legt er einen neuen Zettel hinein."
+],
+[
+"T",
+"Also steht da jedes Mal wieder eine Eins. Mein armer Daumen!"
+],
+[
+"R",
+"Du brauchst den Block ändere. Er rechnet zum alten Wert etwas dazu."
+],
+[
+"T",
+"Ich nehme also: Ändere Punkte um eins. Dann wird aus sieben eine Acht?"
+],
+[
+"R",
+"Richtig. Und beim nächsten Stern wird daraus eine Neun."
+],
+[
+"T",
+"Wofür brauche ich dann überhaupt setze?"
+],
+[
+"R",
+"Für den Start. Da setzt du die Punkte auf null. Sonst zählt der alte Stand weiter."
+],
+[
+"T",
+"Ich merke mir: Setze ersetzt den alten Wert. Ändere rechnet dazu."
+]
+],
+"fragen": [
+[
+"Was macht der Block setze?",
+[
+"Er ersetzt den alten Wert.",
+"Er zählt immer eins dazu.",
+"Er löscht die ganze Variable."
+]
+],
+[
+"Welcher Block gehört zum Fangen eines Sterns?",
+[
+"ändere Punkte um eins",
+"setze Punkte auf eins",
+"setze Punkte auf null"
+]
+],
+[
+"Wofür ist setze am Anfang gut?",
+[
+"Das Spiel beginnt mit null Punkten.",
+"Das Spiel läuft schneller.",
+"Der Stern wird größer."
+]
+]
+],
+"min": "1:19 min"
+},
+"f6": {
+"film": 1,
+"titel": "Warum wird nur eine Grafik beim Vergrößern unscharf?",
+"he": [
+6
+],
+"auftrag": "Vergleiche die Ränder: Was passiert beim Vergrößern?",
+"fragen": [
+[
+"Woraus besteht eine Rastergrafik?",
+[
+"aus vielen Pixeln",
+"aus Formeln für Kreise",
+"aus Ebenen"
+]
+],
+[
+"Welche Grafik passt für ein Logo auf einem großen Plakat?",
+[
+"die Vektorgrafik",
+"die Rastergrafik",
+"ein kleines Foto"
+]
+]
+],
+"min": "1:00 min"
+}
+},
+"8": {
+"1": {
+"titel": "Muss die App alles über dich wissen?",
+"he": [
+2
+],
+"auftrag": "Achte auf die Frage, mit der du unnötige Daten erkennst.",
+"dialog": [
+[
+"T",
+"Rocco, ich melde mich gerade bei einer App für Pausenbrote an."
+],
+[
+"R",
+"Lecker! Was will sie denn von dir wissen?"
+],
+[
+"T",
+"Vorname, Bestellung, Adresse und Geburtstag. Ich fülle schnell alles aus."
+],
+[
+"R",
+"Moment! Warum denn alles?"
+],
+[
+"T",
+"Na, die App fragt danach. Dann braucht sie es doch auch."
+],
+[
+"R",
+"Das glauben viele. Stell dir vor, du kaufst eine Breze beim Bäcker."
+],
+[
+"T",
+"Mit viel Salz, bitte!"
+],
+[
+"R",
+"Und der Bäcker fragt: Wo wohnst du, und wann hast du Geburtstag?"
+],
+[
+"T",
+"Das wäre komisch. Welche Angaben braucht die App wirklich? Was meinst du?"
+],
+[
+"R",
+"Vorname und Bestellung sind nötig. Adresse und Geburtstag sind es nicht."
+],
+[
+"T",
+"Weil ich mein Brot in der Schule abhole. Sie muss nicht zu mir kommen."
+],
+[
+"R",
+"Genau. Frag immer: Klappt es auch ohne diese Angabe?"
+],
+[
+"T",
+"Und wenn die App bei einem Feld nicht lockerlässt?"
+],
+[
+"R",
+"Dann überleg dir gut, ob du diese App wirklich brauchst."
+],
+[
+"T",
+"Und wenn ich schon zu viel verraten habe?"
+],
+[
+"R",
+"Dann hast du Rechte. Du kannst zum Beispiel verlangen, dass deine Daten gelöscht werden."
+],
+[
+"T",
+"Ich merke mir: Ich gebe so wenig Daten wie möglich an."
+]
+],
+"fragen": [
+[
+"Welche Angabe braucht die App für Pausenbrote wirklich?",
+[
+"die Bestellung",
+"die Adresse",
+"den Geburtstag"
+]
+],
+[
+"Welche Frage hilft dir bei jeder Angabe?",
+[
+"Klappt es auch ohne diese Angabe?",
+"Geben die anderen das auch an?",
+"Ist das Feld groß genug?"
+]
+],
+[
+"Du hast zu viel verraten. Was kannst du tun?",
+[
+"die Löschung verlangen",
+"noch mehr Daten angeben",
+"gar nichts mehr"
+]
+]
+],
+"min": "1:19 min"
+},
+"2": {
+"titel": "Was macht das Dollarzeichen in der Formel?",
+"he": [
+6
+],
+"auftrag": "Achte darauf, was das Dollarzeichen beim Kopieren bewirkt.",
+"dialog": [
+[
+"T",
+"Rocco, in meiner Formel steht ein Dollarzeichen. Rechnet die Tabelle jetzt in Dollar?"
+],
+[
+"R",
+"Nein, reich wirst du davon leider nicht."
+],
+[
+"T",
+"Schade! Aber wozu ist das Zeichen dann da?"
+],
+[
+"R",
+"Es hält einen Zellbezug fest, wenn du die Formel kopierst."
+],
+[
+"T",
+"Festhalten? Eine Formel kann doch gar nicht weglaufen!"
+],
+[
+"R",
+"Stell dir das Klassenzimmer vor. Ich sage: Schau zu deinem linken Nachbarn."
+],
+[
+"T",
+"Setze ich mich um, ist das jemand anderes."
+],
+[
+"R",
+"Genau. So ist ein relativer Bezug. Er passt sich an. Nun sage ich: Schau zur Tafel."
+],
+[
+"T",
+"Und wenn ich mich jetzt umsetze? Wohin schaue ich dann? Was meinst du?"
+],
+[
+"R",
+"Immer noch zur selben Tafel. So ist ein absoluter Bezug. Er bleibt gleich."
+],
+[
+"T",
+"Das Dollarzeichen macht also aus dem Nachbarn eine Tafel?"
+],
+[
+"R",
+"So kannst du es dir merken. Und die Tafel läuft dir nie davon. Wann brauchst du das?"
+],
+[
+"T",
+"Vielleicht beim Pfand? Das ist für jede Flasche gleich."
+],
+[
+"R",
+"Perfekt. Es steht nur in einer Zelle. Alle Formeln sollen genau dorthin schauen."
+],
+[
+"T",
+"Ich merke mir: Das Dollarzeichen hält den Bezug beim Kopieren fest."
+]
+],
+"fragen": [
+[
+"Was macht das Dollarzeichen in einer Formel?",
+[
+"Es hält den Bezug beim Kopieren fest.",
+"Es rechnet in Dollar um.",
+"Es löscht die Formel."
+]
+],
+[
+"Wofür steht der linke Nachbar?",
+[
+"für einen relativen Bezug",
+"für einen absoluten Bezug",
+"für ein Währungsformat"
+]
+],
+[
+"Warum braucht man beim Pfand einen festen Bezug?",
+[
+"Alle Formeln brauchen denselben Wert.",
+"Das Pfand ist in jeder Zeile anders.",
+"Das Pfand ist ein Text."
+]
+]
+],
+"min": "1:18 min"
+},
+"3": {
+"titel": "Setze oder ändere: Was passt?",
+"he": [
+9
+],
+"auftrag": "Rechne mit: Welcher Wert steht am Ende in der Variable?",
+"dialog": [
+[
+"T",
+"Rocco, mein Spiel spinnt. Ich fange neu an und habe schon sieben Punkte."
+],
+[
+"R",
+"Praktisch! So gewinnst du immer. Welchen Block hast du am Anfang?"
+],
+[
+"T",
+"Ändere Punkte um null. Ich dachte, dann sind die Punkte wieder null."
+],
+[
+"R",
+"Das verwechseln viele. Denk an einen Becher mit genau einem Zettel."
+],
+[
+"T",
+"Auf dem Zettel steht die Sieben. Das ist mein Punktestand."
+],
+[
+"R",
+"Bei ändere rechnest du mit dieser Zahl weiter. Um null heißt: nichts dazu."
+],
+[
+"T",
+"Dann bleibt die Sieben ja stehen!"
+],
+[
+"R",
+"Genau. Bei setze wirfst du den alten Zettel weg. Du legst einen neuen hinein."
+],
+[
+"T",
+"Rechnet mal mit: Sieben Punkte. Erst setze auf zwei, dann ändere um drei. Was meinst du?"
+],
+[
+"R",
+"Am Ende sind es fünf. Die Sieben ist weg. Zwei plus drei ist fünf."
+],
+[
+"T",
+"Ich hatte fast zwölf gesagt. Aber der alte Zettel liegt ja im Müll."
+],
+[
+"R",
+"Richtig. Welcher Block gehört also an den Anfang deines Spiels?"
+],
+[
+"T",
+"Setze Punkte auf null! Und für jeden Treffer: Ändere Punkte um eins."
+],
+[
+"R",
+"Jetzt ist dein Spiel fair. Leider auch für deine Gegner."
+],
+[
+"T",
+"Ich merke mir: Setze macht den Wert neu. Ändere rechnet mit ihm weiter."
+]
+],
+"fragen": [
+[
+"Es sind sieben Punkte. Was macht: setze auf zwei?",
+[
+"Der neue Wert ist zwei.",
+"Der neue Wert ist neun.",
+"Der Wert bleibt sieben."
+]
+],
+[
+"Welcher Block gehört an den Anfang des Spiels?",
+[
+"setze Punkte auf null",
+"ändere Punkte um null",
+"ändere Punkte um eins"
+]
+],
+[
+"Was passiert bei ändere mit dem alten Wert?",
+[
+"Es wird mit ihm weitergerechnet.",
+"Er wird weggeworfen.",
+"Er wird immer null."
+]
+]
+],
+"min": "1:24 min"
+},
+"f6": {
+"film": 1,
+"titel": "Warum rechnet eine kopierte Formel plötzlich falsch?",
+"he": [
+6
+],
+"auftrag": "Achte auf den blauen und den roten Bezug: Welcher wandert beim Kopieren mit?",
+"fragen": [
+[
+"Welcher Bezug bleibt beim Kopieren immer gleich?",
+[
+"$B$1",
+"B1",
+"B2"
+]
+],
+[
+"Du kopierst =B2+$B$1 eine Zeile nach unten. Was steht dort?",
+[
+"=B3+$B$1",
+"=B3+$B$2",
+"=B2+$B$1"
+]
+]
+],
+"min": "1:02 min"
+},
+"f10": {
+"film": 1,
+"titel": "Was passiert, wenn in einer Liste etwas gelöscht wird?",
+"he": [
+10
+],
+"auftrag": "Achte auf die Nummern: Was ändert sich beim Löschen?",
+"fragen": [
+[
+"Welche Nummer hat das erste Element einer Liste?",
+[
+"1",
+"0",
+"2"
+]
+],
+[
+"Du löschst Element 2. Was passiert mit Element 3?",
+[
+"Es bekommt die Nummer 2.",
+"Es behält die Nummer 3.",
+"Es wird auch gelöscht."
+]
+]
+],
+"min": "0:53 min"
 }
 },
 "9": {
@@ -1062,6 +1866,33 @@ window.POD={
 ]
 ],
 "min": "1:28 min"
+},
+"f4": {
+"film": 1,
+"titel": "Was passiert zwischen Adresse und Webseite?",
+"he": [
+4
+],
+"auftrag": "Notiere die Reihenfolge: Wen fragt der Browser zuerst, wen danach?",
+"fragen": [
+[
+"Was schickt der DNS-Server zurück?",
+[
+"die IP-Adresse",
+"die fertige Webseite",
+"das Passwort"
+]
+],
+[
+"Wer liefert die Webseite?",
+[
+"der Webserver",
+"der DNS-Server",
+"der Router"
+]
+]
+],
+"min": "1:01 min"
 }
 }
 };
