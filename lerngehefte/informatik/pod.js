@@ -1,5 +1,199 @@
 // Hör mal nach! und Erklärvideos. Text: Josef Eckl, Stimmen: KI (ElevenLabs)
 window.POD={
+"10": {
+"1": {
+"titel": "Doppelt gespeichert, doppelt sicher?",
+"he": [
+3
+],
+"auftrag": "Achte darauf, was beim Ändern doppelter Daten schiefgehen kann.",
+"dialog": [
+[
+"T",
+"Ich speichere Adressen immer in mehreren Listen. Doppelt hält besser!"
+],
+[
+"R",
+"Bei Klebeband vielleicht. Bei Daten wird es schnell gefährlich."
+],
+[
+"T",
+"Warum? Wenn eine Liste weg ist, habe ich noch die andere."
+],
+[
+"R",
+"Du denkst an eine Sicherungskopie. Die ist sinnvoll. Ich meine etwas anderes."
+],
+[
+"T",
+"Dann bin ich gespannt."
+],
+[
+"R",
+"Du verschiebst ein Treffen von fünf auf sechs Uhr. Du hast es aber in drei Gruppen geschrieben."
+],
+[
+"T",
+"Und eine Gruppe vergesse ich garantiert. Das ist mir schon passiert."
+],
+[
+"R",
+"Jetzt stell dir das mit tausend Kunden vor."
+],
+[
+"T",
+"Frage an alle: Was passiert, wenn man beim Ändern eine Stelle vergisst? Was meinst du?"
+],
+[
+"R",
+"Dann stehen verschiedene Angaben da. Niemand weiß, welche stimmt. Die Daten sind falsch."
+],
+[
+"T",
+"Hat dieses doppelte Speichern einen Namen?"
+],
+[
+"R",
+"Ja, es heißt Redundanz. Die Lösung: Man verteilt die Daten auf mehrere Tabellen."
+],
+[
+"T",
+"Dann steht jede Adresse nur noch einmal da?"
+],
+[
+"R",
+"Genau. Du änderst eine Stelle und alles stimmt wieder."
+],
+[
+"T",
+"Mein Merksatz: Speichere jede Angabe nur an einer Stelle. Dann kann beim Ändern keine zweite vergessen werden."
+]
+],
+"fragen": [
+[
+"Was bedeutet Redundanz?",
+[
+"Dieselbe Angabe ist mehrfach gespeichert.",
+"Die Daten sind besonders sicher.",
+"Eine Tabelle ist leer."
+]
+],
+[
+"Was ist das Problem beim Ändern?",
+[
+"Man vergisst leicht eine Stelle.",
+"Man darf Daten nie ändern.",
+"Die Liste wird automatisch gelöscht."
+]
+],
+[
+"Wie löst eine Datenbank das Problem?",
+[
+"Sie verteilt die Daten auf mehrere Tabellen.",
+"Sie speichert alles dreimal.",
+"Sie verbietet neue Adressen."
+]
+]
+],
+"min": "1:19 min"
+},
+"2": {
+"titel": "Montag und Dienstag: Wo ist der Kurs?",
+"he": [
+7
+],
+"auftrag": "Finde heraus, warum die Datenbank erst nichts findet.",
+"dialog": [
+[
+"T",
+"Die Datenbank ist kaputt! Ich suche Kurse am Montag und am Dienstag. Ergebnis: nichts."
+],
+[
+"R",
+"Lass mich raten: Hast du zwischen die beiden Tage das Wort AND geschrieben?"
+],
+[
+"T",
+"Klar. AND heißt doch und."
+],
+[
+"R",
+"Dann ist die Datenbank gesund. Sie nimmt dich nur sehr wörtlich."
+],
+[
+"T",
+"Wie meine kleine Schwester."
+],
+[
+"R",
+"Stell dir einen Türsteher vor. Er prüft jeden Kurs einzeln und lässt nur passende hinein."
+],
+[
+"T",
+"Gut. Zuerst kommt der Kurs Klettern. Der ist am Montag."
+],
+[
+"R",
+"Der Türsteher fragt: Bist du am Montag und zugleich am Dienstag?"
+],
+[
+"T",
+"Jetzt überlegen alle: Welcher Kurs darf hinein? Was meinst du?"
+],
+[
+"R",
+"Keiner. In der Spalte steht für jeden Kurs nur ein Tag. Beides zusammen kann nie stimmen."
+],
+[
+"T",
+"Oh! Und wie sage ich es richtig?"
+],
+[
+"R",
+"Mit OR, also oder. Dann reicht es, wenn eine der beiden Bedingungen stimmt."
+],
+[
+"T",
+"Aber wann brauche ich dann AND?"
+],
+[
+"R",
+"Wenn beides für dieselbe Zeile gelten muss. Zum Beispiel: am Freitag und billiger als zehn Euro."
+],
+[
+"T",
+"Mein Merksatz: Bei AND muss beides in einer Zeile stimmen. Bei OR reicht eines von beiden."
+]
+],
+"fragen": [
+[
+"Warum findet Toni zuerst keinen Kurs?",
+[
+"Kein Kurs hat zwei Tage zugleich.",
+"Die Datenbank ist kaputt.",
+"Es gibt keine Kurse am Montag."
+]
+],
+[
+"Welches Wort hilft bei Montag und Dienstag?",
+[
+"OR",
+"AND",
+"FROM"
+]
+],
+[
+"Wann passt AND?",
+[
+"wenn beide Bedingungen in einer Zeile stimmen müssen",
+"wenn eine Bedingung genügt",
+"wenn man alle Zeilen sehen will"
+]
+]
+],
+"min": "1:24 min"
+}
+},
 "5": {
 "1": {
 "titel": "Wo ist mein Foto geblieben?",
@@ -578,6 +772,296 @@ window.POD={
 ]
 ],
 "min": "1:22 min"
+}
+},
+"9": {
+"1": {
+"titel": "Volles WLAN, aber kein Internet?",
+"he": [
+1
+],
+"auftrag": "Finde heraus, welches Gerät für das WLAN sorgt und welches für das Internet.",
+"dialog": [
+[
+"T",
+"Rocco, mein Handy zeigt volles WLAN. Trotzdem lädt keine Seite. Das kann doch gar nicht sein!"
+],
+[
+"R",
+"Doch. WLAN und Internet sind nämlich nicht dasselbe."
+],
+[
+"T",
+"Nicht? Ich sage immer: Ich habe WLAN, also bin ich im Internet."
+],
+[
+"R",
+"Stell dir dein Haus vor. Drinnen gehst du von Zimmer zu Zimmer. Das ist euer eigenes Netz."
+],
+[
+"T",
+"Und das WLAN?"
+],
+[
+"R",
+"Das ist nur der Weg durch die Luft im Haus. Dafür sorgt der Accesspoint. Er verbindet Geräte per Funk."
+],
+[
+"T",
+"Frage an alle: Welches Gerät ist dann die Haustür nach draußen? Was meinst du?"
+],
+[
+"R",
+"Der Router. Er verbindet euer Netz mit dem Internet."
+],
+[
+"T",
+"Aha! Mein Handy kommt also bis zur Haustür, aber die klemmt."
+],
+[
+"R",
+"Genau so kann es sein. Der Funk im Haus klappt, aber die Verbindung nach draußen fehlt."
+],
+[
+"T",
+"Bei uns steht aber nur ein einziger Kasten."
+],
+[
+"R",
+"Zu Hause stecken Router, Switch und Accesspoint oft in einem Gerät. Darum verwechselt man sie so leicht."
+],
+[
+"T",
+"Und der Switch? Der klingt wie ein Lichtschalter."
+],
+[
+"R",
+"Er verbindet Geräte im Haus mit Kabel. Licht macht er leider keines."
+],
+[
+"T",
+"Ich merke mir: Der Accesspoint macht WLAN. Erst der Router bringt mich ins Internet."
+]
+],
+"fragen": [
+[
+"Was macht der Accesspoint?",
+[
+"Er verbindet Geräte per Funk.",
+"Er verbindet das Haus mit dem Internet.",
+"Er speichert Webseiten."
+]
+],
+[
+"Welches Bauteil ist die Haustür nach draußen?",
+[
+"der Router",
+"der Switch",
+"das Handy"
+]
+],
+[
+"Warum verwechselt man die Geräte zu Hause leicht?",
+[
+"Sie stecken oft in einem Kasten.",
+"Sie haben alle eine Antenne.",
+"Sie heißen alle WLAN."
+]
+]
+],
+"min": "1:26 min"
+},
+"2": {
+"titel": "Warum rechnet meine Tabelle plötzlich falsch?",
+"he": [
+6
+],
+"auftrag": "Achte darauf, was das Dollarzeichen in einer Formel bewirkt.",
+"dialog": [
+[
+"T",
+"Rocco, meine Tabelle spinnt. Die erste Zeile stimmt. Danach kommt nur noch Quatsch."
+],
+[
+"R",
+"Was rechnest du denn aus?"
+],
+[
+"T",
+"Den Lohn. Stunden mal Lohn pro Stunde. Der Stundenlohn steht oben in B vier."
+],
+[
+"R",
+"Und dann hast du die Formel nach unten gezogen?"
+],
+[
+"T",
+"Klar, ich tippe doch nicht jede Formel zehnmal ab."
+],
+[
+"R",
+"Gute Idee. Aber beim Ziehen wandert jeder normale Bezug mit. Aus B sieben wird B acht."
+],
+[
+"T",
+"Das will ich ja auch. Jede Person hat ihre eigenen Stunden."
+],
+[
+"R",
+"Bei den Stunden passt es. Aber was macht B vier?"
+],
+[
+"T",
+"Jetzt ihr: Was steht eine Zeile tiefer statt B vier? Was meinst du?"
+],
+[
+"R",
+"B fünf. Dort steht aber gar kein Stundenlohn mehr. Darum kommt Quatsch heraus."
+],
+[
+"T",
+"Also muss ich B vier irgendwie festnageln."
+],
+[
+"R",
+"Genau, und der Nagel ist das Dollarzeichen. Eines vor das B und eines vor die Vier."
+],
+[
+"T",
+"Ein Dollar als Nagel. Das ist aber ein teurer Nagel."
+],
+[
+"R",
+"Er kostet nichts und hält. So ein Bezug heißt absolut. Der andere heißt relativ, er wandert mit."
+],
+[
+"T",
+"Ich merke mir: Gilt eine Zelle für alle Zeilen, braucht sie Dollarzeichen."
+]
+],
+"fragen": [
+[
+"Was passiert mit einem normalen Bezug beim Ziehen nach unten?",
+[
+"Er wandert mit.",
+"Er bleibt gleich.",
+"Er wird gelöscht."
+]
+],
+[
+"Wie heißt ein Bezug mit Dollarzeichen?",
+[
+"absolut",
+"relativ",
+"doppelt"
+]
+],
+[
+"Warum braucht der Stundenlohn Dollarzeichen?",
+[
+"Er steht in einer Zelle und gilt für alle.",
+"Er ist ein Geldbetrag.",
+"Er ist in jeder Zeile anders."
+]
+]
+],
+"min": "1:20 min"
+},
+"3": {
+"titel": "Warum bleibt mein Spiel bei einem Punkt?",
+"he": [
+11
+],
+"auftrag": "Finde heraus, was „setze“ und „ändere“ mit den Punkten machen.",
+"dialog": [
+[
+"T",
+"Mein Quiz ist fertig! Nur eines ist komisch. Ich beantworte fünf Fragen richtig und bekomme einen Punkt."
+],
+[
+"R",
+"Einen von fünf? Das ist hart. Wie zählst du die Punkte?"
+],
+[
+"T",
+"Mit einer Variablen. Ich setze die Punkte auf null. Bei jeder richtigen Antwort ändere ich sie um eins."
+],
+[
+"R",
+"Beides ist richtig. Stell dir die Variable als Sparschwein vor."
+],
+[
+"T",
+"Und ändere wirft eine Münze hinein?"
+],
+[
+"R",
+"Genau. Setze ist anders. Es leert das Schwein und legt einen neuen Wert hinein."
+],
+[
+"T",
+"Bei null ist es also einfach leer."
+],
+[
+"R",
+"Und wo steht dein Setze-Block? Vor der Wiederholung oder darin?"
+],
+[
+"T",
+"Darin, ganz oben. Jetzt überlegt mit: Was passiert dann bei jeder neuen Frage? Was meinst du?"
+],
+[
+"R",
+"Das Sparschwein wird jedes Mal geleert. Am Ende zählt nur die letzte Runde."
+],
+[
+"T",
+"Oh nein. Ich habe mein eigenes Schwein ausgeraubt!"
+],
+[
+"R",
+"Zum Glück ist es leicht zu reparieren. Schieb den Block vor die Wiederholung."
+],
+[
+"T",
+"Dann setzt das Programm einmal auf null und zählt danach immer weiter."
+],
+[
+"R",
+"Richtig. Die Reihenfolge entscheidet. Teste es gleich noch einmal."
+],
+[
+"T",
+"Ich merke mir: Setze gibt einen neuen Wert. Ändere zählt dazu. Und auf null kommt es vor die Wiederholung."
+]
+],
+"fragen": [
+[
+"Was macht „ändere Punkte um 1“?",
+[
+"Es zählt einen Punkt dazu.",
+"Es setzt die Punkte auf eins.",
+"Es löscht alle Punkte."
+]
+],
+[
+"Wo stand der Fehler in Tonis Programm?",
+[
+"„setze auf 0“ stand in der Wiederholung.",
+"„ändere“ stand vor der Wiederholung.",
+"Es gab keine Variable."
+]
+],
+[
+"Wofür steht das Sparschwein?",
+[
+"für die Variable",
+"für die Wiederholung",
+"für die Frage"
+]
+]
+],
+"min": "1:28 min"
 }
 }
 };

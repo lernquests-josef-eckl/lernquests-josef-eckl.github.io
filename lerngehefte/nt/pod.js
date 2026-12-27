@@ -1,5 +1,487 @@
 // Hör mal nach! und Erklärvideos. Text: Josef Eckl, Stimmen: KI (ElevenLabs)
 window.POD={
+"10": {
+"1": {
+"titel": "Ist digital immer genauer?",
+"he": [
+1
+],
+"auftrag": "Achte darauf, was zwischen zwei Stufen passiert.",
+"dialog": [
+[
+"T",
+"Mein neues Thermometer ist digital. Endlich genaue Werte!"
+],
+[
+"R",
+"Bist du sicher? Digital heißt nicht automatisch genauer."
+],
+[
+"T",
+"Aber da stehen doch richtige Zahlen."
+],
+[
+"R",
+"Zahlen sind nicht das Entscheidende. Denk an eine Rampe und an eine Treppe."
+],
+[
+"T",
+"Auf der Rampe kann ich überall stehen."
+],
+[
+"R",
+"Genau, das ist analog. Jeder Zwischenwert ist möglich."
+],
+[
+"T",
+"Und auf der Treppe stehe ich nur auf Stufen. Außer ich stolpere."
+],
+[
+"R",
+"Dann fällst du wenigstens digital. Ein digitales Signal hat nämlich nur feste Stufen."
+],
+[
+"T",
+"Jetzt eine Frage an alle: Was passiert mit einem Wert, der zwischen zwei Stufen liegt? Was meinst du?"
+],
+[
+"R",
+"Er wird auf die nächste Stufe gerundet. Der Rest geht verloren."
+],
+[
+"T",
+"Oh! Dann ist mein Lieblingslied auf dem Handy voller Lücken?"
+],
+[
+"R",
+"Theoretisch schon. Aber man misst sehr oft und rundet sehr fein. Darum wird die Kopie sehr genau."
+],
+[
+"T",
+"Und warum macht man das überhaupt?"
+],
+[
+"R",
+"Stufen lassen sich ohne Verlust kopieren. Kleine Störungen kann man wieder entfernen."
+],
+[
+"T",
+"Ich merke mir: Analog ist die Rampe, digital ist die Treppe. Je feiner die Stufen, desto genauer die Kopie."
+]
+],
+"fragen": [
+[
+"Was bedeutet digital?",
+[
+"Das Signal hat nur feste Stufen.",
+"Das Signal ist immer genauer.",
+"Das Signal ändert sich stufenlos."
+]
+],
+[
+"Was passiert mit einem Wert zwischen zwei Stufen?",
+[
+"Er wird gerundet.",
+"Er wird genau gespeichert.",
+"Er löscht die ganze Aufnahme."
+]
+],
+[
+"Welchen Vorteil haben digitale Signale?",
+[
+"Man kann sie ohne Verlust kopieren.",
+"Sie brauchen niemals Speicher.",
+"Sie enthalten jeden Zwischenwert."
+]
+]
+],
+"min": "1:25 min"
+},
+"2": {
+"titel": "Woher kennt ein Hormon sein Ziel?",
+"he": [
+7
+],
+"auftrag": "Finde heraus, warum ein Hormon nur an manchen Zellen wirkt.",
+"dialog": [
+[
+"T",
+"Du, Rocco, woher weiß ein Hormon eigentlich, wohin es muss?"
+],
+[
+"R",
+"Gute Frage. Die Antwort ist überraschend: Es weiß das gar nicht."
+],
+[
+"T",
+"Wie bitte? Ich dachte, es schwimmt gezielt zu seinem Organ."
+],
+[
+"R",
+"Das glauben viele. Aber die Drüse gibt das Hormon einfach ins Blut ab."
+],
+[
+"T",
+"Und das Blut fließt überall hin."
+],
+[
+"R",
+"Eben. Das Hormon kommt also im ganzen Körper vorbei. Wie jemand, der in einem riesigen Haus jede Tür probiert."
+],
+[
+"T",
+"Das klingt nach mir, wenn ich meinen Spind suche."
+],
+[
+"R",
+"Nur hat das Hormon mehr Geduld. Es hat einen einzigen Schlüssel dabei."
+],
+[
+"T",
+"Moment, da fragen wir die anderen: Warum wirkt es dann nicht in jeder Zelle? Was meinst du?"
+],
+[
+"R",
+"Weil nur manche Zellen das passende Schloss haben. Dieses Schloss heißt Rezeptor."
+],
+[
+"T",
+"Und Zellen ohne passenden Rezeptor?"
+],
+[
+"R",
+"Die merken nichts. Das Hormon zieht einfach weiter."
+],
+[
+"T",
+"Dann entscheidet also die Zelle, ob etwas passiert."
+],
+[
+"R",
+"So kann man es sagen. Darum genügen auch winzige Mengen."
+],
+[
+"T",
+"Mein Merksatz: Hormone kommen überall hin, aber sie wirken nur, wo der Schlüssel ins Schloss passt."
+]
+],
+"fragen": [
+[
+"Wohin gelangt ein Hormon mit dem Blut?",
+[
+"in den ganzen Körper",
+"nur zu seinem Zielorgan",
+"nur ins Gehirn"
+]
+],
+[
+"Wann wirkt ein Hormon an einer Zelle?",
+[
+"wenn die Zelle den passenden Rezeptor hat",
+"wenn die Zelle nah an der Drüse liegt",
+"wenn sehr viel Hormon im Blut ist"
+]
+],
+[
+"Was ist im Bild von Rocco das Schloss?",
+[
+"der Rezeptor",
+"die Drüse",
+"das Blut"
+]
+]
+],
+"min": "1:18 min"
+},
+"3": {
+"titel": "Haben sich Giraffen lang gestreckt?",
+"he": [
+11
+],
+"auftrag": "Höre genau hin: Wer oder was verändert sich in der Evolution?",
+"dialog": [
+[
+"T",
+"Giraffen haben sich früher immer gestreckt. Darum ist ihr Hals so lang, oder?"
+],
+[
+"R",
+"Das klingt logisch, stimmt aber nicht. Sonst hätten Basketballer längst drei Meter lange Arme."
+],
+[
+"T",
+"Schade für mein Team. Wie war es dann?"
+],
+[
+"R",
+"Denk an ein Versteckspiel im Park. Eine Person trägt zufällig Grün, die anderen tragen Rot."
+],
+[
+"T",
+"Die grüne Person im Busch findet man bestimmt zuletzt."
+],
+[
+"R",
+"Richtig. Hat sie sich dafür angestrengt?"
+],
+[
+"T",
+"Nein, sie hatte einfach Glück mit dem Pulli."
+],
+[
+"R",
+"Genau so ist es bei Tieren. Zufällige Änderungen im Erbgut heißen Mutationen."
+],
+[
+"T",
+"Jetzt seid ihr dran: Was hat ein Tier davon, wenn seine Mutation gut zur Umgebung passt? Was meinst du?"
+],
+[
+"R",
+"Es überlebt öfter und hat mehr Nachkommen. Das nennt man Selektion."
+],
+[
+"T",
+"Und die Nachkommen erben das Merkmal."
+],
+[
+"R",
+"Ja. So wird das Merkmal über viele Generationen häufiger. Das einzelne Tier ändert sich nicht."
+],
+[
+"T",
+"Also hat keine Giraffe an ihrem Hals gearbeitet."
+],
+[
+"R",
+"Keine einzige. Evolution hat auch kein Ziel."
+],
+[
+"T",
+"Ich halte fest: Kein Tier passt sich absichtlich an. Der Zufall ändert, die Auslese entscheidet."
+]
+],
+"fragen": [
+[
+"Wie entstehen neue Merkmale?",
+[
+"durch zufällige Mutationen",
+"durch fleißiges Üben",
+"durch den Wunsch der Tiere"
+]
+],
+[
+"Was bedeutet Selektion?",
+[
+"Gut angepasste Tiere haben mehr Nachkommen.",
+"Jedes Tier verändert sein Erbgut absichtlich.",
+"Alle Tiere überleben gleich oft."
+]
+],
+[
+"Was verändert sich über viele Generationen?",
+[
+"wie häufig ein Merkmal ist",
+"das Ziel der Evolution",
+"der Körper jedes einzelnen Tieres"
+]
+]
+],
+"min": "1:24 min"
+},
+"4": {
+"titel": "Warum leitet Salz erst im Wasser?",
+"he": [
+17
+],
+"auftrag": "Finde heraus, was sich beim Lösen von Salz ändert.",
+"dialog": [
+[
+"T",
+"Rocco, ich habe gehört, Salz leitet Strom. Muss ich jetzt vor dem Salzstreuer Angst haben?"
+],
+[
+"R",
+"Keine Sorge. Trockenes Salz leitet nicht."
+],
+[
+"T",
+"Aber es besteht doch aus geladenen Teilchen!"
+],
+[
+"R",
+"Stimmt. Diese Teilchen heißen Ionen. Doch Ladung allein reicht nicht."
+],
+[
+"T",
+"Was fehlt denn noch?"
+],
+[
+"R",
+"Bewegung. Stell dir ein volles Kino vor. Alle sitzen fest auf ihrem Platz."
+],
+[
+"T",
+"Da kommt niemand durch, vor allem nicht mit Popcorn."
+],
+[
+"R",
+"So ist es im Salz. Plus und Minus halten sich im Ionengitter gegenseitig fest."
+],
+[
+"T",
+"Jetzt kommt Wasser dazu. Warum leitet die Lösung plötzlich Strom? Was meinst du?"
+],
+[
+"R",
+"Im Wasser lösen sich die Ionen aus dem Gitter. Nun können sie wandern. Der Film ist sozusagen aus."
+],
+[
+"T",
+"Und alle strömen durch den Saal. Aber warum leitet dann ein trockener Löffel aus Metall?"
+],
+[
+"R",
+"Dort sind Elektronen frei beweglich. Man nennt sie Elektronengas."
+],
+[
+"T",
+"Also braucht es immer geladene Teilchen, die sich bewegen können."
+],
+[
+"R",
+"Genau das ist der Kern."
+],
+[
+"T",
+"Mein Merksatz: Strom fließt nur, wenn geladene Teilchen beweglich sind. Im Salzwasser sind es Ionen, im Metall Elektronen."
+]
+],
+"fragen": [
+[
+"Warum leitet trockenes Salz keinen Strom?",
+[
+"Seine Ionen sitzen fest.",
+"Es enthält keine geladenen Teilchen.",
+"Es enthält zu viele freie Elektronen."
+]
+],
+[
+"Was geschieht mit den Ionen im Wasser?",
+[
+"Sie werden beweglich.",
+"Sie verschwinden.",
+"Sie verlieren ihre Ladung."
+]
+],
+[
+"Welche Teilchen bewegen sich im Metall frei?",
+[
+"Elektronen",
+"Ionen",
+"Wassermoleküle"
+]
+]
+],
+"min": "1:26 min"
+},
+"5": {
+"titel": "Doppeltes Tempo, doppelter Bremsweg?",
+"he": [
+22
+],
+"auftrag": "Rechne im Kopf mit: Wie stark wächst der Bremsweg?",
+"dialog": [
+[
+"T",
+"In einer Straße gilt Tempo dreißig, in der nächsten sechzig. Dann ist der Bremsweg eben doppelt so lang."
+],
+[
+"R",
+"Das denken fast alle. Leider ist es gefährlich falsch."
+],
+[
+"T",
+"Wieso? Doppelt so schnell, doppelt so weit. Das ist doch Mathe!"
+],
+[
+"R",
+"Nur halb. Du bist schneller und du brauchst auch länger zum Anhalten. Beides kommt zusammen."
+],
+[
+"T",
+"Hm, das musst du mir zeigen."
+],
+[
+"R",
+"Denk an ein Quadrat aus Fliesen. Eine Seite hat eine Fliese. Jetzt verdoppelst du beide Seiten."
+],
+[
+"T",
+"Dann habe ich zwei mal zwei, also vier Fliesen. Und mehr zu putzen."
+],
+[
+"R",
+"Beim Bremsen ist es genauso. Das Tempo zählt im Quadrat."
+],
+[
+"T",
+"Dann fragen wir mal: Tempo dreißig braucht trocken gut vier Meter. Wie viel braucht Tempo sechzig? Was meinst du?"
+],
+[
+"R",
+"Das Vierfache, also rund achtzehn Meter. Das ist länger als ein Bus."
+],
+[
+"T",
+"Puh. Und davor vergeht noch die Zeit, bis ich überhaupt bremse."
+],
+[
+"R",
+"Ja, das ist der Reaktionsweg. Beide zusammen ergeben den Anhalteweg."
+],
+[
+"T",
+"Dann bringt ein bisschen langsamer ganz schön viel."
+],
+[
+"R",
+"Mehr, als die meisten glauben."
+],
+[
+"T",
+"Ich merke mir: Doppeltes Tempo bedeutet vierfachen Bremsweg."
+]
+],
+"fragen": [
+[
+"Wie ändert sich der Bremsweg bei doppeltem Tempo?",
+[
+"Er wird viermal so lang.",
+"Er wird doppelt so lang.",
+"Er bleibt gleich."
+]
+],
+[
+"Woraus besteht der Anhalteweg?",
+[
+"aus Reaktionsweg und Bremsweg",
+"nur aus dem Bremsweg",
+"aus zwei gleich langen Bremswegen"
+]
+],
+[
+"Wofür stehen die vier Fliesen?",
+[
+"Das Tempo zählt beim Bremsen im Quadrat.",
+"Ein Auto hat vier Räder.",
+"Man bremst in vier Schritten."
+]
+]
+],
+"min": "1:26 min"
+}
+},
 "5": {
 "1": {
 "titel": "Warum ist es im Winter kalt?",
@@ -794,6 +1276,876 @@ window.POD={
 ]
 ],
 "min": "1:21 min"
+}
+},
+"7": {
+"1": {
+"titel": "Warum wird Eisen beim Brennen schwerer?",
+"he": [
+4
+],
+"auftrag": "Höre zu und finde heraus, was das Eisen beim Brennen einsammelt.",
+"dialog": [
+[
+"T",
+"Rocco, heute hat bei uns Eisen gebrannt. Und die Waage spinnt!"
+],
+[
+"R",
+"Eisenwolle auf der Waage? Toller Versuch. Was hat sie denn angezeigt?"
+],
+[
+"T",
+"Das Eisen war danach schwerer. Beim Verbrennen verschwindet doch etwas!"
+],
+[
+"R",
+"Das glauben viele. Im Grill bleibt von der Kohle ja auch wenig übrig."
+],
+[
+"T",
+"Eben! Also muss auch Eisen leichter werden."
+],
+[
+"R",
+"Stell dir eine Wanderung vor. Unterwegs steckst du Steine in deinen Rucksack."
+],
+[
+"T",
+"Dann wird er schwerer. Aber was sammelt das Eisen ein? Was meinst du?"
+],
+[
+"R",
+"Es sammelt Sauerstoff aus der Luft. Die beiden verbinden sich zu etwas Neuem."
+],
+[
+"T",
+"Und so entsteht aus zwei Stoffen ein neuer Stoff?"
+],
+[
+"R",
+"Genau. Er heißt Eisenoxid. Der Sauerstoff wiegt jetzt mit."
+],
+[
+"T",
+"Und warum wird die Kohle im Grill dann weniger?"
+],
+[
+"R",
+"Auch sie verbindet sich mit Sauerstoff. Dabei entsteht aber ein Gas: Kohlenstoffdioxid. Das fliegt davon."
+],
+[
+"T",
+"Es haut also einfach ab. So wie mein Bruder beim Aufräumen!"
+],
+[
+"R",
+"Ja, aber verschwunden ist nichts. Beides nennt man Oxidation."
+],
+[
+"T",
+"Ich merke mir: Nichts verschwindet. Beim Verbrennen verbindet sich ein Stoff mit Sauerstoff."
+]
+],
+"fragen": [
+[
+"Warum ist das Eisen nach dem Brennen schwerer?",
+[
+"Es hat sich mit Sauerstoff verbunden.",
+"Es hat Wasser aus der Luft aufgesaugt.",
+"Die Hitze macht jeden Stoff schwerer."
+]
+],
+[
+"Wie heißt der neue Stoff aus Eisen?",
+[
+"Eisenoxid",
+"Eisengas",
+"Eisenkohle"
+]
+],
+[
+"Warum bleibt im Grill wenig Kohle übrig?",
+[
+"Es entsteht ein Gas, das davonfliegt.",
+"Die Kohle löst sich in nichts auf.",
+"Kohle verbindet sich nicht mit Sauerstoff."
+]
+]
+],
+"min": "1:23 min"
+},
+"2": {
+"titel": "Was steckt zwischen Kern und Elektronen?",
+"he": [
+6
+],
+"auftrag": "Höre zu und stelle dir das Atom im Stadion vor.",
+"dialog": [
+[
+"T",
+"Rocco, schau mal, ich habe ein Atom gezeichnet! Ist das gut?"
+],
+[
+"R",
+"Fast. Dein Kern ist ja halb so groß wie das ganze Atom."
+],
+[
+"T",
+"In der Mitte ist der Kern, außen sind die Elektronen. Stimmt doch!"
+],
+[
+"R",
+"Das stimmt. Nur die Größe täuscht. Jedes Modell hat seine Grenzen."
+],
+[
+"T",
+"Wie groß wäre der Kern denn richtig?"
+],
+[
+"R",
+"Stell dir ein Stadion vor. Der Kern ist ein Stecknadelkopf auf dem Mittelpunkt."
+],
+[
+"T",
+"So winzig? Den würde ich ja sofort verlieren! Und wo sind dann die Elektronen?"
+],
+[
+"R",
+"Weit draußen, bis zu den Zuschauern. Das ganze Atom ist etwa hundert Meter breit."
+],
+[
+"T",
+"Und was ist dazwischen? Luft vielleicht? Was meinst du?"
+],
+[
+"R",
+"Nein, keine Luft. Luft besteht ja selbst aus Atomen. Da ist einfach nichts."
+],
+[
+"T",
+"Gar nichts? So wie in meinem Geldbeutel am Monatsende!"
+],
+[
+"R",
+"Genau so. Aber im winzigen Kern steckt fast die ganze Masse."
+],
+[
+"T",
+"Woher weiß man das? Hineinschauen kann ja keiner."
+],
+[
+"R",
+"Rutherford schoss winzige Teilchen auf Goldfolie. Fast alle flogen einfach durch."
+],
+[
+"T",
+"Ich merke mir: Ein Atom ist fast leer. In der Mitte sitzt ein winziger Kern."
+]
+],
+"fragen": [
+[
+"Was ist zwischen Kern und Elektronen?",
+[
+"nichts",
+"Luft",
+"flüssiges Gold"
+]
+],
+[
+"Der Kern ist so groß wie ein Stecknadelkopf. Wie breit ist das Atom?",
+[
+"etwa hundert Meter",
+"etwa einen Meter",
+"etwa zehn Zentimeter"
+]
+],
+[
+"Was geschah bei dem Versuch mit der Goldfolie?",
+[
+"Fast alle Teilchen flogen durch.",
+"Fast alle Teilchen prallten zurück.",
+"Alle Teilchen blieben stecken."
+]
+]
+],
+"min": "1:22 min"
+},
+"3": {
+"titel": "Warum ist der Wal kein Fisch?",
+"he": [
+9,
+10
+],
+"auftrag": "Höre zu und merke dir zwei Merkmale, die den Wal verraten.",
+"dialog": [
+[
+"T",
+"Rocco, gestern habe ich im Film einen riesigen Fisch gesehen. Einen Wal!"
+],
+[
+"R",
+"Ein tolles Tier. Aber eines stimmt nicht: Ein Fisch ist der Wal nicht."
+],
+[
+"T",
+"Moment! Er schwimmt, hat Flossen und lebt im Meer."
+],
+[
+"R",
+"Das zeigt nur, wo er lebt und wie er schwimmt. Du wirst im Schwimmbad ja auch kein Fisch."
+],
+[
+"T",
+"Stimmt, ich werde dort nur schrumpelig. Aber worauf muss ich dann achten?"
+],
+[
+"R",
+"Auf den Körperbau. Der verrät dir viel mehr. Forscher fragen zum Beispiel: Womit atmet das Tier?"
+],
+[
+"T",
+"Gute Frage. Womit atmet der Wal? Was meinst du?"
+],
+[
+"R",
+"Mit der Lunge, genau wie du. Fische haben ihr Leben lang Kiemen."
+],
+[
+"T",
+"Das hätte ich nicht gedacht. Gibt es noch einen zweiten Beweis?"
+],
+[
+"R",
+"Ja. Der Wal säugt seine Jungen mit Milch. Das macht kein Fisch."
+],
+[
+"T",
+"Dann ist er ein Säugetier, so wie der Fuchs!"
+],
+[
+"R",
+"Genau. Fuchs, Wal und Mensch gehören alle zu den Säugetieren."
+],
+[
+"T",
+"Darum sieht er also aus wie ein Fisch?"
+],
+[
+"R",
+"Ja. Beide haben eine Stromlinienform. So gleiten sie leicht durch das Wasser."
+],
+[
+"T",
+"Ich merke mir: Der Körperbau zeigt mir die Klasse, nicht der Lebensraum."
+]
+],
+"fragen": [
+[
+"Womit atmet der Wal?",
+[
+"mit der Lunge",
+"mit Kiemen",
+"nur mit der Haut"
+]
+],
+[
+"Zu welcher Klasse gehört der Wal?",
+[
+"Säugetiere",
+"Fische",
+"Amphibien"
+]
+],
+[
+"Warum sieht der Wal einem Fisch ähnlich?",
+[
+"Beide haben eine Stromlinienform.",
+"Beide haben Kiemen.",
+"Beide säugen ihre Jungen."
+]
+]
+],
+"min": "1:23 min"
+},
+"4": {
+"titel": "Atmen wir nur Kohlenstoffdioxid aus?",
+"he": [
+12
+],
+"auftrag": "Höre zu und achte darauf, wie viel Sauerstoff wir wieder ausatmen.",
+"dialog": [
+[
+"T",
+"Rocco, mach schnell das Fenster auf! Ich atme reines Kohlenstoffdioxid aus."
+],
+[
+"R",
+"Das glauben viele. Es stimmt aber nicht. Du atmest eine Mischung aus."
+],
+[
+"T",
+"Aber irgendetwas riecht hier. Gut, das war mein Zwiebelbrot!"
+],
+[
+"R",
+"Fangen wir vorne an. Hundert Liter frische Luft enthalten einundzwanzig Liter Sauerstoff."
+],
+[
+"T",
+"Und der Rest ist vor allem Stickstoff, oder?"
+],
+[
+"R",
+"Richtig. Den atmest du ein und genauso wieder aus."
+],
+[
+"T",
+"Und wie viel Sauerstoff atmen wir wieder aus? Was meinst du?"
+],
+[
+"R",
+"Etwa siebzehn von hundert Litern. Dein Körper behält also nur einen kleinen Teil."
+],
+[
+"T",
+"So viel bleibt übrig? Und das Kohlenstoffdioxid?"
+],
+[
+"R",
+"Davon sind es etwa vier Liter. Beim Einatmen war es fast nichts."
+],
+[
+"T",
+"Und an welcher Stelle im Körper wird das getauscht?"
+],
+[
+"R",
+"In den Lungenbläschen. Das ist wie an einer Tür: Einer kommt, einer geht."
+],
+[
+"T",
+"Dann geht der Sauerstoff ins Blut hinein. Und das Kohlenstoffdioxid geht hinaus."
+],
+[
+"R",
+"Perfekt erklärt. Diesen Tausch nennt man Gasaustausch."
+],
+[
+"T",
+"Ich merke mir: Ausgeatmete Luft hat weniger Sauerstoff und mehr Kohlenstoffdioxid."
+]
+],
+"fragen": [
+[
+"Wie viel Sauerstoff ist in hundert Litern ausgeatmeter Luft?",
+[
+"etwa siebzehn Liter",
+"gar keiner",
+"etwa vier Liter"
+]
+],
+[
+"Wo findet der Gasaustausch statt?",
+[
+"in den Lungenbläschen",
+"in der Nase",
+"in der Luftröhre"
+]
+],
+[
+"Was passiert mit dem Stickstoff?",
+[
+"Wir atmen ihn genauso wieder aus.",
+"Er bleibt vollständig im Blut.",
+"Er wird zu Sauerstoff."
+]
+]
+],
+"min": "1:24 min"
+},
+"5": {
+"titel": "Verbraucht die Lampe den Strom?",
+"he": [
+16
+],
+"auftrag": "Höre zu und finde heraus, was die Lampe wirklich bekommt.",
+"dialog": [
+[
+"T",
+"Rocco, meine Taschenlampe ist dunkel. Sie hat alle Elektronen verbraucht!"
+],
+[
+"R",
+"Moment mal. Das klingt logisch, stimmt aber nicht. Eine Lampe verbraucht keine Elektronen."
+],
+[
+"T",
+"Nicht? Aber alle reden doch immer vom Stromverbrauch."
+],
+[
+"R",
+"Ja, das Wort führt uns leider in die Irre. Denk einmal an ein Förderband."
+],
+[
+"T",
+"So eines mit Kisten darauf?"
+],
+[
+"R",
+"Genau. Das Band läuft immer im Kreis. Unterwegs lädt jemand die Kisten ab."
+],
+[
+"T",
+"Und das Band läuft weiter. Was ist im Stromkreis das Band? Was meinst du?"
+],
+[
+"R",
+"Das Band sind die Elektronen. Die Kisten sind die Energie."
+],
+[
+"T",
+"Dann lädt die Lampe nur die Energie ab?"
+],
+[
+"R",
+"Richtig. Sie macht daraus Licht und Wärme. Die Elektronen wandern weiter."
+],
+[
+"T",
+"Hinter der Lampe sind es also noch genauso viele Elektronen wie davor?"
+],
+[
+"R",
+"Genauso viele. Die Batterie treibt sie an wie ein Motor das Band."
+],
+[
+"T",
+"Aber warum leuchtet meine Taschenlampe dann nicht?"
+],
+[
+"R",
+"Strom fließt nur im geschlossenen Stromkreis. Hast du sie denn eingeschaltet?"
+],
+[
+"T",
+"Äh, nein. Ich merke mir: Elektronen werden nicht verbraucht. Sie geben Energie ab."
+]
+],
+"fragen": [
+[
+"Was gibt es hinter der Lampe?",
+[
+"genauso viele Elektronen wie davor",
+"weniger Elektronen als davor",
+"gar keine Elektronen mehr"
+]
+],
+[
+"Wofür stehen die Kisten auf dem Förderband?",
+[
+"für die Energie",
+"für die Elektronen",
+"für die Batterie"
+]
+],
+[
+"Warum blieb Tonis Lampe dunkel?",
+[
+"Sie war nicht eingeschaltet.",
+"Die Elektronen waren verbraucht.",
+"Es waren zu viele Elektronen da."
+]
+]
+],
+"min": "1:22 min"
+}
+},
+"9": {
+"1": {
+"titel": "Ist CO₂ aus Holz weniger schlimm?",
+"he": [
+1,
+2
+],
+"auftrag": "Achte darauf, warum Holz und Erdöl beim Verbrennen nicht dasselbe bewirken.",
+"dialog": [
+[
+"T",
+"Rocco, beim Lagerfeuer hat gestern jemand gemeckert. Holz macht doch genauso Kohlenstoffdioxid wie Erdöl, oder?"
+],
+[
+"R",
+"Beim Verbrennen schon. Aber die Frage ist: Woher kommt der Kohlenstoff?"
+],
+[
+"T",
+"Na, aus dem Holz."
+],
+[
+"R",
+"Und davor? Der Baum hat ihn aus der Luft geholt, durch Fotosynthese."
+],
+[
+"T",
+"Also gibt das Feuer nur zurück, was der Baum genommen hat?"
+],
+[
+"R",
+"Genau. Stell dir ein Konto vor. Du hebst Geld ab und zahlst es später wieder ein."
+],
+[
+"T",
+"Und Erdöl? Das war doch auch einmal Leben."
+],
+[
+"R",
+"Ja, aber vor Millionen Jahren. Der Kohlenstoff lag seitdem tief in der Erde."
+],
+[
+"T",
+"Jetzt eine Frage an euch. Was passiert mit dem Konto, wenn wir Erdöl verbrennen? Was meinst du?"
+],
+[
+"R",
+"Es kommt Geld von außen dazu. Der Kontostand steigt immer weiter."
+],
+[
+"T",
+"Beim Geld würde ich mich freuen. Bei der Luft eher nicht."
+],
+[
+"R",
+"Stimmt. Mehr Kohlenstoffdioxid hält mehr Wärme zurück. Das Klima erwärmt sich."
+],
+[
+"T",
+"Dann kann ich also so viel Holz verbrennen, wie ich will?"
+],
+[
+"R",
+"Nein. Nachhaltig ist es nur, wenn wieder genauso viel nachwächst. Und dafür braucht man Fläche."
+],
+[
+"T",
+"Ich merke mir: Nachwachsendes bleibt im Kreislauf. Fossiles bringt zusätzliches Kohlenstoffdioxid in die Luft."
+]
+],
+"fragen": [
+[
+"Woher hat ein Baum seinen Kohlenstoff?",
+[
+"aus der Luft",
+"aus dem Erdöl",
+"aus dem Regen"
+]
+],
+[
+"Warum steigt der CO₂-Gehalt durch Erdöl?",
+[
+"Der Kohlenstoff lag lange in der Erde und kommt neu dazu.",
+"Erdöl brennt heißer als Holz.",
+"Erdöl war nie ein Lebewesen."
+]
+],
+[
+"Wann ist das Heizen mit Holz nachhaltig?",
+[
+"wenn genauso viel nachwächst",
+"wenn das Holz trocken ist",
+"immer, denn Holz ist Natur"
+]
+]
+],
+"min": "1:27 min"
+},
+"2": {
+"titel": "Zwei Söhne – kommt jetzt ein Mädchen?",
+"he": [
+8
+],
+"auftrag": "Finde heraus, warum der Zufall kein Gedächtnis hat.",
+"dialog": [
+[
+"T",
+"Meine Tante hat zwei Söhne. Jetzt ist sie wieder schwanger. Opa ist sicher: Das wird ein Mädchen."
+],
+[
+"R",
+"Wie kommt er darauf?"
+],
+[
+"T",
+"Na, zweimal Junge. Irgendwann muss doch ein Mädchen dran sein."
+],
+[
+"R",
+"Schauen wir in die Zellen. Jede Eizelle bringt ein X-Chromosom mit."
+],
+[
+"T",
+"Und die Samenzelle?"
+],
+[
+"R",
+"Die bringt entweder ein X oder ein Y mit. Mit X wird es ein Mädchen, mit Y ein Junge."
+],
+[
+"T",
+"Dann entscheidet also die Samenzelle. Und wie stehen die Chancen?"
+],
+[
+"R",
+"Etwa halb und halb. Wie bei einer Münze: Kopf oder Zahl."
+],
+[
+"T",
+"Jetzt du da draußen: Eine Münze zeigt zweimal Kopf. Kommt danach eher Zahl? Was meinst du?"
+],
+[
+"R",
+"Nein. Die Münze weiß nicht, was vorher war. Es bleibt bei fünfzig Prozent."
+],
+[
+"T",
+"Und die Samenzellen wissen auch nichts von meinen Cousins?"
+],
+[
+"R",
+"Genau, die haben kein Familienalbum. Jede Befruchtung ist ein neuer Wurf."
+],
+[
+"T",
+"Dann hat Opa also unrecht?"
+],
+[
+"R",
+"Mit dem Wort sicher schon. Ein Mädchen kann kommen. Aber die Chance ist nicht größer als beim ersten Kind."
+],
+[
+"T",
+"Ich merke mir: Die Samenzelle entscheidet. Und die Chance ist jedes Mal fünfzig Prozent."
+]
+],
+"fragen": [
+[
+"Welche Zelle entscheidet über das Geschlecht?",
+[
+"die Samenzelle",
+"die Eizelle",
+"beide zu gleichen Teilen"
+]
+],
+[
+"Wie groß ist die Chance auf ein Mädchen nach zwei Söhnen?",
+[
+"50 Prozent",
+"75 Prozent",
+"100 Prozent"
+]
+],
+[
+"Warum passt das Bild mit der Münze?",
+[
+"Jeder Wurf ist unabhängig vom Wurf davor.",
+"Nach Kopf kommt immer Zahl.",
+"Eine Münze hat auch ein X."
+]
+]
+],
+"min": "1:24 min"
+},
+"3": {
+"titel": "Zweimal halbiert – und dann ist Schluss?",
+"he": [
+12
+],
+"auftrag": "Finde heraus, wie viel nach zwei Halbwertszeiten noch übrig ist.",
+"dialog": [
+[
+"T",
+"Rocco, Iod hat acht Tage Halbwertszeit. Dann ist nach sechzehn Tagen alles weg, oder?"
+],
+[
+"R",
+"Das denken viele. Hast du Lust auf Pizza?"
+],
+[
+"T",
+"Immer. Aber was hat die mit Strahlung zu tun?"
+],
+[
+"R",
+"Du isst heute die Hälfte der Pizza. Morgen isst du die Hälfte vom Rest."
+],
+[
+"T",
+"Vom Rest! Nicht noch einmal eine halbe Pizza."
+],
+[
+"R",
+"Genau darauf kommt es an. So zerfallen auch radioaktive Kerne."
+],
+[
+"T",
+"Jetzt rechnet mal mit. Wie viel Pizza liegt nach zwei Tagen noch da? Was meinst du?"
+],
+[
+"R",
+"Ein Viertel. Beim Iod sind nach sechzehn Tagen also noch fünfundzwanzig Prozent übrig."
+],
+[
+"T",
+"Und nach vierundzwanzig Tagen wieder die Hälfte davon?"
+],
+[
+"R",
+"Richtig, zwölfeinhalb Prozent. Es wird immer weniger, aber nicht auf einen Schlag null."
+],
+[
+"T",
+"Welcher Kern zerfällt denn als Nächstes? Der älteste?"
+],
+[
+"R",
+"Das ist reiner Zufall. Nur bei sehr vielen Kernen kann man sagen: Die Hälfte ist weg."
+],
+[
+"T",
+"Kann ich das beschleunigen, zum Beispiel mit Hitze?"
+],
+[
+"R",
+"Nein, die Halbwertszeit kann man nicht ändern. Bei Cäsium sind es dreißig Jahre. Da brauchst du Geduld."
+],
+[
+"T",
+"Ich merke mir: In jeder Halbwertszeit zerfällt die Hälfte vom Rest."
+]
+],
+"fragen": [
+[
+"Wie viel Iod ist nach zwei Halbwertszeiten noch da?",
+[
+"ein Viertel",
+"nichts mehr",
+"die Hälfte"
+]
+],
+[
+"Welcher Kern zerfällt als Nächstes?",
+[
+"Das ist Zufall.",
+"Der älteste Kern.",
+"Der größte Kern."
+]
+],
+[
+"Wie kann man die Halbwertszeit ändern?",
+[
+"gar nicht",
+"mit Hitze",
+"mit weniger Stoff"
+]
+]
+],
+"min": "1:24 min"
+},
+"4": {
+"titel": "Dreimal gelesen und doch alles weg?",
+"he": [
+16
+],
+"auftrag": "Achte darauf, wie Wissen ins Langzeitgedächtnis kommt.",
+"dialog": [
+[
+"T",
+"Ich habe den Hefteintrag am Montag dreimal gelesen. Heute ist Freitag, und mein Kopf ist leer."
+],
+[
+"R",
+"Am Montag konntest du es noch, oder?"
+],
+[
+"T",
+"Klar! Direkt danach wusste ich alles."
+],
+[
+"R",
+"Da lag es im Kurzzeitgedächtnis. Das ist wie ein kleiner Schreibtisch. Dort haben nur wenige Dinge Platz."
+],
+[
+"T",
+"Und wenn etwas Neues kommt, fällt das Alte herunter?"
+],
+[
+"R",
+"So ungefähr. Du willst es aber ins Regal bringen, ins Langzeitgedächtnis."
+],
+[
+"T",
+"Frage an alle: Was hilft mehr, noch einmal lesen oder das Heft zuklappen und sich abfragen? Was meinst du?"
+],
+[
+"R",
+"Abfragen. Dann muss dein Gehirn das Wissen selbst suchen. So findest du es später leichter."
+],
+[
+"T",
+"Das ist aber anstrengender."
+],
+[
+"R",
+"Ein bisschen, ja. Dafür reichen kurze Portionen mit Pausen. Am Mittwoch fragst du dich noch einmal ab."
+],
+[
+"T",
+"Und die verrückten Geschichten aus dem Unterricht?"
+],
+[
+"R",
+"Die verknüpfen Neues mit Bekanntem. Auch das hilft beim Merken."
+],
+[
+"T",
+"Und das Handy daneben? Es liegt ja nur da."
+],
+[
+"R",
+"Es klaut dir Aufmerksamkeit. Ohne die kommt gar nichts auf den Schreibtisch. Und schlaf genug!"
+],
+[
+"T",
+"Schlafen als Hausaufgabe, das gefällt mir. Ich merke mir: Lesen reicht nicht. Wiederholen, verknüpfen und abfragen hilft."
+]
+],
+"fragen": [
+[
+"Wo liegt Wissen direkt nach dem Durchlesen?",
+[
+"im Kurzzeitgedächtnis",
+"im Langzeitgedächtnis",
+"im Rückenmark"
+]
+],
+[
+"Was hilft laut Rocco mehr als noch einmal lesen?",
+[
+"das Heft zuklappen und sich abfragen",
+"den Text schneller lesen",
+"bis Mitternacht lernen"
+]
+],
+[
+"Warum soll das Handy weg?",
+[
+"Es kostet Aufmerksamkeit.",
+"Es löscht das Langzeitgedächtnis.",
+"Es macht zu viel Lärm."
+]
+]
+],
+"min": "1:30 min"
 }
 }
 };
