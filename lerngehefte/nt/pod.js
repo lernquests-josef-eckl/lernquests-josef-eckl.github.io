@@ -864,6 +864,87 @@ window.POD={
 ],
 "min": "1:20 min"
 },
+"f12": {
+"film": 1,
+"titel": "So macht dein Auge ein Bild",
+"he": [
+12
+],
+"auftrag": "Verfolge das Licht: Wo trifft Licht von oben auf der Netzhaut auf?",
+"fragen": [
+[
+"Wie steht das Bild auf der Netzhaut?",
+[
+"auf dem Kopf",
+"richtig herum",
+"schräg zur Seite"
+]
+],
+[
+"Was macht die Linse?",
+[
+"Sie sammelt das Licht.",
+"Sie dreht das Bild um.",
+"Sie leitet das Bild zum Gehirn."
+]
+]
+],
+"min": "0:45 min"
+},
+"f17": {
+"film": 1,
+"titel": "Beuger und Strecker: ein starkes Team",
+"he": [
+17
+],
+"auftrag": "Beobachte beide Muskeln: Welcher wird kurz, wenn sich der Arm bewegt?",
+"fragen": [
+[
+"Du beugst deinen Arm. Welcher Muskel wird kurz?",
+[
+"der Beuger",
+"der Strecker",
+"beide"
+]
+],
+[
+"Warum braucht der Arm zwei Muskeln?",
+[
+"Ein Muskel kann nur ziehen.",
+"Ein Muskel ist zu schwer.",
+"Ein Muskel kann nur schieben."
+]
+]
+],
+"min": "0:49 min"
+},
+"f18": {
+"film": 1,
+"titel": "Fest, flüssig, gasförmig: Was machen die Teilchen?",
+"he": [
+18
+],
+"auftrag": "Achte auf die Teilchen: Was ändert sich, wenn es wärmer wird?",
+"fragen": [
+[
+"Wie sind die Teilchen in einem festen Stoff?",
+[
+"Sie haben feste Plätze.",
+"Sie fliegen frei umher.",
+"Sie gleiten aneinander vorbei."
+]
+],
+[
+"Wasser wird gasförmig. Was ändert sich?",
+[
+"der Abstand der Teilchen",
+"die Größe der Teilchen",
+"die Zahl der Teilchen"
+]
+]
+],
+"min": "0:53 min"
+},
 "f2": {
 "film": 1,
 "titel": "Warum gibt es Sommer und Winter?",
@@ -1276,6 +1357,60 @@ window.POD={
 ]
 ],
 "min": "1:21 min"
+},
+"f3": {
+"film": 1,
+"titel": "Warum friert der See von oben zu?",
+"he": [
+3
+],
+"auftrag": "Achte auf die Wasserpakete: Wann sinken sie, wann bleiben sie oben?",
+"fragen": [
+[
+"Bei welcher Temperatur braucht Wasser am wenigsten Platz?",
+[
+"bei 4 °C",
+"bei 0 °C",
+"bei 8 °C"
+]
+],
+[
+"Warum überleben Fische im Winter unten im See?",
+[
+"Dort bleibt das Wasser bei 4 °C flüssig.",
+"Dort ist es 20 °C warm.",
+"Dort liegt das Eis."
+]
+]
+],
+"min": "0:48 min"
+},
+"f16": {
+"film": 1,
+"titel": "Mit dem Hebel wird Schweres leicht",
+"he": [
+16
+],
+"auftrag": "Achte auf den Kraftarm: Was passiert mit der Kraft, wenn er länger wird?",
+"fragen": [
+[
+"Der Kraftarm wird länger. Was passiert mit deiner Kraft?",
+[
+"Sie wird kleiner.",
+"Sie wird größer.",
+"Sie bleibt gleich."
+]
+],
+[
+"Wo drückst du eine Tür am leichtesten auf?",
+[
+"außen bei der Klinke",
+"in der Mitte",
+"nah am Scharnier"
+]
+]
+],
+"min": "0:53 min"
 }
 },
 "7": {
