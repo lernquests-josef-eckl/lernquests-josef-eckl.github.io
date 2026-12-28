@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deutsch üben</title><meta name="description" content="Interaktive Deutschübungen für die Klasse 10">
+<style>
+@font-face{font-family:Kopf;src:url(fonts/BricolageGrotesque.ttf);font-weight:200 800;font-display:swap}
+@font-face{font-family:Text;src:url(fonts/Figtree.ttf);font-weight:300 900;font-display:swap}
+:root{--bg:#F4F6F9;--fl:#fff;--tx:#17202C;--m:#566273;--li:#D5DCE5;--c:#1F4E79;--ct:#fff;--h:#E4EDF6;--a:#B4531A;--ok:#1C7A46;--okb:#E2F4E9;--no:#B3261E;--nob:#FBE7E5}
+@media(prefers-color-scheme:dark){:root:not([data-t=hell]){--bg:#10151C;--fl:#1A222D;--tx:#EAF0F7;--m:#A9B6C6;--li:#344152;--c:#8CC0F0;--ct:#0E1620;--h:#22334A;--a:#F2A66B;--ok:#7FDBA3;--okb:#173526;--no:#FF9D94;--nob:#43201E}}
+:root[data-t=dunkel]{--bg:#10151C;--fl:#1A222D;--tx:#EAF0F7;--m:#A9B6C6;--li:#344152;--c:#8CC0F0;--ct:#0E1620;--h:#22334A;--a:#F2A66B;--ok:#7FDBA3;--okb:#173526;--no:#FF9D94;--nob:#43201E}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:400 18px/1.55 Text,system-ui,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:980px;margin:auto;padding:18px 20px}
+header a{font:750 21px Kopf,sans-serif;color:var(--c);text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.kl{background:none;border:1.5px solid var(--li);border-radius:10px;padding:8px 14px;font-size:16px;min-height:44px}
+main{max-width:980px;margin:auto;padding:0 20px 60px}
+h1{font:780 clamp(30px,5.5vw,46px)/1.1 Kopf,sans-serif;margin:14px 0 8px;text-wrap:balance}h2{font:700 22px Kopf,sans-serif;margin:34px 0 12px}
+.vor{color:var(--m);max-width:60ch;margin:0}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.kt{display:flex;flex-direction:column;justify-content:space-between;gap:12px;background:var(--fl);border:1.5px solid var(--li);border-radius:14px;padding:16px;color:inherit;text-decoration:none;min-height:104px;font-weight:650}
+.kt:hover{border-color:var(--c)}.kt small{font-weight:450;color:var(--m)}.bk{height:6px;border-radius:3px;background:var(--h);overflow:hidden}.bk i{display:block;height:100%;background:var(--ok)}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.re{background:var(--h);border-radius:12px;padding:12px 16px;margin:16px 0}
+.box{background:var(--fl);border:1.5px solid var(--li);border-radius:18px;padding:clamp(18px,4vw,32px)}
+.st{display:flex;justify-content:space-between;color:var(--m);font-size:16px;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.fr{font-size:clamp(20px,3.2vw,25px);line-height:1.5;margin:18px 0;text-wrap:pretty}
+.an{display:grid;gap:10px}.an button{background:var(--fl);text-align:left;border:1.5px solid var(--li);border-radius:12px;padding:13px 16px;min-height:52px}
+.an button:hover:enabled{border-color:var(--c);background:var(--h)}.an button:disabled{cursor:default;opacity:1;color:var(--tx)}
+.an .ok,.ok.w{border-color:var(--ok)!important;background:var(--okb)!important}.an .no{border-color:var(--no)!important;background:var(--nob)!important}
+input{font:inherit;font-size:22px;width:100%;max-width:340px;padding:11px 14px;border:2px solid var(--c);border-radius:12px;background:var(--fl);color:var(--tx)}
+.ha{background:var(--c);color:var(--ct);border:0;border-radius:12px;padding:12px 24px;font-weight:700;min-height:50px;margin-top:16px}
+.rm{margin-top:18px;border-radius:12px;padding:12px 16px}.rm.g{background:var(--okb)}.rm.s{background:var(--nob)}.rm b:first-child{color:var(--ok)}.rm.s b:first-child{color:var(--no)}
+.ko{display:inline-block;min-width:30px;height:44px;margin:0 1px;padding:0;border:1.5px dashed var(--li);border-radius:8px;background:none;vertical-align:middle;font-size:28px;line-height:1;font-weight:800;color:var(--a)}
+.ko.an1{border-style:solid;border-color:var(--a);background:var(--h)}.ko.r{border-color:var(--ok);background:var(--okb);color:var(--ok)}.ko.x{border-color:var(--no);background:var(--nob);color:var(--no)}
+.kz{line-height:2.4}.w{background:none;border:1.5px solid transparent;border-radius:8px;padding:3px 5px;font-size:inherit;min-height:44px}.w.an1{border-color:var(--a);background:var(--h)}.w.no{border-color:var(--no);background:var(--nob)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+footer{max-width:980px;margin:auto;padding:20px;color:var(--m);font-size:15px;border-top:1px solid var(--li)}
+@media(prefers-reduced-motion:no-preference){.rm{animation:e .2s}@keyframes e{from{opacity:0}}}
+</style></head><body>
+<header><a href="#">Deutsch üben</a><button class="kl" id="th">Hell / Dunkel</button></header><main id="m" tabindex="-1"></main>
+<footer>© 2026 Josef Eckl · Alle Texte und Aufgaben selbst verfasst · Dein Fortschritt bleibt nur auf diesem Gerät.</footer>
+<script src="daten.js"></script><script>
+const M=document.getElementById('m'),E=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),F=s=>E(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/_{3}/g,'<span aria-label="Lücke">_____</span>');
+const mi=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const sp={g(k){try{return localStorage.getItem('d10-'+k)}catch(e){return null}},s(k,v){try{localStorage.setItem('d10-'+k,v)}catch(e){}}};
+const R=document.documentElement;if(sp.g('t'))R.dataset.t=sp.g('t');
+document.getElementById('th').onclick=()=>{const d=R.dataset.t?R.dataset.t==='dunkel':matchMedia('(prefers-color-scheme:dark)').matches;R.dataset.t=d?'hell':'dunkel';sp.s('t',R.dataset.t)};
+let uhr;
+function start(){document.title='Deutsch üben';let h='<h1>Kurz üben, sofort wissen, ob es stimmt</h1><p class="vor">Wähle ein Thema. Eine Runde dauert etwa fünf Minuten.</p>';
+ for(const g in G){h+=`<h2>${G[g]}</h2><div class="gr">`;for(const k in T)if(T[k].g==g){const b=+sp.g(k)||0;h+=`<a class="kt" href="#${k}">${T[k].n}<span><small>${b?'Beste Runde: '+b+' %':'Noch nicht geübt'}</small><span class="bk" style="display:block"><i style="width:${b}%"></i></span></span></a>`}h+='</div>'}
+ M.innerHTML=h}
+function runde(key){const t=T[key];document.title=t.n+' · Deutsch üben';let L=t.x;if(t.mix)for(const k in T)if(k!==key&&!T[k].zeit)L=L.concat(mi(T[k].x).slice(0,2));
+ L=mi(L);if(!t.endlos)L=L.slice(0,t.zeit?5:12);let n=0,r=0,t0=Date.now();
+ M.innerHTML=`<p style="margin:0"><a href="#" style="color:var(--c)">Alle Themen</a></p><h1>${t.n}</h1><div class="re">${F(t.r)}</div><section class="box" id="b"></section>`;
+ const B=document.getElementById('b');
+ const zeit=()=>{const s=(Date.now()-t0)/1000|0;return (s/60|0)+':'+String(s%60).padStart(2,'0')};
+ if(t.zeit)uhr=setInterval(()=>{const u=document.getElementById('u');if(u)u.textContent=zeit()},500);
+ function frage(){const a=L[n];B.innerHTML=`<div class="st"><span>Aufgabe ${n+1}${t.endlos?'':' von '+L.length}</span><span>${t.zeit?'<span id="u">'+zeit()+'</span> · ':''}${r} richtig</span></div><div id="q"></div><div id="z" aria-live="polite"></div>`;
+  const q=B.querySelector('#q');
+  if(a.t==='c'){const A=mi(a.a);const kl=/^das\|dass$|^dass\|das$/.test(a.a.join('|'));const A2=kl?['das','dass']:A;q.innerHTML=`<p class="fr">${F(a.q)}</p><div class="an"></div>`;A2.forEach(x=>{const b=document.createElement('button');b.textContent=x;b.onclick=()=>{q.querySelectorAll('button').forEach(y=>{y.disabled=true;if(y.textContent===a.a[0])y.className='ok'});if(x!==a.a[0])b.className='no';fertig(x===a.a[0],a.a[0],a.e)};q.lastChild.append(b)})}
+  if(a.t==='i'){q.innerHTML=`<form><p class="fr"><label for="e">${F(a.q)}</label></p><input id="e" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"><br><button class="ha">Prüfen</button></form>`;const e=q.querySelector('input');e.focus({preventScroll:true});q.firstChild.onsubmit=v=>{v.preventDefault();const w=e.value.trim();if(!w||e.disabled)return;e.disabled=true;q.querySelector('.ha').remove();fertig(a.a.includes(w),a.a[0],a.e)}}
+  if(a.t==='k'){const W=a.q.split(' ');q.innerHTML='<p class="fr kz"></p><button class="ha">Prüfen</button>';const p=q.firstChild;W.forEach((w,j)=>{const ko=/,$/.test(w);p.append(w.replace(/,$/,''));if(j<W.length-1){const b=document.createElement('button');b.className='ko';b.dataset.k=ko?1:'';b.setAttribute('aria-label','Komma nach '+w.replace(/[,„“]/g,''));b.setAttribute('aria-pressed','false');b.onclick=()=>{const on=b.classList.toggle('an1');b.textContent=on?',':'';b.setAttribute('aria-pressed',on)};p.append(b,' ')}});
+   q.lastChild.onclick=v=>{let g=true;p.querySelectorAll('.ko').forEach(b=>{const on=b.classList.contains('an1'),s=!!b.dataset.k;b.disabled=true;b.classList.remove('an1');if(s){b.textContent=',';b.classList.add('r')}else if(on)b.classList.add('x');if(on!==s)g=false});v.target.remove();fertig(g,a.q,a.e)}}
+  if(a.t==='f'){q.innerHTML='<p class="fr kz"></p><button class="ha">Prüfen</button>';const p=q.firstChild;a.q.split(/(\{[^}]+\})/).forEach(s=>{const x=s.match(/^\{(.+)\|(.+)\}$/);(x?[x[1]]:s.split(' ')).forEach(w=>{if(!w)return;if(/^[.,]+$/.test(w)){p.append(w+' ');return}const b=document.createElement('button');b.className='w';b.textContent=w;if(x)b.dataset.r=x[2];b.setAttribute('aria-pressed','false');b.onclick=()=>b.setAttribute('aria-pressed',b.classList.toggle('an1'));p.append(b,x?'':' ')})});
+   q.lastChild.onclick=v=>{let g=true;p.querySelectorAll('.w').forEach(b=>{const on=b.classList.contains('an1'),s=!!b.dataset.r;b.disabled=true;b.classList.remove('an1');b.style.color='inherit';if(s){b.textContent=b.dataset.r;b.classList.add('ok')}else if(on)b.classList.add('no');if(on!==s)g=false});v.target.remove();fertig(g,a.q.replace(/\{.+?\|(.+?)\}/g,'$1'),a.e)}}}
+ function fertig(g,l,e){if(g)r++;n++;const z=B.querySelector('#z'),le=n>=L.length;z.innerHTML=`<div class="rm ${g?'g':'s'}"><b>${g?'Richtig!':'Noch nicht.'}</b> ${g?'':'Lösung: <b>'+E(l)+'</b><br>'}${e?F(e):''}</div><button class="ha">${le&&!t.endlos?'Ergebnis':'Weiter'}</button>${t.endlos&&n>=5?' <button class="kl" id="en">Beenden</button>':''}`;
+  const w=z.querySelector('.ha');w.onclick=()=>{if(le&&t.endlos){const alt=L;L=alt.concat(mi(t.x))}le&&!t.endlos?ende():frage()};w.focus({preventScroll:true});w.scrollIntoView({block:'nearest'});const en=z.querySelector('#en');if(en)en.onclick=ende}
+ function ende(){clearInterval(uhr);const p=Math.round(r/n*100);if(p>(+sp.g(key)||0))sp.s(key,p);B.innerHTML=`<h2 style="margin-top:0">${r} von ${n} richtig</h2><p>${p>=85?'Stark! Das sitzt.':p>=60?'Gut. Lies die Regel noch einmal und versuche eine zweite Runde.':'Lies die Regel oben in Ruhe durch und übe gleich noch einmal.'}${t.zeit?' Deine Zeit: '+zeit()+' Minuten.':''}</p><button class="ha">Neue Runde</button> <a class="kl" style="display:inline-block;color:inherit;text-decoration:none" href="#">Alle Themen</a>`;B.querySelector('.ha').onclick=()=>runde(key)}
+ frage()}
+function weg(){clearInterval(uhr);const k=decodeURIComponent(location.hash.slice(1));T[k]?runde(k):start();scrollTo(0,0)}
+addEventListener('hashchange',weg);weg();
+</script></body></html>
